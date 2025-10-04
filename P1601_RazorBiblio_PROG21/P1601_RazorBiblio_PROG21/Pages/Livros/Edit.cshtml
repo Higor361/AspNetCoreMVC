@@ -1,0 +1,82 @@
+﻿@page
+@model P1601_RazorBiblio_PROG21.Pages.Livros.EditModel
+@{
+}
+<br />
+<h2 class="text-info">Edit Book</h2>
+<br />
+
+<div class="border container" style="padding:30px;">
+    <form method="post">
+        <input type="hidden" asp-for="Book.IDLivro" />
+        <!-- A linha de cima evita a excepção de não encontrar o "IDLivro" -->
+        <div class="text-danger" asp-validation-summary="ModelOnly"></div>
+        <div class="form-group row">
+            <!--  Título do Livro -->
+            <div class="col-3">
+                <label asp-for="Book.Titulo"></label>
+            </div>
+            <div class="col-6">
+                <input asp-for="Book.Titulo" class="form-control" />
+            </div>
+            <!-- Validação de servidor definida no Modelo -->
+            <span asp-validation-for="Book.Titulo" class="text-danger">
+
+            </span>
+        </div>
+        <!-- Autor do Livro   -->
+        <div class="form-group row">
+            <div class="col-3">
+                <label asp-for="Book.Autor"></label>
+            </div>
+            <div class="col-6">
+                <input asp-for="Book.Autor" class="form-control" />
+            </div>
+            <!-- Validação de servidor definida no Modelo -->
+            <span asp-validation-for="Book.Autor" class="text-danger"></span>
+        </div>
+        <!-- ISBN do Livro -->
+        <div class="form-group row">
+            <div class="col-3">
+                <label asp-for="Book.ISBN"></label>
+            </div>
+            <div class="col-6">
+                <input asp-for="Book.ISBN" class="form-control" />
+            </div>
+            <!-- Validação de servidor definida no Modelo -->
+            <span asp-validation-for="Book.ISBN" class="text-danger">
+
+            </span>
+        </div>
+        <!-- Cota do Livro -->
+        <div class="form-group row">
+            <div class="col-3">
+                <label asp-for="Book.Cota"></label>
+            </div>
+            <div class="col-6">
+                <input asp-for="Book.Cota" class="form-control" />
+            </div>
+            <!-- Validação de servidor definida no Modelo -->
+            <span asp-validation-for="Book.Cota" class="text-danger">
+
+            </span>
+        </div>
+        <!-- Botão de submissão  -->
+        <div class="form-group row">
+            <div class="col-3 offset-3">
+                <input type="submit" value="Update"
+                       class="btn btn-warning form-control" />
+            </div>
+            <!--  Hiperligação para a página da Lista de Livros  -->
+            <div class="col-3">
+                <a asp-page="Index"
+                   class="btn btn-success form-control">Voltar à lista de livros</a>
+            </div>
+        </div>
+    </form>
+</div>
+<!-- Validação do Cliente -->
+@section Scripts {
+    <partial name="_validationScriptsPartial" />
+}
+

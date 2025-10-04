@@ -1,0 +1,663 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\higor\\OneDrive\\\u00C1rea de Trabalho\\NST Prog21 IEFP\\C# 10792 Pro.. ASP.NET Core MVC\\CProjetosMVCBiblio\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{BF50C04E-59C5-4656-99D4-4DC074E4F86F}|P1504_MVCBiblio3_PROG21\\P1504_MVCBiblio3_PROG21.csproj|c:\\users\\higor\\onedrive\\\u00E1rea de trabalho\\nst prog21 iefp\\c# 10792 pro.. asp.net core mvc\\cprojetosmvcbiblio\\p1504_mvcbiblio3_prog21\\controllers\\homecontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{BF50C04E-59C5-4656-99D4-4DC074E4F86F}|P1504_MVCBiblio3_PROG21\\P1504_MVCBiblio3_PROG21.csproj|solutionrelative:p1504_mvcbiblio3_prog21\\controllers\\homecontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{BF50C04E-59C5-4656-99D4-4DC074E4F86F}|P1504_MVCBiblio3_PROG21\\P1504_MVCBiblio3_PROG21.csproj|c:\\users\\higor\\onedrive\\\u00E1rea de trabalho\\nst prog21 iefp\\c# 10792 pro.. asp.net core mvc\\cprojetosmvcbiblio\\p1504_mvcbiblio3_prog21\\views\\requisicao\\requisicoespordata.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{BF50C04E-59C5-4656-99D4-4DC074E4F86F}|P1504_MVCBiblio3_PROG21\\P1504_MVCBiblio3_PROG21.csproj|solutionrelative:p1504_mvcbiblio3_prog21\\views\\requisicao\\requisicoespordata.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{BF50C04E-59C5-4656-99D4-4DC074E4F86F}|P1504_MVCBiblio3_PROG21\\P1504_MVCBiblio3_PROG21.csproj|c:\\users\\higor\\onedrive\\\u00E1rea de trabalho\\nst prog21 iefp\\c# 10792 pro.. asp.net core mvc\\cprojetosmvcbiblio\\p1504_mvcbiblio3_prog21\\controllers\\requisicaocontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{BF50C04E-59C5-4656-99D4-4DC074E4F86F}|P1504_MVCBiblio3_PROG21\\P1504_MVCBiblio3_PROG21.csproj|solutionrelative:p1504_mvcbiblio3_prog21\\controllers\\requisicaocontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{BF50C04E-59C5-4656-99D4-4DC074E4F86F}|P1504_MVCBiblio3_PROG21\\P1504_MVCBiblio3_PROG21.csproj|c:\\users\\higor\\onedrive\\\u00E1rea de trabalho\\nst prog21 iefp\\c# 10792 pro.. asp.net core mvc\\cprojetosmvcbiblio\\p1504_mvcbiblio3_prog21\\models\\requisicoespordataviewmodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{BF50C04E-59C5-4656-99D4-4DC074E4F86F}|P1504_MVCBiblio3_PROG21\\P1504_MVCBiblio3_PROG21.csproj|solutionrelative:p1504_mvcbiblio3_prog21\\models\\requisicoespordataviewmodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{BF50C04E-59C5-4656-99D4-4DC074E4F86F}|P1504_MVCBiblio3_PROG21\\P1504_MVCBiblio3_PROG21.csproj|c:\\users\\higor\\onedrive\\\u00E1rea de trabalho\\nst prog21 iefp\\c# 10792 pro.. asp.net core mvc\\cprojetosmvcbiblio\\p1504_mvcbiblio3_prog21\\models\\requisicaofiltroviewmodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{BF50C04E-59C5-4656-99D4-4DC074E4F86F}|P1504_MVCBiblio3_PROG21\\P1504_MVCBiblio3_PROG21.csproj|solutionrelative:p1504_mvcbiblio3_prog21\\models\\requisicaofiltroviewmodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{BF50C04E-59C5-4656-99D4-4DC074E4F86F}|P1504_MVCBiblio3_PROG21\\P1504_MVCBiblio3_PROG21.csproj|c:\\users\\higor\\onedrive\\\u00E1rea de trabalho\\nst prog21 iefp\\c# 10792 pro.. asp.net core mvc\\cprojetosmvcbiblio\\p1504_mvcbiblio3_prog21\\views\\home\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{BF50C04E-59C5-4656-99D4-4DC074E4F86F}|P1504_MVCBiblio3_PROG21\\P1504_MVCBiblio3_PROG21.csproj|solutionrelative:p1504_mvcbiblio3_prog21\\views\\home\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{BF50C04E-59C5-4656-99D4-4DC074E4F86F}|P1504_MVCBiblio3_PROG21\\P1504_MVCBiblio3_PROG21.csproj|c:\\users\\higor\\onedrive\\\u00E1rea de trabalho\\nst prog21 iefp\\c# 10792 pro.. asp.net core mvc\\cprojetosmvcbiblio\\p1504_mvcbiblio3_prog21\\controllers\\leitorcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{BF50C04E-59C5-4656-99D4-4DC074E4F86F}|P1504_MVCBiblio3_PROG21\\P1504_MVCBiblio3_PROG21.csproj|solutionrelative:p1504_mvcbiblio3_prog21\\controllers\\leitorcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{BF50C04E-59C5-4656-99D4-4DC074E4F86F}|P1504_MVCBiblio3_PROG21\\P1504_MVCBiblio3_PROG21.csproj|c:\\users\\higor\\onedrive\\\u00E1rea de trabalho\\nst prog21 iefp\\c# 10792 pro.. asp.net core mvc\\cprojetosmvcbiblio\\p1504_mvcbiblio3_prog21\\views\\shared\\_layout.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{BF50C04E-59C5-4656-99D4-4DC074E4F86F}|P1504_MVCBiblio3_PROG21\\P1504_MVCBiblio3_PROG21.csproj|solutionrelative:p1504_mvcbiblio3_prog21\\views\\shared\\_layout.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{BF50C04E-59C5-4656-99D4-4DC074E4F86F}|P1504_MVCBiblio3_PROG21\\P1504_MVCBiblio3_PROG21.csproj|c:\\users\\higor\\onedrive\\\u00E1rea de trabalho\\nst prog21 iefp\\c# 10792 pro.. asp.net core mvc\\cprojetosmvcbiblio\\p1504_mvcbiblio3_prog21\\viewmodels.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{BF50C04E-59C5-4656-99D4-4DC074E4F86F}|P1504_MVCBiblio3_PROG21\\P1504_MVCBiblio3_PROG21.csproj|solutionrelative:p1504_mvcbiblio3_prog21\\viewmodels.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{BF50C04E-59C5-4656-99D4-4DC074E4F86F}|P1504_MVCBiblio3_PROG21\\P1504_MVCBiblio3_PROG21.csproj|c:\\users\\higor\\onedrive\\\u00E1rea de trabalho\\nst prog21 iefp\\c# 10792 pro.. asp.net core mvc\\cprojetosmvcbiblio\\p1504_mvcbiblio3_prog21\\views\\shared\\error.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{BF50C04E-59C5-4656-99D4-4DC074E4F86F}|P1504_MVCBiblio3_PROG21\\P1504_MVCBiblio3_PROG21.csproj|solutionrelative:p1504_mvcbiblio3_prog21\\views\\shared\\error.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\higor\\Downloads\\bootstrap_quartz.min (1).css||{A5401142-F49D-43DB-90B1-F57BA349E55C}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{BF50C04E-59C5-4656-99D4-4DC074E4F86F}|P1504_MVCBiblio3_PROG21\\P1504_MVCBiblio3_PROG21.csproj|c:\\users\\higor\\onedrive\\\u00E1rea de trabalho\\nst prog21 iefp\\c# 10792 pro.. asp.net core mvc\\cprojetosmvcbiblio\\p1504_mvcbiblio3_prog21\\views\\requisicao\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{BF50C04E-59C5-4656-99D4-4DC074E4F86F}|P1504_MVCBiblio3_PROG21\\P1504_MVCBiblio3_PROG21.csproj|solutionrelative:p1504_mvcbiblio3_prog21\\views\\requisicao\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{BF50C04E-59C5-4656-99D4-4DC074E4F86F}|P1504_MVCBiblio3_PROG21\\P1504_MVCBiblio3_PROG21.csproj|c:\\users\\higor\\onedrive\\\u00E1rea de trabalho\\nst prog21 iefp\\c# 10792 pro.. asp.net core mvc\\cprojetosmvcbiblio\\p1504_mvcbiblio3_prog21\\views\\requisicao\\edit.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{BF50C04E-59C5-4656-99D4-4DC074E4F86F}|P1504_MVCBiblio3_PROG21\\P1504_MVCBiblio3_PROG21.csproj|solutionrelative:p1504_mvcbiblio3_prog21\\views\\requisicao\\edit.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{BF50C04E-59C5-4656-99D4-4DC074E4F86F}|P1504_MVCBiblio3_PROG21\\P1504_MVCBiblio3_PROG21.csproj|c:\\users\\higor\\onedrive\\\u00E1rea de trabalho\\nst prog21 iefp\\c# 10792 pro.. asp.net core mvc\\cprojetosmvcbiblio\\p1504_mvcbiblio3_prog21\\views\\requisicao\\details.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{BF50C04E-59C5-4656-99D4-4DC074E4F86F}|P1504_MVCBiblio3_PROG21\\P1504_MVCBiblio3_PROG21.csproj|solutionrelative:p1504_mvcbiblio3_prog21\\views\\requisicao\\details.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{BF50C04E-59C5-4656-99D4-4DC074E4F86F}|P1504_MVCBiblio3_PROG21\\P1504_MVCBiblio3_PROG21.csproj|c:\\users\\higor\\onedrive\\\u00E1rea de trabalho\\nst prog21 iefp\\c# 10792 pro.. asp.net core mvc\\cprojetosmvcbiblio\\p1504_mvcbiblio3_prog21\\views\\requisicao\\delete.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{BF50C04E-59C5-4656-99D4-4DC074E4F86F}|P1504_MVCBiblio3_PROG21\\P1504_MVCBiblio3_PROG21.csproj|solutionrelative:p1504_mvcbiblio3_prog21\\views\\requisicao\\delete.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{BF50C04E-59C5-4656-99D4-4DC074E4F86F}|P1504_MVCBiblio3_PROG21\\P1504_MVCBiblio3_PROG21.csproj|c:\\users\\higor\\onedrive\\\u00E1rea de trabalho\\nst prog21 iefp\\c# 10792 pro.. asp.net core mvc\\cprojetosmvcbiblio\\p1504_mvcbiblio3_prog21\\views\\requisicao\\create.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{BF50C04E-59C5-4656-99D4-4DC074E4F86F}|P1504_MVCBiblio3_PROG21\\P1504_MVCBiblio3_PROG21.csproj|solutionrelative:p1504_mvcbiblio3_prog21\\views\\requisicao\\create.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{BF50C04E-59C5-4656-99D4-4DC074E4F86F}|P1504_MVCBiblio3_PROG21\\P1504_MVCBiblio3_PROG21.csproj|c:\\users\\higor\\onedrive\\\u00E1rea de trabalho\\nst prog21 iefp\\c# 10792 pro.. asp.net core mvc\\cprojetosmvcbiblio\\p1504_mvcbiblio3_prog21\\models\\livrolistagemvm.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{BF50C04E-59C5-4656-99D4-4DC074E4F86F}|P1504_MVCBiblio3_PROG21\\P1504_MVCBiblio3_PROG21.csproj|solutionrelative:p1504_mvcbiblio3_prog21\\models\\livrolistagemvm.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{BF50C04E-59C5-4656-99D4-4DC074E4F86F}|P1504_MVCBiblio3_PROG21\\P1504_MVCBiblio3_PROG21.csproj|c:\\users\\higor\\onedrive\\\u00E1rea de trabalho\\nst prog21 iefp\\c# 10792 pro.. asp.net core mvc\\cprojetosmvcbiblio\\p1504_mvcbiblio3_prog21\\models\\leitorlistagemvm.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{BF50C04E-59C5-4656-99D4-4DC074E4F86F}|P1504_MVCBiblio3_PROG21\\P1504_MVCBiblio3_PROG21.csproj|solutionrelative:p1504_mvcbiblio3_prog21\\models\\leitorlistagemvm.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{BF50C04E-59C5-4656-99D4-4DC074E4F86F}|P1504_MVCBiblio3_PROG21\\P1504_MVCBiblio3_PROG21.csproj|c:\\users\\higor\\onedrive\\\u00E1rea de trabalho\\nst prog21 iefp\\c# 10792 pro.. asp.net core mvc\\cprojetosmvcbiblio\\p1504_mvcbiblio3_prog21\\models\\requisicoeslistagemvm.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{BF50C04E-59C5-4656-99D4-4DC074E4F86F}|P1504_MVCBiblio3_PROG21\\P1504_MVCBiblio3_PROG21.csproj|solutionrelative:p1504_mvcbiblio3_prog21\\models\\requisicoeslistagemvm.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{BF50C04E-59C5-4656-99D4-4DC074E4F86F}|P1504_MVCBiblio3_PROG21\\P1504_MVCBiblio3_PROG21.csproj|c:\\users\\higor\\onedrive\\\u00E1rea de trabalho\\nst prog21 iefp\\c# 10792 pro.. asp.net core mvc\\cprojetosmvcbiblio\\p1504_mvcbiblio3_prog21\\views\\livro\\details.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{BF50C04E-59C5-4656-99D4-4DC074E4F86F}|P1504_MVCBiblio3_PROG21\\P1504_MVCBiblio3_PROG21.csproj|solutionrelative:p1504_mvcbiblio3_prog21\\views\\livro\\details.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{BF50C04E-59C5-4656-99D4-4DC074E4F86F}|P1504_MVCBiblio3_PROG21\\P1504_MVCBiblio3_PROG21.csproj|c:\\users\\higor\\onedrive\\\u00E1rea de trabalho\\nst prog21 iefp\\c# 10792 pro.. asp.net core mvc\\cprojetosmvcbiblio\\p1504_mvcbiblio3_prog21\\migrations\\20250812115212_atualiza01.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{BF50C04E-59C5-4656-99D4-4DC074E4F86F}|P1504_MVCBiblio3_PROG21\\P1504_MVCBiblio3_PROG21.csproj|solutionrelative:p1504_mvcbiblio3_prog21\\migrations\\20250812115212_atualiza01.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{BF50C04E-59C5-4656-99D4-4DC074E4F86F}|P1504_MVCBiblio3_PROG21\\P1504_MVCBiblio3_PROG21.csproj|c:\\users\\higor\\onedrive\\\u00E1rea de trabalho\\nst prog21 iefp\\c# 10792 pro.. asp.net core mvc\\cprojetosmvcbiblio\\p1504_mvcbiblio3_prog21\\models\\leitor.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{BF50C04E-59C5-4656-99D4-4DC074E4F86F}|P1504_MVCBiblio3_PROG21\\P1504_MVCBiblio3_PROG21.csproj|solutionrelative:p1504_mvcbiblio3_prog21\\models\\leitor.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{BF50C04E-59C5-4656-99D4-4DC074E4F86F}|P1504_MVCBiblio3_PROG21\\P1504_MVCBiblio3_PROG21.csproj|c:\\users\\higor\\onedrive\\\u00E1rea de trabalho\\nst prog21 iefp\\c# 10792 pro.. asp.net core mvc\\cprojetosmvcbiblio\\p1504_mvcbiblio3_prog21\\models\\requisicao.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{BF50C04E-59C5-4656-99D4-4DC074E4F86F}|P1504_MVCBiblio3_PROG21\\P1504_MVCBiblio3_PROG21.csproj|solutionrelative:p1504_mvcbiblio3_prog21\\models\\requisicao.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{BF50C04E-59C5-4656-99D4-4DC074E4F86F}|P1504_MVCBiblio3_PROG21\\P1504_MVCBiblio3_PROG21.csproj|c:\\users\\higor\\onedrive\\\u00E1rea de trabalho\\nst prog21 iefp\\c# 10792 pro.. asp.net core mvc\\cprojetosmvcbiblio\\p1504_mvcbiblio3_prog21\\data\\p1504_mvcbiblio3_prog21context.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{BF50C04E-59C5-4656-99D4-4DC074E4F86F}|P1504_MVCBiblio3_PROG21\\P1504_MVCBiblio3_PROG21.csproj|solutionrelative:p1504_mvcbiblio3_prog21\\data\\p1504_mvcbiblio3_prog21context.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{BF50C04E-59C5-4656-99D4-4DC074E4F86F}|P1504_MVCBiblio3_PROG21\\P1504_MVCBiblio3_PROG21.csproj|c:\\users\\higor\\onedrive\\\u00E1rea de trabalho\\nst prog21 iefp\\c# 10792 pro.. asp.net core mvc\\cprojetosmvcbiblio\\p1504_mvcbiblio3_prog21\\data\\designtimedbcontextfactory.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{BF50C04E-59C5-4656-99D4-4DC074E4F86F}|P1504_MVCBiblio3_PROG21\\P1504_MVCBiblio3_PROG21.csproj|solutionrelative:p1504_mvcbiblio3_prog21\\data\\designtimedbcontextfactory.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{BF50C04E-59C5-4656-99D4-4DC074E4F86F}|P1504_MVCBiblio3_PROG21\\P1504_MVCBiblio3_PROG21.csproj|c:\\users\\higor\\onedrive\\\u00E1rea de trabalho\\nst prog21 iefp\\c# 10792 pro.. asp.net core mvc\\cprojetosmvcbiblio\\p1504_mvcbiblio3_prog21\\data\\seeddata.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{BF50C04E-59C5-4656-99D4-4DC074E4F86F}|P1504_MVCBiblio3_PROG21\\P1504_MVCBiblio3_PROG21.csproj|solutionrelative:p1504_mvcbiblio3_prog21\\data\\seeddata.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{BF50C04E-59C5-4656-99D4-4DC074E4F86F}|P1504_MVCBiblio3_PROG21\\P1504_MVCBiblio3_PROG21.csproj|c:\\users\\higor\\onedrive\\\u00E1rea de trabalho\\nst prog21 iefp\\c# 10792 pro.. asp.net core mvc\\cprojetosmvcbiblio\\p1504_mvcbiblio3_prog21\\views\\livro\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{BF50C04E-59C5-4656-99D4-4DC074E4F86F}|P1504_MVCBiblio3_PROG21\\P1504_MVCBiblio3_PROG21.csproj|solutionrelative:p1504_mvcbiblio3_prog21\\views\\livro\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{BF50C04E-59C5-4656-99D4-4DC074E4F86F}|P1504_MVCBiblio3_PROG21\\P1504_MVCBiblio3_PROG21.csproj|c:\\users\\higor\\onedrive\\\u00E1rea de trabalho\\nst prog21 iefp\\c# 10792 pro.. asp.net core mvc\\cprojetosmvcbiblio\\p1504_mvcbiblio3_prog21\\views\\livro\\create.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{BF50C04E-59C5-4656-99D4-4DC074E4F86F}|P1504_MVCBiblio3_PROG21\\P1504_MVCBiblio3_PROG21.csproj|solutionrelative:p1504_mvcbiblio3_prog21\\views\\livro\\create.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{BF50C04E-59C5-4656-99D4-4DC074E4F86F}|P1504_MVCBiblio3_PROG21\\P1504_MVCBiblio3_PROG21.csproj|c:\\users\\higor\\onedrive\\\u00E1rea de trabalho\\nst prog21 iefp\\c# 10792 pro.. asp.net core mvc\\cprojetosmvcbiblio\\p1504_mvcbiblio3_prog21\\models\\livro.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{BF50C04E-59C5-4656-99D4-4DC074E4F86F}|P1504_MVCBiblio3_PROG21\\P1504_MVCBiblio3_PROG21.csproj|solutionrelative:p1504_mvcbiblio3_prog21\\models\\livro.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{BF50C04E-59C5-4656-99D4-4DC074E4F86F}|P1504_MVCBiblio3_PROG21\\P1504_MVCBiblio3_PROG21.csproj|c:\\users\\higor\\onedrive\\\u00E1rea de trabalho\\nst prog21 iefp\\c# 10792 pro.. asp.net core mvc\\cprojetosmvcbiblio\\p1504_mvcbiblio3_prog21\\views\\leitor\\details.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{BF50C04E-59C5-4656-99D4-4DC074E4F86F}|P1504_MVCBiblio3_PROG21\\P1504_MVCBiblio3_PROG21.csproj|solutionrelative:p1504_mvcbiblio3_prog21\\views\\leitor\\details.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\higor\\Downloads\\bootstrap_vapor.min (2).css||{A5401142-F49D-43DB-90B1-F57BA349E55C}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{BF50C04E-59C5-4656-99D4-4DC074E4F86F}|P1504_MVCBiblio3_PROG21\\P1504_MVCBiblio3_PROG21.csproj|c:\\users\\higor\\onedrive\\\u00E1rea de trabalho\\nst prog21 iefp\\c# 10792 pro.. asp.net core mvc\\cprojetosmvcbiblio\\p1504_mvcbiblio3_prog21\\views\\leitor\\delete.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{BF50C04E-59C5-4656-99D4-4DC074E4F86F}|P1504_MVCBiblio3_PROG21\\P1504_MVCBiblio3_PROG21.csproj|solutionrelative:p1504_mvcbiblio3_prog21\\views\\leitor\\delete.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{BF50C04E-59C5-4656-99D4-4DC074E4F86F}|P1504_MVCBiblio3_PROG21\\P1504_MVCBiblio3_PROG21.csproj|c:\\users\\higor\\onedrive\\\u00E1rea de trabalho\\nst prog21 iefp\\c# 10792 pro.. asp.net core mvc\\cprojetosmvcbiblio\\p1504_mvcbiblio3_prog21\\controllers\\livrocontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{BF50C04E-59C5-4656-99D4-4DC074E4F86F}|P1504_MVCBiblio3_PROG21\\P1504_MVCBiblio3_PROG21.csproj|solutionrelative:p1504_mvcbiblio3_prog21\\controllers\\livrocontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{BF50C04E-59C5-4656-99D4-4DC074E4F86F}|P1504_MVCBiblio3_PROG21\\P1504_MVCBiblio3_PROG21.csproj|c:\\users\\higor\\onedrive\\\u00E1rea de trabalho\\nst prog21 iefp\\c# 10792 pro.. asp.net core mvc\\cprojetosmvcbiblio\\p1504_mvcbiblio3_prog21\\views\\livro\\edit.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{BF50C04E-59C5-4656-99D4-4DC074E4F86F}|P1504_MVCBiblio3_PROG21\\P1504_MVCBiblio3_PROG21.csproj|solutionrelative:p1504_mvcbiblio3_prog21\\views\\livro\\edit.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{BF50C04E-59C5-4656-99D4-4DC074E4F86F}|P1504_MVCBiblio3_PROG21\\P1504_MVCBiblio3_PROG21.csproj|c:\\users\\higor\\onedrive\\\u00E1rea de trabalho\\nst prog21 iefp\\c# 10792 pro.. asp.net core mvc\\cprojetosmvcbiblio\\p1504_mvcbiblio3_prog21\\views\\leitor\\edit.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{BF50C04E-59C5-4656-99D4-4DC074E4F86F}|P1504_MVCBiblio3_PROG21\\P1504_MVCBiblio3_PROG21.csproj|solutionrelative:p1504_mvcbiblio3_prog21\\views\\leitor\\edit.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{BF50C04E-59C5-4656-99D4-4DC074E4F86F}|P1504_MVCBiblio3_PROG21\\P1504_MVCBiblio3_PROG21.csproj|c:\\users\\higor\\onedrive\\\u00E1rea de trabalho\\nst prog21 iefp\\c# 10792 pro.. asp.net core mvc\\cprojetosmvcbiblio\\p1504_mvcbiblio3_prog21\\views\\livro\\delete.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{BF50C04E-59C5-4656-99D4-4DC074E4F86F}|P1504_MVCBiblio3_PROG21\\P1504_MVCBiblio3_PROG21.csproj|solutionrelative:p1504_mvcbiblio3_prog21\\views\\livro\\delete.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{BF50C04E-59C5-4656-99D4-4DC074E4F86F}|P1504_MVCBiblio3_PROG21\\P1504_MVCBiblio3_PROG21.csproj|c:\\users\\higor\\onedrive\\\u00E1rea de trabalho\\nst prog21 iefp\\c# 10792 pro.. asp.net core mvc\\cprojetosmvcbiblio\\p1504_mvcbiblio3_prog21\\views\\leitor\\create.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{BF50C04E-59C5-4656-99D4-4DC074E4F86F}|P1504_MVCBiblio3_PROG21\\P1504_MVCBiblio3_PROG21.csproj|solutionrelative:p1504_mvcbiblio3_prog21\\views\\leitor\\create.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{BF50C04E-59C5-4656-99D4-4DC074E4F86F}|P1504_MVCBiblio3_PROG21\\P1504_MVCBiblio3_PROG21.csproj|c:\\users\\higor\\onedrive\\\u00E1rea de trabalho\\nst prog21 iefp\\c# 10792 pro.. asp.net core mvc\\cprojetosmvcbiblio\\p1504_mvcbiblio3_prog21\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}",
+      "RelativeMoniker": "D:0:0:{BF50C04E-59C5-4656-99D4-4DC074E4F86F}|P1504_MVCBiblio3_PROG21\\P1504_MVCBiblio3_PROG21.csproj|solutionrelative:p1504_mvcbiblio3_prog21\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{BF50C04E-59C5-4656-99D4-4DC074E4F86F}|P1504_MVCBiblio3_PROG21\\P1504_MVCBiblio3_PROG21.csproj|c:\\users\\higor\\onedrive\\\u00E1rea de trabalho\\nst prog21 iefp\\c# 10792 pro.. asp.net core mvc\\cprojetosmvcbiblio\\p1504_mvcbiblio3_prog21\\migrations\\20250813111711_atualiza03rest.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{BF50C04E-59C5-4656-99D4-4DC074E4F86F}|P1504_MVCBiblio3_PROG21\\P1504_MVCBiblio3_PROG21.csproj|solutionrelative:p1504_mvcbiblio3_prog21\\migrations\\20250813111711_atualiza03rest.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 5,
+          "Children": [
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{605322a2-17ae-43f4-b60f-766556e46c87}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{ecb7191a-597b-41f5-9843-03a4cf275dde}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:128:0:{1fc202d4-d401-403c-9834-5b218574bb67}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:128:0:{116d2292-e37d-41cd-a077-ebacac4c8cc4}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{b1e99781-ab81-11d0-b683-00aa00a3ee26}"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "HomeController.cs",
+              "DocumentMoniker": "C:\\Users\\higor\\OneDrive\\\u00C1rea de Trabalho\\NST Prog21 IEFP\\C# 10792 Pro.. ASP.NET Core MVC\\CProjetosMVCBiblio\\P1504_MVCBiblio3_PROG21\\Controllers\\HomeController.cs",
+              "RelativeDocumentMoniker": "P1504_MVCBiblio3_PROG21\\Controllers\\HomeController.cs",
+              "ToolTip": "C:\\Users\\higor\\OneDrive\\\u00C1rea de Trabalho\\NST Prog21 IEFP\\C# 10792 Pro.. ASP.NET Core MVC\\CProjetosMVCBiblio\\P1504_MVCBiblio3_PROG21\\Controllers\\HomeController.cs",
+              "RelativeToolTip": "P1504_MVCBiblio3_PROG21\\Controllers\\HomeController.cs",
+              "ViewState": "AgIAAAEAAAAAAAAAAAAYwBEAAAAaAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-17T10:05:21.719Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "RequisicaoController.cs",
+              "DocumentMoniker": "C:\\Users\\higor\\OneDrive\\\u00C1rea de Trabalho\\NST Prog21 IEFP\\C# 10792 Pro.. ASP.NET Core MVC\\CProjetosMVCBiblio\\P1504_MVCBiblio3_PROG21\\Controllers\\RequisicaoController.cs",
+              "RelativeDocumentMoniker": "P1504_MVCBiblio3_PROG21\\Controllers\\RequisicaoController.cs",
+              "ToolTip": "C:\\Users\\higor\\OneDrive\\\u00C1rea de Trabalho\\NST Prog21 IEFP\\C# 10792 Pro.. ASP.NET Core MVC\\CProjetosMVCBiblio\\P1504_MVCBiblio3_PROG21\\Controllers\\RequisicaoController.cs",
+              "RelativeToolTip": "P1504_MVCBiblio3_PROG21\\Controllers\\RequisicaoController.cs",
+              "ViewState": "AgIAAOsAAAAAAAAAAAAkwAABAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-12T12:23:48.971Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "RequisicoesPorData.cshtml",
+              "DocumentMoniker": "C:\\Users\\higor\\OneDrive\\\u00C1rea de Trabalho\\NST Prog21 IEFP\\C# 10792 Pro.. ASP.NET Core MVC\\CProjetosMVCBiblio\\P1504_MVCBiblio3_PROG21\\Views\\Requisicao\\RequisicoesPorData.cshtml",
+              "RelativeDocumentMoniker": "P1504_MVCBiblio3_PROG21\\Views\\Requisicao\\RequisicoesPorData.cshtml",
+              "ToolTip": "C:\\Users\\higor\\OneDrive\\\u00C1rea de Trabalho\\NST Prog21 IEFP\\C# 10792 Pro.. ASP.NET Core MVC\\CProjetosMVCBiblio\\P1504_MVCBiblio3_PROG21\\Views\\Requisicao\\RequisicoesPorData.cshtml",
+              "RelativeToolTip": "P1504_MVCBiblio3_PROG21\\Views\\Requisicao\\RequisicoesPorData.cshtml",
+              "ViewState": "AgIAAIEAAAAAAAAAAAAywI4AAAAIAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-08-15T09:20:54.199Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "RequisicoesPorDataViewModel.cs",
+              "DocumentMoniker": "C:\\Users\\higor\\OneDrive\\\u00C1rea de Trabalho\\NST Prog21 IEFP\\C# 10792 Pro.. ASP.NET Core MVC\\CProjetosMVCBiblio\\P1504_MVCBiblio3_PROG21\\Models\\RequisicoesPorDataViewModel.cs",
+              "RelativeDocumentMoniker": "P1504_MVCBiblio3_PROG21\\Models\\RequisicoesPorDataViewModel.cs",
+              "ToolTip": "C:\\Users\\higor\\OneDrive\\\u00C1rea de Trabalho\\NST Prog21 IEFP\\C# 10792 Pro.. ASP.NET Core MVC\\CProjetosMVCBiblio\\P1504_MVCBiblio3_PROG21\\Models\\RequisicoesPorDataViewModel.cs",
+              "RelativeToolTip": "P1504_MVCBiblio3_PROG21\\Models\\RequisicoesPorDataViewModel.cs",
+              "ViewState": "AgIAAAYAAAAAAAAAAAAxwCAAAAAoAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-14T21:38:37.461Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "RequisicaoFiltroViewModel.cs",
+              "DocumentMoniker": "C:\\Users\\higor\\OneDrive\\\u00C1rea de Trabalho\\NST Prog21 IEFP\\C# 10792 Pro.. ASP.NET Core MVC\\CProjetosMVCBiblio\\P1504_MVCBiblio3_PROG21\\Models\\RequisicaoFiltroViewModel.cs",
+              "RelativeDocumentMoniker": "P1504_MVCBiblio3_PROG21\\Models\\RequisicaoFiltroViewModel.cs",
+              "ToolTip": "C:\\Users\\higor\\OneDrive\\\u00C1rea de Trabalho\\NST Prog21 IEFP\\C# 10792 Pro.. ASP.NET Core MVC\\CProjetosMVCBiblio\\P1504_MVCBiblio3_PROG21\\Models\\RequisicaoFiltroViewModel.cs",
+              "RelativeToolTip": "P1504_MVCBiblio3_PROG21\\Models\\RequisicaoFiltroViewModel.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-14T09:11:40.774Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "Index.cshtml",
+              "DocumentMoniker": "C:\\Users\\higor\\OneDrive\\\u00C1rea de Trabalho\\NST Prog21 IEFP\\C# 10792 Pro.. ASP.NET Core MVC\\CProjetosMVCBiblio\\P1504_MVCBiblio3_PROG21\\Views\\Home\\Index.cshtml",
+              "RelativeDocumentMoniker": "P1504_MVCBiblio3_PROG21\\Views\\Home\\Index.cshtml",
+              "ToolTip": "C:\\Users\\higor\\OneDrive\\\u00C1rea de Trabalho\\NST Prog21 IEFP\\C# 10792 Pro.. ASP.NET Core MVC\\CProjetosMVCBiblio\\P1504_MVCBiblio3_PROG21\\Views\\Home\\Index.cshtml",
+              "RelativeToolTip": "P1504_MVCBiblio3_PROG21\\Views\\Home\\Index.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-08-15T10:14:49.678Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 10,
+              "Title": "bootstrap_quartz.min (1).css",
+              "DocumentMoniker": "C:\\Users\\higor\\Downloads\\bootstrap_quartz.min (1).css",
+              "RelativeDocumentMoniker": "..\\..\\..\\..\\..\\Downloads\\bootstrap_quartz.min (1).css",
+              "ToolTip": "C:\\Users\\higor\\Downloads\\bootstrap_quartz.min (1).css",
+              "RelativeToolTip": "..\\..\\..\\..\\..\\Downloads\\bootstrap_quartz.min (1).css",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003000|",
+              "WhenOpened": "2025-08-15T19:35:58.11Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 11,
+              "Title": "Index.cshtml",
+              "DocumentMoniker": "C:\\Users\\higor\\OneDrive\\\u00C1rea de Trabalho\\NST Prog21 IEFP\\C# 10792 Pro.. ASP.NET Core MVC\\CProjetosMVCBiblio\\P1504_MVCBiblio3_PROG21\\Views\\Requisicao\\Index.cshtml",
+              "RelativeDocumentMoniker": "P1504_MVCBiblio3_PROG21\\Views\\Requisicao\\Index.cshtml",
+              "ToolTip": "C:\\Users\\higor\\OneDrive\\\u00C1rea de Trabalho\\NST Prog21 IEFP\\C# 10792 Pro.. ASP.NET Core MVC\\CProjetosMVCBiblio\\P1504_MVCBiblio3_PROG21\\Views\\Requisicao\\Index.cshtml",
+              "RelativeToolTip": "P1504_MVCBiblio3_PROG21\\Views\\Requisicao\\Index.cshtml",
+              "ViewState": "AgIAADkAAAAAAAAAAAAAABwAAABBAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-08-12T19:44:36.943Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "ViewModels.cs",
+              "DocumentMoniker": "C:\\Users\\higor\\OneDrive\\\u00C1rea de Trabalho\\NST Prog21 IEFP\\C# 10792 Pro.. ASP.NET Core MVC\\CProjetosMVCBiblio\\P1504_MVCBiblio3_PROG21\\ViewModels.cs",
+              "RelativeDocumentMoniker": "P1504_MVCBiblio3_PROG21\\ViewModels.cs",
+              "ToolTip": "C:\\Users\\higor\\OneDrive\\\u00C1rea de Trabalho\\NST Prog21 IEFP\\C# 10792 Pro.. ASP.NET Core MVC\\CProjetosMVCBiblio\\P1504_MVCBiblio3_PROG21\\ViewModels.cs",
+              "RelativeToolTip": "P1504_MVCBiblio3_PROG21\\ViewModels.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA4AAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-14T23:16:47.589Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "LeitorController.cs",
+              "DocumentMoniker": "C:\\Users\\higor\\OneDrive\\\u00C1rea de Trabalho\\NST Prog21 IEFP\\C# 10792 Pro.. ASP.NET Core MVC\\CProjetosMVCBiblio\\P1504_MVCBiblio3_PROG21\\Controllers\\LeitorController.cs",
+              "RelativeDocumentMoniker": "P1504_MVCBiblio3_PROG21\\Controllers\\LeitorController.cs",
+              "ToolTip": "C:\\Users\\higor\\OneDrive\\\u00C1rea de Trabalho\\NST Prog21 IEFP\\C# 10792 Pro.. ASP.NET Core MVC\\CProjetosMVCBiblio\\P1504_MVCBiblio3_PROG21\\Controllers\\LeitorController.cs",
+              "RelativeToolTip": "P1504_MVCBiblio3_PROG21\\Controllers\\LeitorController.cs",
+              "ViewState": "AgIAAB4AAAAAAAAAAAAuwBwAAAArAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-12T12:22:45.438Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "_Layout.cshtml",
+              "DocumentMoniker": "C:\\Users\\higor\\OneDrive\\\u00C1rea de Trabalho\\NST Prog21 IEFP\\C# 10792 Pro.. ASP.NET Core MVC\\CProjetosMVCBiblio\\P1504_MVCBiblio3_PROG21\\Views\\Shared\\_Layout.cshtml",
+              "RelativeDocumentMoniker": "P1504_MVCBiblio3_PROG21\\Views\\Shared\\_Layout.cshtml",
+              "ToolTip": "C:\\Users\\higor\\OneDrive\\\u00C1rea de Trabalho\\NST Prog21 IEFP\\C# 10792 Pro.. ASP.NET Core MVC\\CProjetosMVCBiblio\\P1504_MVCBiblio3_PROG21\\Views\\Shared\\_Layout.cshtml",
+              "RelativeToolTip": "P1504_MVCBiblio3_PROG21\\Views\\Shared\\_Layout.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAEYAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-08-12T08:35:24.043Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 17,
+              "Title": "LeitorListagemVM.cs",
+              "DocumentMoniker": "C:\\Users\\higor\\OneDrive\\\u00C1rea de Trabalho\\NST Prog21 IEFP\\C# 10792 Pro.. ASP.NET Core MVC\\CProjetosMVCBiblio\\P1504_MVCBiblio3_PROG21\\Models\\LeitorListagemVM.cs",
+              "RelativeDocumentMoniker": "P1504_MVCBiblio3_PROG21\\Models\\LeitorListagemVM.cs",
+              "ToolTip": "C:\\Users\\higor\\OneDrive\\\u00C1rea de Trabalho\\NST Prog21 IEFP\\C# 10792 Pro.. ASP.NET Core MVC\\CProjetosMVCBiblio\\P1504_MVCBiblio3_PROG21\\Models\\LeitorListagemVM.cs",
+              "RelativeToolTip": "P1504_MVCBiblio3_PROG21\\Models\\LeitorListagemVM.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAgAAAAZAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-14T10:52:06.992Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 9,
+              "Title": "Error.cshtml",
+              "DocumentMoniker": "C:\\Users\\higor\\OneDrive\\\u00C1rea de Trabalho\\NST Prog21 IEFP\\C# 10792 Pro.. ASP.NET Core MVC\\CProjetosMVCBiblio\\P1504_MVCBiblio3_PROG21\\Views\\Shared\\Error.cshtml",
+              "RelativeDocumentMoniker": "P1504_MVCBiblio3_PROG21\\Views\\Shared\\Error.cshtml",
+              "ToolTip": "C:\\Users\\higor\\OneDrive\\\u00C1rea de Trabalho\\NST Prog21 IEFP\\C# 10792 Pro.. ASP.NET Core MVC\\CProjetosMVCBiblio\\P1504_MVCBiblio3_PROG21\\Views\\Shared\\Error.cshtml",
+              "RelativeToolTip": "P1504_MVCBiblio3_PROG21\\Views\\Shared\\Error.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAIAAAAXAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-08-15T20:02:03.082Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 12,
+              "Title": "Edit.cshtml",
+              "DocumentMoniker": "C:\\Users\\higor\\OneDrive\\\u00C1rea de Trabalho\\NST Prog21 IEFP\\C# 10792 Pro.. ASP.NET Core MVC\\CProjetosMVCBiblio\\P1504_MVCBiblio3_PROG21\\Views\\Requisicao\\Edit.cshtml",
+              "RelativeDocumentMoniker": "P1504_MVCBiblio3_PROG21\\Views\\Requisicao\\Edit.cshtml",
+              "ToolTip": "C:\\Users\\higor\\OneDrive\\\u00C1rea de Trabalho\\NST Prog21 IEFP\\C# 10792 Pro.. ASP.NET Core MVC\\CProjetosMVCBiblio\\P1504_MVCBiblio3_PROG21\\Views\\Requisicao\\Edit.cshtml",
+              "RelativeToolTip": "P1504_MVCBiblio3_PROG21\\Views\\Requisicao\\Edit.cshtml",
+              "ViewState": "AgIAACIAAAAAAAAAAAAswDMAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-08-12T19:48:41.955Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 13,
+              "Title": "Details.cshtml",
+              "DocumentMoniker": "C:\\Users\\higor\\OneDrive\\\u00C1rea de Trabalho\\NST Prog21 IEFP\\C# 10792 Pro.. ASP.NET Core MVC\\CProjetosMVCBiblio\\P1504_MVCBiblio3_PROG21\\Views\\Requisicao\\Details.cshtml",
+              "RelativeDocumentMoniker": "P1504_MVCBiblio3_PROG21\\Views\\Requisicao\\Details.cshtml",
+              "ToolTip": "C:\\Users\\higor\\OneDrive\\\u00C1rea de Trabalho\\NST Prog21 IEFP\\C# 10792 Pro.. ASP.NET Core MVC\\CProjetosMVCBiblio\\P1504_MVCBiblio3_PROG21\\Views\\Requisicao\\Details.cshtml",
+              "RelativeToolTip": "P1504_MVCBiblio3_PROG21\\Views\\Requisicao\\Details.cshtml",
+              "ViewState": "AgIAABYAAAAAAAAAAAAAACoAAAARAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-08-12T19:48:35.846Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 15,
+              "Title": "Create.cshtml",
+              "DocumentMoniker": "C:\\Users\\higor\\OneDrive\\\u00C1rea de Trabalho\\NST Prog21 IEFP\\C# 10792 Pro.. ASP.NET Core MVC\\CProjetosMVCBiblio\\P1504_MVCBiblio3_PROG21\\Views\\Requisicao\\Create.cshtml",
+              "RelativeDocumentMoniker": "P1504_MVCBiblio3_PROG21\\Views\\Requisicao\\Create.cshtml",
+              "ToolTip": "C:\\Users\\higor\\OneDrive\\\u00C1rea de Trabalho\\NST Prog21 IEFP\\C# 10792 Pro.. ASP.NET Core MVC\\CProjetosMVCBiblio\\P1504_MVCBiblio3_PROG21\\Views\\Requisicao\\Create.cshtml",
+              "RelativeToolTip": "P1504_MVCBiblio3_PROG21\\Views\\Requisicao\\Create.cshtml",
+              "ViewState": "AgIAABIAAAAAAAAAAAAAAAkAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-08-12T19:48:03.799Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 14,
+              "Title": "Delete.cshtml",
+              "DocumentMoniker": "C:\\Users\\higor\\OneDrive\\\u00C1rea de Trabalho\\NST Prog21 IEFP\\C# 10792 Pro.. ASP.NET Core MVC\\CProjetosMVCBiblio\\P1504_MVCBiblio3_PROG21\\Views\\Requisicao\\Delete.cshtml",
+              "RelativeDocumentMoniker": "P1504_MVCBiblio3_PROG21\\Views\\Requisicao\\Delete.cshtml",
+              "ToolTip": "C:\\Users\\higor\\OneDrive\\\u00C1rea de Trabalho\\NST Prog21 IEFP\\C# 10792 Pro.. ASP.NET Core MVC\\CProjetosMVCBiblio\\P1504_MVCBiblio3_PROG21\\Views\\Requisicao\\Delete.cshtml",
+              "RelativeToolTip": "P1504_MVCBiblio3_PROG21\\Views\\Requisicao\\Delete.cshtml",
+              "ViewState": "AgIAACQAAAAAAAAAAAAAwAwAAAACAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-08-12T19:48:25.164Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 16,
+              "Title": "LivroListagemVM.cs",
+              "DocumentMoniker": "C:\\Users\\higor\\OneDrive\\\u00C1rea de Trabalho\\NST Prog21 IEFP\\C# 10792 Pro.. ASP.NET Core MVC\\CProjetosMVCBiblio\\P1504_MVCBiblio3_PROG21\\Models\\LivroListagemVM.cs",
+              "RelativeDocumentMoniker": "P1504_MVCBiblio3_PROG21\\Models\\LivroListagemVM.cs",
+              "ToolTip": "C:\\Users\\higor\\OneDrive\\\u00C1rea de Trabalho\\NST Prog21 IEFP\\C# 10792 Pro.. ASP.NET Core MVC\\CProjetosMVCBiblio\\P1504_MVCBiblio3_PROG21\\Models\\LivroListagemVM.cs",
+              "RelativeToolTip": "P1504_MVCBiblio3_PROG21\\Models\\LivroListagemVM.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAUAAAAVAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-14T10:54:24.238Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 18,
+              "Title": "RequisicoesListagemVM.cs",
+              "DocumentMoniker": "C:\\Users\\higor\\OneDrive\\\u00C1rea de Trabalho\\NST Prog21 IEFP\\C# 10792 Pro.. ASP.NET Core MVC\\CProjetosMVCBiblio\\P1504_MVCBiblio3_PROG21\\Models\\RequisicoesListagemVM.cs",
+              "RelativeDocumentMoniker": "P1504_MVCBiblio3_PROG21\\Models\\RequisicoesListagemVM.cs",
+              "ToolTip": "C:\\Users\\higor\\OneDrive\\\u00C1rea de Trabalho\\NST Prog21 IEFP\\C# 10792 Pro.. ASP.NET Core MVC\\CProjetosMVCBiblio\\P1504_MVCBiblio3_PROG21\\Models\\RequisicoesListagemVM.cs",
+              "RelativeToolTip": "P1504_MVCBiblio3_PROG21\\Models\\RequisicoesListagemVM.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA8AAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-14T22:42:41.19Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 19,
+              "Title": "Details.cshtml",
+              "DocumentMoniker": "C:\\Users\\higor\\OneDrive\\\u00C1rea de Trabalho\\NST Prog21 IEFP\\C# 10792 Pro.. ASP.NET Core MVC\\CProjetosMVCBiblio\\P1504_MVCBiblio3_PROG21\\Views\\Livro\\Details.cshtml",
+              "RelativeDocumentMoniker": "P1504_MVCBiblio3_PROG21\\Views\\Livro\\Details.cshtml",
+              "ToolTip": "C:\\Users\\higor\\OneDrive\\\u00C1rea de Trabalho\\NST Prog21 IEFP\\C# 10792 Pro.. ASP.NET Core MVC\\CProjetosMVCBiblio\\P1504_MVCBiblio3_PROG21\\Views\\Livro\\Details.cshtml",
+              "RelativeToolTip": "P1504_MVCBiblio3_PROG21\\Views\\Livro\\Details.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAUAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-08-13T08:08:21.307Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 22,
+              "Title": "Requisicao.cs",
+              "DocumentMoniker": "C:\\Users\\higor\\OneDrive\\\u00C1rea de Trabalho\\NST Prog21 IEFP\\C# 10792 Pro.. ASP.NET Core MVC\\CProjetosMVCBiblio\\P1504_MVCBiblio3_PROG21\\Models\\Requisicao.cs",
+              "RelativeDocumentMoniker": "P1504_MVCBiblio3_PROG21\\Models\\Requisicao.cs",
+              "ToolTip": "C:\\Users\\higor\\OneDrive\\\u00C1rea de Trabalho\\NST Prog21 IEFP\\C# 10792 Pro.. ASP.NET Core MVC\\CProjetosMVCBiblio\\P1504_MVCBiblio3_PROG21\\Models\\Requisicao.cs",
+              "RelativeToolTip": "P1504_MVCBiblio3_PROG21\\Models\\Requisicao.cs",
+              "ViewState": "AgIAAAYAAAAAAAAAAAAAACUAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-12T08:55:28.339Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 23,
+              "Title": "P1504_MVCBiblio3_PROG21Context.cs",
+              "DocumentMoniker": "C:\\Users\\higor\\OneDrive\\\u00C1rea de Trabalho\\NST Prog21 IEFP\\C# 10792 Pro.. ASP.NET Core MVC\\CProjetosMVCBiblio\\P1504_MVCBiblio3_PROG21\\Data\\P1504_MVCBiblio3_PROG21Context.cs",
+              "RelativeDocumentMoniker": "P1504_MVCBiblio3_PROG21\\Data\\P1504_MVCBiblio3_PROG21Context.cs",
+              "ToolTip": "C:\\Users\\higor\\OneDrive\\\u00C1rea de Trabalho\\NST Prog21 IEFP\\C# 10792 Pro.. ASP.NET Core MVC\\CProjetosMVCBiblio\\P1504_MVCBiblio3_PROG21\\Data\\P1504_MVCBiblio3_PROG21Context.cs",
+              "RelativeToolTip": "P1504_MVCBiblio3_PROG21\\Data\\P1504_MVCBiblio3_PROG21Context.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA4AAAAhAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-12T09:10:41.514Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 21,
+              "Title": "Leitor.cs",
+              "DocumentMoniker": "C:\\Users\\higor\\OneDrive\\\u00C1rea de Trabalho\\NST Prog21 IEFP\\C# 10792 Pro.. ASP.NET Core MVC\\CProjetosMVCBiblio\\P1504_MVCBiblio3_PROG21\\Models\\Leitor.cs",
+              "RelativeDocumentMoniker": "P1504_MVCBiblio3_PROG21\\Models\\Leitor.cs",
+              "ToolTip": "C:\\Users\\higor\\OneDrive\\\u00C1rea de Trabalho\\NST Prog21 IEFP\\C# 10792 Pro.. ASP.NET Core MVC\\CProjetosMVCBiblio\\P1504_MVCBiblio3_PROG21\\Models\\Leitor.cs",
+              "RelativeToolTip": "P1504_MVCBiblio3_PROG21\\Models\\Leitor.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA0AAAA3AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-12T08:52:54.555Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 20,
+              "Title": "20250812115212_Atualiza01.cs",
+              "DocumentMoniker": "C:\\Users\\higor\\OneDrive\\\u00C1rea de Trabalho\\NST Prog21 IEFP\\C# 10792 Pro.. ASP.NET Core MVC\\CProjetosMVCBiblio\\P1504_MVCBiblio3_PROG21\\Migrations\\20250812115212_Atualiza01.cs",
+              "RelativeDocumentMoniker": "P1504_MVCBiblio3_PROG21\\Migrations\\20250812115212_Atualiza01.cs",
+              "ToolTip": "C:\\Users\\higor\\OneDrive\\\u00C1rea de Trabalho\\NST Prog21 IEFP\\C# 10792 Pro.. ASP.NET Core MVC\\CProjetosMVCBiblio\\P1504_MVCBiblio3_PROG21\\Migrations\\20250812115212_Atualiza01.cs",
+              "RelativeToolTip": "P1504_MVCBiblio3_PROG21\\Migrations\\20250812115212_Atualiza01.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA0AAAAXAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-12T11:52:13.615Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 24,
+              "Title": "DesignTimeDbContextFactory.cs",
+              "DocumentMoniker": "C:\\Users\\higor\\OneDrive\\\u00C1rea de Trabalho\\NST Prog21 IEFP\\C# 10792 Pro.. ASP.NET Core MVC\\CProjetosMVCBiblio\\P1504_MVCBiblio3_PROG21\\Data\\DesignTimeDbContextFactory.cs",
+              "RelativeDocumentMoniker": "P1504_MVCBiblio3_PROG21\\Data\\DesignTimeDbContextFactory.cs",
+              "ToolTip": "C:\\Users\\higor\\OneDrive\\\u00C1rea de Trabalho\\NST Prog21 IEFP\\C# 10792 Pro.. ASP.NET Core MVC\\CProjetosMVCBiblio\\P1504_MVCBiblio3_PROG21\\Data\\DesignTimeDbContextFactory.cs",
+              "RelativeToolTip": "P1504_MVCBiblio3_PROG21\\Data\\DesignTimeDbContextFactory.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-14T09:26:18.571Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 25,
+              "Title": "SeedData.cs",
+              "DocumentMoniker": "C:\\Users\\higor\\OneDrive\\\u00C1rea de Trabalho\\NST Prog21 IEFP\\C# 10792 Pro.. ASP.NET Core MVC\\CProjetosMVCBiblio\\P1504_MVCBiblio3_PROG21\\Data\\SeedData.cs",
+              "RelativeDocumentMoniker": "P1504_MVCBiblio3_PROG21\\Data\\SeedData.cs",
+              "ToolTip": "C:\\Users\\higor\\OneDrive\\\u00C1rea de Trabalho\\NST Prog21 IEFP\\C# 10792 Pro.. ASP.NET Core MVC\\CProjetosMVCBiblio\\P1504_MVCBiblio3_PROG21\\Data\\SeedData.cs",
+              "RelativeToolTip": "P1504_MVCBiblio3_PROG21\\Data\\SeedData.cs",
+              "ViewState": "AgIAAFgAAAAAAAAAAAAkwBUAAAAqAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-12T09:26:16.567Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 26,
+              "Title": "Index.cshtml",
+              "DocumentMoniker": "C:\\Users\\higor\\OneDrive\\\u00C1rea de Trabalho\\NST Prog21 IEFP\\C# 10792 Pro.. ASP.NET Core MVC\\CProjetosMVCBiblio\\P1504_MVCBiblio3_PROG21\\Views\\Livro\\Index.cshtml",
+              "RelativeDocumentMoniker": "P1504_MVCBiblio3_PROG21\\Views\\Livro\\Index.cshtml",
+              "ToolTip": "C:\\Users\\higor\\OneDrive\\\u00C1rea de Trabalho\\NST Prog21 IEFP\\C# 10792 Pro.. ASP.NET Core MVC\\CProjetosMVCBiblio\\P1504_MVCBiblio3_PROG21\\Views\\Livro\\Index.cshtml",
+              "RelativeToolTip": "P1504_MVCBiblio3_PROG21\\Views\\Livro\\Index.cshtml",
+              "ViewState": "AgIAAB4AAAAAAAAAAAAAADEAAABnAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-08-12T20:10:18.743Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 28,
+              "Title": "Livro.cs",
+              "DocumentMoniker": "C:\\Users\\higor\\OneDrive\\\u00C1rea de Trabalho\\NST Prog21 IEFP\\C# 10792 Pro.. ASP.NET Core MVC\\CProjetosMVCBiblio\\P1504_MVCBiblio3_PROG21\\Models\\Livro.cs",
+              "RelativeDocumentMoniker": "P1504_MVCBiblio3_PROG21\\Models\\Livro.cs",
+              "ToolTip": "C:\\Users\\higor\\OneDrive\\\u00C1rea de Trabalho\\NST Prog21 IEFP\\C# 10792 Pro.. ASP.NET Core MVC\\CProjetosMVCBiblio\\P1504_MVCBiblio3_PROG21\\Models\\Livro.cs",
+              "RelativeToolTip": "P1504_MVCBiblio3_PROG21\\Models\\Livro.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAoAAABTAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-12T08:42:44.709Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 29,
+              "Title": "Details.cshtml",
+              "DocumentMoniker": "C:\\Users\\higor\\OneDrive\\\u00C1rea de Trabalho\\NST Prog21 IEFP\\C# 10792 Pro.. ASP.NET Core MVC\\CProjetosMVCBiblio\\P1504_MVCBiblio3_PROG21\\Views\\Leitor\\Details.cshtml",
+              "RelativeDocumentMoniker": "P1504_MVCBiblio3_PROG21\\Views\\Leitor\\Details.cshtml",
+              "ToolTip": "C:\\Users\\higor\\OneDrive\\\u00C1rea de Trabalho\\NST Prog21 IEFP\\C# 10792 Pro.. ASP.NET Core MVC\\CProjetosMVCBiblio\\P1504_MVCBiblio3_PROG21\\Views\\Leitor\\Details.cshtml",
+              "RelativeToolTip": "P1504_MVCBiblio3_PROG21\\Views\\Leitor\\Details.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAUAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-08-13T08:08:03.591Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 31,
+              "Title": "Delete.cshtml",
+              "DocumentMoniker": "C:\\Users\\higor\\OneDrive\\\u00C1rea de Trabalho\\NST Prog21 IEFP\\C# 10792 Pro.. ASP.NET Core MVC\\CProjetosMVCBiblio\\P1504_MVCBiblio3_PROG21\\Views\\Leitor\\Delete.cshtml",
+              "RelativeDocumentMoniker": "P1504_MVCBiblio3_PROG21\\Views\\Leitor\\Delete.cshtml",
+              "ToolTip": "C:\\Users\\higor\\OneDrive\\\u00C1rea de Trabalho\\NST Prog21 IEFP\\C# 10792 Pro.. ASP.NET Core MVC\\CProjetosMVCBiblio\\P1504_MVCBiblio3_PROG21\\Views\\Leitor\\Delete.cshtml",
+              "RelativeToolTip": "P1504_MVCBiblio3_PROG21\\Views\\Leitor\\Delete.cshtml",
+              "ViewState": "AgIAAAkAAAAAAAAAAAAAAAcAAAAPAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-08-13T07:53:00.428Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 27,
+              "Title": "Create.cshtml",
+              "DocumentMoniker": "C:\\Users\\higor\\OneDrive\\\u00C1rea de Trabalho\\NST Prog21 IEFP\\C# 10792 Pro.. ASP.NET Core MVC\\CProjetosMVCBiblio\\P1504_MVCBiblio3_PROG21\\Views\\Livro\\Create.cshtml",
+              "RelativeDocumentMoniker": "P1504_MVCBiblio3_PROG21\\Views\\Livro\\Create.cshtml",
+              "ToolTip": "C:\\Users\\higor\\OneDrive\\\u00C1rea de Trabalho\\NST Prog21 IEFP\\C# 10792 Pro.. ASP.NET Core MVC\\CProjetosMVCBiblio\\P1504_MVCBiblio3_PROG21\\Views\\Livro\\Create.cshtml",
+              "RelativeToolTip": "P1504_MVCBiblio3_PROG21\\Views\\Livro\\Create.cshtml",
+              "ViewState": "AgIAAAwAAAAAAAAAAAAAACAAAABKAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-08-13T07:49:10.237Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 30,
+              "Title": "bootstrap_vapor.min (2).css",
+              "DocumentMoniker": "C:\\Users\\higor\\Downloads\\bootstrap_vapor.min (2).css",
+              "RelativeDocumentMoniker": "..\\..\\..\\..\\..\\Downloads\\bootstrap_vapor.min (2).css",
+              "ToolTip": "C:\\Users\\higor\\Downloads\\bootstrap_vapor.min (2).css",
+              "RelativeToolTip": "..\\..\\..\\..\\..\\Downloads\\bootstrap_vapor.min (2).css",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003000|",
+              "WhenOpened": "2025-08-13T11:55:59.847Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 38,
+              "Title": "20250813111711_Atualiza03Rest.cs",
+              "DocumentMoniker": "C:\\Users\\higor\\OneDrive\\\u00C1rea de Trabalho\\NST Prog21 IEFP\\C# 10792 Pro.. ASP.NET Core MVC\\CProjetosMVCBiblio\\P1504_MVCBiblio3_PROG21\\Migrations\\20250813111711_Atualiza03Rest.cs",
+              "RelativeDocumentMoniker": "P1504_MVCBiblio3_PROG21\\Migrations\\20250813111711_Atualiza03Rest.cs",
+              "ToolTip": "C:\\Users\\higor\\OneDrive\\\u00C1rea de Trabalho\\NST Prog21 IEFP\\C# 10792 Pro.. ASP.NET Core MVC\\CProjetosMVCBiblio\\P1504_MVCBiblio3_PROG21\\Migrations\\20250813111711_Atualiza03Rest.cs",
+              "RelativeToolTip": "P1504_MVCBiblio3_PROG21\\Migrations\\20250813111711_Atualiza03Rest.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-13T11:17:11.726Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 32,
+              "Title": "LivroController.cs",
+              "DocumentMoniker": "C:\\Users\\higor\\OneDrive\\\u00C1rea de Trabalho\\NST Prog21 IEFP\\C# 10792 Pro.. ASP.NET Core MVC\\CProjetosMVCBiblio\\P1504_MVCBiblio3_PROG21\\Controllers\\LivroController.cs",
+              "RelativeDocumentMoniker": "P1504_MVCBiblio3_PROG21\\Controllers\\LivroController.cs",
+              "ToolTip": "C:\\Users\\higor\\OneDrive\\\u00C1rea de Trabalho\\NST Prog21 IEFP\\C# 10792 Pro.. ASP.NET Core MVC\\CProjetosMVCBiblio\\P1504_MVCBiblio3_PROG21\\Controllers\\LivroController.cs",
+              "RelativeToolTip": "P1504_MVCBiblio3_PROG21\\Controllers\\LivroController.cs",
+              "ViewState": "AgIAAAYAAAAAAAAAAAAAABgAAAAKAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-12T12:20:15.082Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 35,
+              "Title": "Delete.cshtml",
+              "DocumentMoniker": "C:\\Users\\higor\\OneDrive\\\u00C1rea de Trabalho\\NST Prog21 IEFP\\C# 10792 Pro.. ASP.NET Core MVC\\CProjetosMVCBiblio\\P1504_MVCBiblio3_PROG21\\Views\\Livro\\Delete.cshtml",
+              "RelativeDocumentMoniker": "P1504_MVCBiblio3_PROG21\\Views\\Livro\\Delete.cshtml",
+              "ToolTip": "C:\\Users\\higor\\OneDrive\\\u00C1rea de Trabalho\\NST Prog21 IEFP\\C# 10792 Pro.. ASP.NET Core MVC\\CProjetosMVCBiblio\\P1504_MVCBiblio3_PROG21\\Views\\Livro\\Delete.cshtml",
+              "RelativeToolTip": "P1504_MVCBiblio3_PROG21\\Views\\Livro\\Delete.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAUAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-08-13T08:04:09.464Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 34,
+              "Title": "Edit.cshtml",
+              "DocumentMoniker": "C:\\Users\\higor\\OneDrive\\\u00C1rea de Trabalho\\NST Prog21 IEFP\\C# 10792 Pro.. ASP.NET Core MVC\\CProjetosMVCBiblio\\P1504_MVCBiblio3_PROG21\\Views\\Leitor\\Edit.cshtml",
+              "RelativeDocumentMoniker": "P1504_MVCBiblio3_PROG21\\Views\\Leitor\\Edit.cshtml",
+              "ToolTip": "C:\\Users\\higor\\OneDrive\\\u00C1rea de Trabalho\\NST Prog21 IEFP\\C# 10792 Pro.. ASP.NET Core MVC\\CProjetosMVCBiblio\\P1504_MVCBiblio3_PROG21\\Views\\Leitor\\Edit.cshtml",
+              "RelativeToolTip": "P1504_MVCBiblio3_PROG21\\Views\\Leitor\\Edit.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAUAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-08-13T08:09:27.932Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 33,
+              "Title": "Edit.cshtml",
+              "DocumentMoniker": "C:\\Users\\higor\\OneDrive\\\u00C1rea de Trabalho\\NST Prog21 IEFP\\C# 10792 Pro.. ASP.NET Core MVC\\CProjetosMVCBiblio\\P1504_MVCBiblio3_PROG21\\Views\\Livro\\Edit.cshtml",
+              "RelativeDocumentMoniker": "P1504_MVCBiblio3_PROG21\\Views\\Livro\\Edit.cshtml",
+              "ToolTip": "C:\\Users\\higor\\OneDrive\\\u00C1rea de Trabalho\\NST Prog21 IEFP\\C# 10792 Pro.. ASP.NET Core MVC\\CProjetosMVCBiblio\\P1504_MVCBiblio3_PROG21\\Views\\Livro\\Edit.cshtml",
+              "RelativeToolTip": "P1504_MVCBiblio3_PROG21\\Views\\Livro\\Edit.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAUAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-08-13T08:09:34.374Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 36,
+              "Title": "Create.cshtml",
+              "DocumentMoniker": "C:\\Users\\higor\\OneDrive\\\u00C1rea de Trabalho\\NST Prog21 IEFP\\C# 10792 Pro.. ASP.NET Core MVC\\CProjetosMVCBiblio\\P1504_MVCBiblio3_PROG21\\Views\\Leitor\\Create.cshtml",
+              "RelativeDocumentMoniker": "P1504_MVCBiblio3_PROG21\\Views\\Leitor\\Create.cshtml",
+              "ToolTip": "C:\\Users\\higor\\OneDrive\\\u00C1rea de Trabalho\\NST Prog21 IEFP\\C# 10792 Pro.. ASP.NET Core MVC\\CProjetosMVCBiblio\\P1504_MVCBiblio3_PROG21\\Views\\Leitor\\Create.cshtml",
+              "RelativeToolTip": "P1504_MVCBiblio3_PROG21\\Views\\Leitor\\Create.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAUAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-08-13T07:45:03.207Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 37,
+              "Title": "appsettings.json",
+              "DocumentMoniker": "C:\\Users\\higor\\OneDrive\\\u00C1rea de Trabalho\\NST Prog21 IEFP\\C# 10792 Pro.. ASP.NET Core MVC\\CProjetosMVCBiblio\\P1504_MVCBiblio3_PROG21\\appsettings.json",
+              "RelativeDocumentMoniker": "P1504_MVCBiblio3_PROG21\\appsettings.json",
+              "ToolTip": "C:\\Users\\higor\\OneDrive\\\u00C1rea de Trabalho\\NST Prog21 IEFP\\C# 10792 Pro.. ASP.NET Core MVC\\CProjetosMVCBiblio\\P1504_MVCBiblio3_PROG21\\appsettings.json",
+              "RelativeToolTip": "P1504_MVCBiblio3_PROG21\\appsettings.json",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAwAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001642|",
+              "WhenOpened": "2025-08-12T09:19:35.782Z"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

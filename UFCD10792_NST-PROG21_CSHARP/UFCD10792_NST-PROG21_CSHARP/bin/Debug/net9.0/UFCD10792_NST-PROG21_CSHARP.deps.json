@@ -1,0 +1,23 @@
+{
+  "runtimeTarget": {
+    "name": ".NETCoreApp,Version=v9.0",
+    "signature": ""
+  },
+  "compilationOptions": {},
+  "targets": {
+    ".NETCoreApp,Version=v9.0": {
+      "UFCD10792_NST-PROG21_CSHARP/1.0.0": {
+        "runtime": {
+          "UFCD10792_NST-PROG21_CSHARP.dll": {}
+        }
+      }
+    }
+  },
+  "libraries": {
+    "UFCD10792_NST-PROG21_CSHARP/1.0.0": {
+      "type": "project",
+      "serviceable": false,
+      "sha512": ""
+    }
+  }
+}

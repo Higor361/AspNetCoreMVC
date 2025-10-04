@@ -1,0 +1,55 @@
+﻿@model IEnumerable<P1504_MVCBiblio3_PROG21.Models.Livro>
+
+@{
+    ViewData["Title"] = "Index";
+    Layout = "_Layout";
+}
+
+<h1>Index</h1>
+
+<p>
+    <a asp-action="Create">Create New</a>
+</p>
+<table class="table">
+    <thead>
+        <tr>
+            <th>
+                @Html.DisplayNameFor(model => model.IDLivro)
+            </th>
+            <th>
+                @Html.DisplayNameFor(model => model.Titulo)
+            </th>
+            <th>
+                @Html.DisplayNameFor(model => model.Autor)
+            </th>
+            <th>
+                @Html.DisplayNameFor(model => model.Cota)
+            </th>
+            <th></th>
+        </tr>
+    </thead>
+
+    <tbody>
+@foreach (var item in Model) {
+        <tr>
+                <td>
+                    @Html.DisplayFor(modelItem => item.IDLivro)
+                </td>
+            <td>
+                @Html.DisplayFor(modelItem => item.Titulo)
+            </td>
+            <td>
+                @Html.DisplayFor(modelItem => item.Autor)
+            </td>
+            <td>
+                @Html.DisplayFor(modelItem => item.Cota)
+            </td>
+            <td>
+                <a asp-action="Edit" asp-route-id="@item.IDLivro" class="btn btn-primary" >Edit</a> &nbsp;
+                <a asp-action="Details" asp-route-id="@item.IDLivro" class="btn btn-primary" >Details</a> &nbsp;
+                <a asp-action="Delete" asp-route-id="@item.IDLivro" class="btn btn-primary" >Delete</a>
+            </td>
+        </tr>
+}
+    </tbody>
+</table>

@@ -1,0 +1,2126 @@
+*******************************************************************
+*******************************************************************
+15. Aplicação ASP.Net Core - MVC
+    - Criação de controladores de MVC
+       - Controladores
+       - Ações
+       - Filtros de Ações
+    - Criação de vistas de MVC
+      - Vistas
+      - Vistas parciais
+    - Criação de modelos de MVC
+      - Modelos
+      - Integração com as vistas
+      - Validação
+      - Excepções
+*******************************************************************
+*******************************************************************
+
+*******************************************************************
+*******************************************************************
+Lab 15.01 - Introdução ao MVC
+*******************************************************************
+*******************************************************************
+
+Indice:
+--------------------------------------------------------------
+--------------------------------------------------------------
+
+00. Conceitos extra
+01. Criação do Projeto
+02. Lista de itens 
+    - Projecto ASP.NET Core - MVC
+03. Controlador
+    - Criação de um controlador MVC
+04. View
+    - Criação de uma Razor View
+05. Model
+    - Criar ficheiro de classe
+06. Modelo II
+    - Inserção de dados
+    - Apresentação de dados
+
+
+10. Conclusão
+
+
+
+***************************************************************
+
+
+
+
+
+
+
+00. Conceitos Introdutórios
+--------------------------------------------------------------
+--------------------------------------------------------------
+
+
+  -> Integração ao Nível da Interface
+
+  -> Desenvolvimento de Aplicações
+
+        - Instalação num SO
+        - Plataforma Web
+
+  -> Plataforma Web
+
+        Arquitetura Cliente/Servidor
+
+
+  -> Como deve ser gerada a interface de uma aplicação Web (UI)?
+
+     - No servidor
+     - No cliente
+     - De forma distribuída 
+
+
+  -> Geração da interface no servidor:
+     "Render UI from the server"
+
+
+     Como funciona?
+
+      • A interface do utilizador (UI) é totalmente renderizada 
+        no servidor. 
+      • O aplicativo da web é renderizado dinamicamente em
+        o servidor e chega ao cliente pronto para exibição.
+      • O cliente apenas interpreta o código HTML/HTML5 e CSS gerados.
+       
+        ◦ O HTML e CSS da interface do utilizador são gerados
+          dinamicamente no servidor em resposta a
+          uma solicitação do navegador.
+
+       
+     VantIdaden(s):
+      • Requisitos do cliente são mínimos porque o servidor 
+        trata da lógica e da geração da página.
+        - Ótimo para dispositivos de baixo custo. 
+        - Ótimo para Utilizadores com baixa largura de banda 
+          e com várias versões do navegador 
+          (compatibilidade do lado do cliente).
+
+     DesvantIdaden(s): 
+      • Servidor com maiores requisitos de hardware, o que o 
+        pode tornar mais caro.
+      • Interação com o utilizador é demorada porque 
+        cada atualização tem que ser gerada e
+        renderizada pelo servidor.
+
+
+     Utilização: 
+      • Essa abordIdadem é comumente usada para sites estáticos.
+         
+        
+  -> Geração da interface no cliente:
+     "Render UI from the client"
+
+
+
+     Como funciona?
+      • A interface do utilizador (UI) é renderizada pelo navegador do cliente.
+
+      • A interface do utilizador será dinamicamente
+        renderizado no navegador do cliente manipulando 
+        o DOM (Document Object Model)
+        de acordo, o que nos permitirá escrever código 
+        que pode alterar o documento
+        estrutura, estilo e conteúdo.
+
+
+
+     VantIdaden(s):
+      • O aplicativo é altamente interativo, pois a interface do utilizador
+        as atualizações são tratadas localmente e é mais barato, 
+        pois o custo de renderização da interface do utilizador é
+        descarregado para o cliente.
+
+      • O cliente também suporta a criação de aplicativos 
+        da Web progressivos, pois o modo offline ainda
+        proporcionar interatividade.
+
+
+     DesvantIdaden(s): 
+      • A desvantIdadem é que ele excluirá clientes que 
+        possuem dispositivos de baixo custo ou largura de banda 
+        e quando se trata de tempo de carregamento da lógica 
+        os utilizadors podem experimentar
+        latência, pois o código precisa ser baixado no cliente.
+
+     Utilização:
+      • Essa abordIdadem é comumente usada para painéis interativos 
+        ou aplicativos colaborativos.
+
+
+  -> AbordIdadem híbrida:
+     - usa a renderização da interface de utilizador do cliente e do servidor:
+
+
+
+  -> Geração da interface no servidor através de ASP.NET CORE:
+    
+     Ao usar a interface do utilizador renderizada pelo servidor, 
+     podemos escolher entre:
+       - Razor PIdades;
+       - Model View Controlador (MVC).
+
+
+  -> Model View Controlador (MVC).
+ 
+     O que é?
+       Model View Controlador (MVC) de "Model View Controller" é
+       uma arquitetura padrão de desenvolvimento de software.
+
+       Então MVC significa Model View Controller, 
+       que é um padrão de desenvolvimento de software 
+       comumente usado para desenvolver interfaces de utilizador 
+       que dividem a lógica do programa em 
+       três elementos interconectados.
+
+     Como funciona?
+       Usando o padrão MVC para sites, as solicitações são encaminhadas
+       para um Controller que é responsável por
+       contactar com o Modelo para realizar operações com os dados. 
+       Depois, o Controlador escolhe o View para exibir 
+       e fornecer os dados do Model.
+       A View renderiza a página final, com base na dados no modelo. 
+
+
+     💡 Os controladores não devem ser excessivamente complicados 
+        com muitas responsabilidades.
+        Para evitar que a lógica do controlador se torne 
+        excessivamente complexa, empurre a lógica de negócios 
+        para fora do controlador e para o domínio do modelo.
+
+     VantIdaden(s):
+       Escalabilidade:  
+         • Suporta o desacoplamento de detalhes de baixo nível e, 
+           por esse motivo, é ótimo para construir aplicativos grandes escaláveis.
+
+       Tempo e Custos de desenvolvimento:
+         • Melhor gestão da complexidade do aplicativo dividindo
+           um aplicativo no modelo, visualização e controlador.
+   
+       Maior controlo:
+         • Não usa formulários baseados em servidor ou estado de exibição.
+           Isso torna o framework com MVC ideal para programadores 
+           que desejam controle total sobre o comportamento de um aplicativo.
+
+       Testes:
+         • Fornece melhor suporte para desenvolvimento orientado a testes.
+
+Pedido 1.1 - Sem operação na Base de Dados
+
+                               1. Pedido               
+       Utilizador/Cliente Web ------------> Controller             Model
+                                               |        
+                                               |         
+                                               | 
+                                               |2. Escolhe
+                                               |   e lança a View
+                                 3. Página     V
+                              <------------   View
+                                de resposta
+                                (renderizada 
+                                 pela View) 
+
+
+
+
+Pedido 1.2 - Com operação na Base de Dados
+
+                               1. Pedido               2. Operação
+       Utilizador/Cliente Web ------------> Controller ----------> Model
+                                               |       <----------
+                                               |        3. Dados
+                                               | 
+                                               |4. Escolhe
+                                               |   e lança a View
+                                 5. Página     V
+                              <------------   View
+                                de resposta
+                                (renderizada 
+                                 pela View) 
+
+Resposta do Utilizador
+
+
+                               1. Pedido               2. Operação
+       Utilizador     Página  ------------> Controller ----------> Model
+       /Cliente Web     Web                    |       <----------
+                    Renderizada                |        3. Dados
+                                               | 
+                                               |4. Escolhe
+                                               |   e lança a View
+                                 5. Página     V
+                              <------------   View
+                                de resposta
+                                (renderizada 
+                                 pela View) 
+
+
+Os jogadores do jogo:
+
+• Os controladores são responsáveis ​​por trabalhar com o Modelo 
+  para realizar as ações do utilizador. o
+  o controlador escolhe a exibição a ser exibida e fornece os dados necessários.
+
+• O Modelo representa o estado do aplicativo e qualquer lógica de negócios 
+   ou operações que deve ser realizado por ele. 
+   É usado para recuperar e armazenar o estado do modelo em um
+   banco de dados, como banco de dados SQL Server. 
+   Também é usado para separação de lógica de negócios
+   a partir dos dados do aplicativo.
+
+• A Visualização trata da apresentação de dados e da interação do utilizador. 
+  Uma visualização é um modelo HTML
+  com marcas Razor incorporada. 
+  As marcas Razor são códigos que interIdadem com as marcas HTML
+  para produzir uma página da Web que é enviada ao cliente.
+
+  In ASP.NET Core MVC, views are .cshtml files that use the C# programming 
+  languIdade in Razor markup. Usually, view files are grouped into folders
+  Nomed for each of the controllers.
+
+
+Tipos de Projetos:
+
+    Data Driven Project <-> Data First Project
+
+    Code Driven Project <-> Code First Project
+
+
+************************************************************************
+
+
+
+01. Criação do Projeto
+--------------------------------------------------------------
+--------------------------------------------------------------
+ 
+
+  Para criar um projeto ASP.NET CORE MVC:
+
+01.01 Abrir o Visual Studio 2022
+01.02 "Create New Project"
+01.03 Definir o tipo de Projeto
+01.04 Escolher o item que contém:
+01.05 Preencher os dados do projeto
+01.06 Escolher a versão do ASP.NET Core.      
+01.07 Escolher o "template" do projeto
+
+
+
+
+
+01.01 Abrir o Visual Studio 2022
+01.02 "Create New Project"
+01.03 Definir o tipo de Projeto
+
+      Escolher
+
+      LanguIdades/LinguIdadens - C#
+      Plataform/Plataforma - All
+      Project Types/Tipos de Projetos - Web
+
+Vão aparecer duas hipóteses:
+
+      Desenvolvimento de Apps Com Razor PIdades
+      (Model-View-ViewModel):
+
+      ASP.NET Core Web App 
+
+      C# Linux macOS Windows Cloud Service Web
+
+E
+      Desenvolvimento de Apps Web MVC 
+
+      ASP.NET Core Web App (Model-View-Controller)
+
+      C# Linux macOS Windows Cloud Service Web
+
+
+
+
+01.04 Escolher o item que contém:
+
+      ASP.NET Core Web App (Model-View-Controller)
+
+      C# Linux macOS Windows Cloud Service Web
+
+      Clicar "Next".
+
+
+01.05 Preencher os dados do projeto
+
+      Project Nome:   P01_Turma_ASPNETC_MVC_App1
+                      P01_NST_PROG21_ASPNETC_MVC
+      Location:
+      Solution Nome:  P01_Turma_ASPNETC_MVC_App1
+                      P01_NST_PROG21_ASPNETC_MVC      
+
+      Clicar "Next".  
+
+
+
+01.06 Escolher a versão do ASP.NET Core.
+
+      Deve-se escolher a última versão estável.
+
+      ASP.NET  9.0
+
+      Authentication Type:
+          None
+
+      Marcar "Configure for HTTPS".
+      Não marcar "Enable "Docker".
+    
+       -> CREATE
+
+**************************************************************
+
+
+02. Lista de itens - Projecto ASP.NET Core - MVC
+--------------------------------------------------------------
+--------------------------------------------------------------
+
+
+02.01 Lista de itens - Visão Geral
+02.02 Parte Estática do Site
+02.03 Parte Dinâmica do Site
+02.04 Execução do projeto
+02.05 Acrescento de uma View
+02.06 Envio de uma cadeia de caracteres
+
+
+02.01 Lista de itens - Visão Geral
+-------------------------------------------------------------
+
+  Lista de itens - Projecto ASP.NET Core - MVC:
+
+      Project Nome
+      - Connected Services
+      - Dependencies
+      - Properties
+        - launchSettings.json  -> Settings dos servidores Web
+      - wwwroot                -> Parte estática do "site"
+      - Controllers
+        - HomeController.cs
+      - Models
+        - ErrorViewModel.cs
+      - Views 
+        - Home
+            Index.cshtml    
+            Privacy.cshtml          
+        - Shared 
+            _Layout.cshtml
+            _ValidationScriptsPartial.cshtml
+            Error.cshtml
+        - _ViewImports.cshtml
+        - _ViewStart.cshtml
+      - appsettings.json ----------------> Settings do projeto
+                                           Ligação a Base de dados
+      - Program.cs       ----------------> Entry-point
+      - Startup.cs (retirado em ASP.NET 6.0)  
+
+**************************************************************
+  
+02.02 Parte Estática do Site
+-------------------------------------------------------------
+
+     - wwwroot
+      - css
+      - js
+      - lib
+        - bootstrap
+          - dist 
+            - css  <--- Ficheiro: bootstrap.css 
+                        Com todas as classes do Bootstrap
+            - js
+      - jquery
+      - jquery-validation
+      - jquery-validation-unobtrusive
+
+**************************************************************
+
+
+02.03 Parte Dinâmica do Site
+-------------------------------------------------------------
+
+
+      - Views 
+        - Home
+            Index.cshtml    
+            Privacy.cshtml          
+        - Shared 
+            _Layout.cshtml     <------------ Header, Footer
+                                             Render Body
+            _ValidationScriptsPartial.cshtml
+            Error.cshtml
+        - _ViewImports.cshtml
+        - _ViewStart.cshtml
+
+
+
+Não Apagar os ficheiros que estão a mais
+
+
+
+**************************************************************
+
+
+
+
+02.04 Execução do projeto
+-------------------------------------------------------------
+
+    Testar sempre o projeto predefinido
+    para verificar se não houveram erros 
+    durante a sua criação.
+
+Testar links:
+
+https://localhost:7137/
+
+https://localhost:7137/Home/Privacy
+
+**************************************************************
+
+
+
+
+02.05 Acrescento de uma View
+-------------------------------------------------------------
+
+
+02.05.01 Criação da View
+02.05.02 Criação da Função no Controlador
+02.05.03 Atualização da Barra de Navegação
+02.05.04 Execução do projeto
+
+
+
+02.05.01 Criação da View
+
+
+  Na pasta "Views/Home" - TDR - Add - View 
+                                    - Razor View Empty
+
+  Nome:NST_PROG21
+
+// Conteúdo
+
+@*
+    For more information on enabling MVC for empty projects, 
+    visit https://go.microsoft.com/fwlink/?LinkID=397860
+*@
+@{
+    // Bloco de código C#
+    ViewData["Title"] = "NST-PROG21";
+}
+
+<h1>@ViewData["Title"]</h1>
+
+<h2 class="display-2"> Turma NST-PROG21</h2>
+
+<p>Página da turma NST-PROG21</p>
+
+
+02.05.02 Criação da Função no Controlador
+
+No "Controllers/HomeController.cs"
+
+Acrescentar a seguinte função:
+
+        // 2.3 Função "PROG21"
+        //     Vai ser executada quando se tenta aceder ao link "Privacy".
+        public IActionResult PROG21()
+        {
+            // Chamada à "View" "Views/Home/NST_PROG21.cshtml".
+            return View("NST_PROG21");  
+                   // Entre aspas - Nome da View
+        } // Fim da função.
+
+
+
+02.05.03 Atualização da Barra de Navegação
+
+ No ficheiro "Views/Shared/_Layout.cshtml",
+ na barra de navegação:
+
+   <li class="nav-item">
+       <a class="nav-link text-dark" asp-area=""
+         asp-controller="Home"
+         asp-action="PROG21">   NST-PROG21   </a>
+       </li>
+
+ 
+  Tag-Helpers
+    asp-controller="Home" -> definição do controlador
+    asp-action="PROG21"   -> Dentro do controlador, chama a
+                             a função com o nome "PROG21()".
+
+
+
+02.05.04 Execução do projeto
+
+   No Link "NST-PROG21 "
+   clicar para aceder à Página Web "NST-PROG21"
+   resultado da renderização (Compilação) da
+   View "NST_PROG21.cshtml".  
+
+   Link da View:
+    https://localhost:7006/Home/PROG21 
+                                  ^
+                                  |
+                            Função do controlador
+
+
+   User -> Browser - https://localhost:7006/Home/PROG21
+
+                     Controller -> HomeController
+
+                         Função -> procura função "PROG21()"
+
+                             Função devolve ação à VIEW com o  ~
+                             nome "NST_PROG21"
+
+                             Na Pasta:  Views\Home
+
+                             Chama a VIEW "NST_PROG21.cshtml"
+
+                             Que quando renderizada 
+
+                             Cria a página que é enviada ao "browser".
+
+                       
+        // 2.3 Função "PROG21"
+        //     Vai ser executada quando se tenta aceder ao link "Privacy".
+        public IActionResult PROG21()
+        {
+            // Chamada à "View" "Views/Home/NST_PROG21.cshtml".
+            return View("NST_PROG21");  
+                   // Entre aspas - Nome da View
+        } // Fim da função.
+              
+
+**************************************************************
+
+
+
+
+02.06 Envio de uma cadeia de caracteres
+-------------------------------------------------------------
+
+02.06.01 Criação da Função no Controlador
+02.06.02 Atualização da Barra de Navegação
+02.06.03 Execução do projeto
+
+
+
+02.06.01 Criação da Função no Controlador
+
+No "Controllers/HomeController.cs"
+
+Acrescentar a seguinte função:
+
+        // 2.4 Função "OlaMundo"
+        //     Vai ser executada quando se tenta aceder ao link "Ola".
+        public string OlaMundo()
+        {
+            return "Viva a turma NST_PROG21!";
+        } // Fim da função.
+
+
+
+02.06.02 Atualização da Barra de Navegação
+
+ No ficheiro "Views/Shared/_Layout.cshtml",
+ na barra de navegação:
+
+       <li class="nav-item">
+           <a class="nav-link text-dark" asp-area=""
+              asp-controller="Home"
+              asp-action="OlaMundo">   Olá Mundo!   </a>
+           </li>
+
+ 
+  Tag-Helpers
+    asp-controller="Home" -> definição do controlador
+    asp-action="OlaMundo" -> Dentro do controlador, chama a
+                             a função com o nome "OlaMundo()".
+
+02.06.03 Execução do projeto
+
+
+   No Link "Olá Mundo!"
+   clicar para aceder à função "OlaMundo()"
+   que apresenta uma página com a cadeia
+   "Viva a turma NST_PROG21!".
+
+   Link da View:
+    https://localhost:7006/Home/OlaMundo 
+                                  ^
+                                  |
+                            Função do controlador
+
+
+*******************************************************************
+
+
+
+
+
+03. Controlador
+    - Criação de um controlador MVC
+--------------------------------------------------------------
+--------------------------------------------------------------
+
+03.01 Ficheiro do Controlador Predefinido
+03.02 Criar um novo "Controller"
+03.03 Código do novo controlador
+03.04 Execução do projeto
+
+
+
+
+
+03.01 Ficheiro do Controlador Predefinido
+-------------------------------------------------------------
+
+using FirstMVCApp.Models;
+using Microsoft.AspNetCore.Mvc;
+using System.Diagnostics;
+
+namespace FirstMVCApp.Controllers
+{
+    public class HomeController : Controller
+    {
+        // 1. Dados
+        // 1.1 Declaração de objeto de "logging".
+        private readonly ILogger<HomeController> _logger;
+
+        // 2. Funções
+        // 2.1 Construtor do Controlador
+        //     Com Dependency Injection.
+        public HomeController(ILogger<HomeController> logger)
+        {
+            // Inicialização do "logger"
+            _logger = logger;
+        } // Fim da função
+
+
+        // 2.2 Função de Ação - asp-action da página _Layout
+        //     - Clique no link "Index"
+        //       lança a "View" do "Index"
+        public IActionResult Index()
+        {
+            return View();
+        } // Fim da função
+
+
+        // 2.3 Função de Ação - asp-action da página _Layout
+        //     - Clique no link "Privacy" 
+        //       lança a "View" do "Privacy"
+        public IActionResult Privacy()
+        {
+            return View();
+        } // Fim da função.
+
+        // 2.4 Função de Ação -
+        //     - Resposta em caso de Erro
+        [ResponseCache(Duration = 0, 
+         Location = ResponseCacheLocation.None, NoStore = true)]
+        public IActionResult Error()
+        {
+            return View(new ErrorViewModel { RequestId = Activity.Current?.Id ?? HttpContext.TraceIdentifier });
+        } // Fim da função.
+
+    } // Fim da classe
+}  // Fim do "namespace".
+
+**************************************************************
+
+
+
+
+03.02 Criar um novo "Controller"
+-------------------------------------------------------------
+
+  Pasta "Controllers"
+  -> TDR -> Add
+  -> Controller
+  -> MVC Controller Empty -> Add
+  -> Digitar nome: OlaMundoController.cs  
+  -> Add 
+
+
+  De notar que deve colocar sempre a palavra "Controller" no fim.
+
+
+**************************************************************
+
+
+
+
+03.03 Código do novo controlador
+-------------------------------------------------------------
+
+  Código a acrescentar:
+ 
+  // OlaMundoController.cs 
+
+using Microsoft.AspNetCore.Mvc;
+
+namespace P01_NST_PROG21_ASPNETC_MVC.Controllers
+{
+    public class OlaMundoController : Controller
+    {
+
+        // 1. Dados
+
+
+        // 2. Funções
+        /*
+        // 2.1 Função predefinida
+        public IActionResult Index()
+        {
+            return View();
+        } // Fim da função.
+        */
+
+        // 2.2 Função criada que é executada logo 
+        //     que o controlador é chamado.
+        //     https://localhost:7171/OlaMundo
+        public string Index()
+        {
+            return "Esta é uma página Index!";
+
+        } // Fim da função.
+
+        // 2.3 Função criada que é executada logo 
+        //     que o controlador é chamado com a nova página.
+        //     https://localhost:7171/OlaMundo/Ola
+        public string Ola()
+        {
+            return "Cadeia devolvida pela função Ola()!";
+
+        } // Fim da função.
+
+
+
+    } // Fim da classe
+}  // Fim do "namespace".
+
+
+**************************************************************
+
+
+
+
+
+03.04 Execução do projeto
+-------------------------------------------------------------
+
+-> Quando executa o projeto aparece a mesma página do 
+   HomeController.
+
+
+-> Para ver as Views do novo controlador:
+
+
+Action: index  
+https://localhost:7171/OlaMundo
+
+  Aparece página com o texto:
+
+   Esta é uma página Index!
+
+
+Action: Ola
+https://localhost:7171/OlaMundo/Ola
+
+  Aparece página com o texto:
+
+   Cadeia devolvida pela função Ola()!
+
+
+Devolve frases pois não se têm Views.
+
+************************************************************************
+
+
+
+
+04. View
+    - Criação de uma Razor View
+--------------------------------------------------------------
+--------------------------------------------------------------
+
+
+04.01 Dentro da pasta "Views"
+      Criar pasta "OlaMundo"
+04.02 Dentro da pasta "Views\OlaMundo"
+      Criar a View "Index"
+04.03 Conteúdo da View 
+      "Views\OlaMundo\Index.cshtml"
+04.04 Atualização do ficheiro do
+      controlador "OlaMundoController.cs"
+04.05 Execução do projeto
+04.06 Atualização da Barra de Navegação
+04.07 Execução do projeto
+04.08 Atualização do "Program.cs"
+04.09 Execução do projeto
+04.10 Nova View "Hello" 
+      -> Atualização "OlaMundoController.cs"
+      -> Hello action
+04.11 Execução do projeto
+
+
+
+
+04.01 Dentro da pasta "Views"
+      Criar pasta "OlaMundo"
+-------------------------------------------------------------
+
+
+        Dentro da pasta "Views"
+        TDR -> Add -> New Folder
+         -> "OlaMundo"
+
+
+**************************************************************
+
+
+
+
+04.02 Dentro da pasta "Views\OlaMundo"
+      Criar a View "Index"
+-------------------------------------------------------------
+
+  Pasta "Views\OlaMundo"
+  -> TDR -> Add
+  -> View
+  -> Razor View Empty -> Add
+  -> Digitar nome: Index.cshtml   
+  -> Add
+
+
+**************************************************************
+
+
+
+
+04.03 Conteúdo da View 
+      "Views\OlaMundo\Index.cshtml"
+-------------------------------------------------------------
+
+// Antes
+// Ficheiro "Views\OlaMundo\Index.cshtml"
+
+@*
+    For more information on enabling MVC for empty projects, visit https://go.microsoft.com/fwlink/?LinkID=397860
+*@
+@{
+}
+
+
+
+
+// Depois
+// Ficheiro "Views\OlaMundo\Index.cshtml"
+
+@*
+    For more information on enabling MVC for empty projects, visit https://go.microsoft.com/fwlink/?LinkID=397860
+*@
+@{
+
+
+// Bloco de código C#
+    ViewData["Title"] = "Ola Mundo!";
+}
+
+
+<h1>Ola Mundo!</h1>
+<p> Esta é a página inicial do Controlador "OlaMundo"! </p>
+
+
+**************************************************************
+
+
+
+
+04.04 Atualização do ficheiro do
+      controlador "OlaMundoController.cs "
+-------------------------------------------------------------
+
+
+  Código a acrescentar:
+ 
+  // OlaMundoController.cs 
+
+using Microsoft.AspNetCore.Mvc;
+
+namespace P01_NST_PROG21_ASPNETC_MVC.Controllers
+{
+    public class OlaMundoController : Controller
+    {
+
+        // 1. Dados
+
+
+        // 2. Funções
+        
+        // 2.1 Função predefinida  <- DESCOMENTAR
+        // Vai chamar a VIEW com o mesmo nome
+        public IActionResult Index()
+        {
+            return View();    // 01. ACRESCENTAR
+        } // Fim da função.
+        
+
+        // 02. COMENTAR ESTA FUNÇÂO
+        /*
+        // 2.2 Função criada que é executada logo 
+        //     que o controlador é chamado.
+        //     https://localhost:7171/OlaMundo
+        public string Index()
+        {
+            return "Esta é uma página Index!";
+
+        } // Fim da função.
+        */
+
+        // 2.3 Função criada que é executada logo 
+        //     que o controlador é chamado com a nova página.
+        //     https://localhost:7171/OlaMundo/Ola
+        public string Ola()
+        {
+            return "Cadeia devolvida pela função Ola()!";
+
+        } // Fim da função.
+
+
+
+    } // Fim da classe
+}  // Fim do "namespace".
+
+**************************************************************
+
+
+
+
+
+
+04.05 Execução do projeto
+-------------------------------------------------------------
+
+-> Quando executa o projeto aparece a mesma página do 
+   HomeController.
+
+
+-> Para ver as Views do novo controlador:
+
+Action: Index 
+https://localhost:7171/OlaMundo
+
+  Aparece a página renderizada da View.
+
+   -> ATENÇÃO: Com o menu do Controlador Home
+
+
+Action: Ola
+https://localhost:7171/OlaMundo/Ola
+
+  Aparece página com o texto:
+
+   Cadeia devolvida pela função Ola()!
+
+
+**************************************************************
+
+04.06 Atualização da Barra de Navegação
+-------------------------------------------------------------
+
+Ficheiro do Layout da View
+
+Ficheiro: "Views\Shred\_Layout.cshtml"
+
+-> Bloco do Cabeçalho
+   Que contém a barra de navegação:
+    Atenção aos itens que contém o controlador "Home". 
+
+       
+
+    <header>
+        <nav class="navbar navbar-expand-sm navbar-toggleable-sm navbar-light bg-white border-bottom box-shadow mb-3">
+            <div class="container-fluid">
+                <a class="navbar-brand" asp-area="" 
+                               asp-controller="Home" 
+                               asp-action="Index">P01_Turma_ASPNETC_MVC_App1</a>
+
+                <button class="navbar-toggler" type="button" 
+                        data-bs-toggle="collapse" 
+                        data-bs-target=".navbar-collapse" 
+                        aria-controls="navbarSupportedContent"
+                        aria-expanded="false" 
+                        aria-label="Toggle navigation">
+                    <span class="navbar-toggler-icon"></span>
+                </button>
+
+                <div class="navbar-collapse collapse d-sm-inline-flex justify-content-between">
+                    <ul class="navbar-nav flex-grow-1">
+                        <li class="nav-item">
+                            <a class="nav-link text-dark" 
+                               asp-area="" 
+                               asp-controller="Home" 
+                               asp-action="Index">Home</a>
+                        </li>
+                        <li class="nav-item">
+                            <a class="nav-link text-dark" 
+                               asp-area="" 
+                               asp-controller="Home" 
+                               asp-action="Privacy">Privacy</a>
+                        </li>
+                        <li class="nav-item">
+                            <a class="nav-link text-dark" 
+                               asp-area="" 
+                               asp-controller="Home" 
+                               asp-action="PROG21">Nova Página PROG21</a>
+                        </li>
+
+                    </ul>
+                </div>
+            </div>
+        </nav>
+    </header>
+
+
+   -> Acrescentar os itens para o controlador "OlaMundo".
+
+                        //////////////////////////////////////////
+                        // ACRESCENTAR
+                        //////////////////////////////////////////
+                        <li class="nav-item">
+                            <a class="nav-link text-dark" 
+                               asp-area="" 
+                               asp-controller="OlaMundo" 
+                               asp-action="Index">Index Ola Mundo!</a>
+                        </li>
+                        <li class="nav-item">
+                            <a class="nav-link text-dark" 
+                               asp-area="" 
+                               asp-controller="OlaMundo" 
+                               asp-action="Ola">View Ola</a>
+                        </li>
+
+
+
+-> No Final
+
+
+    <header>
+        <nav class="navbar navbar-expand-sm navbar-toggleable-sm navbar-light bg-white border-bottom box-shadow mb-3">
+            <div class="container-fluid">
+                <a class="navbar-brand" asp-area="" 
+                               asp-controller="Home" 
+                               asp-action="Index">P01_Turma_ASPNETC_MVC_App1</a>
+
+                <button class="navbar-toggler" type="button" 
+                        data-bs-toggle="collapse" 
+                        data-bs-target=".navbar-collapse" 
+                        aria-controls="navbarSupportedContent"
+                        aria-expanded="false" 
+                        aria-label="Toggle navigation">
+                    <span class="navbar-toggler-icon"></span>
+                </button>
+
+                <div class="navbar-collapse collapse d-sm-inline-flex justify-content-between">
+                    <ul class="navbar-nav flex-grow-1">
+                        <li class="nav-item">
+                            <a class="nav-link text-dark" 
+                               asp-area="" 
+                               asp-controller="Home" 
+                               asp-action="Index">Home</a>
+                        </li>
+                        <li class="nav-item">
+                            <a class="nav-link text-dark" 
+                               asp-area="" 
+                               asp-controller="Home" 
+                               asp-action="Privacy">Privacy</a>
+                        </li>
+                        <li class="nav-item">
+                            <a class="nav-link text-dark" 
+                               asp-area="" 
+                               asp-controller="Home" 
+                               asp-action="PROG21">Nova Página PROG21</a>
+                        </li>
+                        //////////////////////////////////////////
+                        // ACRESCENTAR
+                        //////////////////////////////////////////
+                        <li class="nav-item">
+                            <a class="nav-link text-dark" 
+                               asp-area="" 
+                               asp-controller="OlaMundo" 
+                               asp-action="Index">Index Ola Mundo!</a>
+                        </li>
+                        <li class="nav-item">
+                            <a class="nav-link text-dark" 
+                               asp-area="" 
+                               asp-controller="OlaMundo" 
+                               asp-action="Ola">View Ola</a>
+                        </li>
+                    </ul>
+                </div>
+            </div>
+        </nav>
+    </header>
+
+
+**************************************************************
+
+
+04.07 Execução do projeto
+-------------------------------------------------------------
+
+-> Quando executa o projeto aparece a mesma página do 
+   HomeController.
+
+
+-> Para ver as Views do novo controlador:
+
+Action: Index 
+https://localhost:7171/OlaMundo
+
+  Aparece a página renderizada da View.
+
+   -> ATENÇÃO: Com o menu Completo!!
+
+
+Action: Ola
+https://localhost:7171/OlaMundo/Ola
+
+  Aparece página com o texto:
+
+   Cadeia devolvida pela função Ola()!
+
+
+**************************************************************
+
+
+
+
+04.08 Atualização do "Program.cs"
+-------------------------------------------------------------
+
+Para que o controlador "Home" seja o "OlaMundoController"
+
+No ficheiro "Program.cs"
+
+Alterar:
+
+app.MapControllerRoute(
+    Nome: "default",
+    pattern: "{controller=Home}/{action=Index}/{id?}")
+    .WithStaticAssets();
+       //                       Chama a função Index
+
+Para:
+
+app.MapControllerRoute(
+    Nome: "default",
+    pattern: "{controller=OlaMundo}/{action=Index}/{id?}")
+    .WithStaticAssets();
+
+De notar que a palavra "Controller" não aparece. 
+
+Vai funcionar pois já existe a View.
+
+
+**************************************************************
+
+
+
+
+
+
+
+
+
+
+04.09 Execução do projeto
+-------------------------------------------------------------
+
+-> Quando executa o projeto aparece a página Index do 
+   OlaMundoController.
+
+   -> ATENÇÃO: Com o menu Completo!!
+
+**************************************************************
+
+
+
+
+04.10 Nova View "Ola" 
+      -> Atualização "OlaMundoController.cs"
+      -> Ola action
+-------------------------------------------------------------
+
+
+  Pasta "Views\OlaMundo"
+  -> TDR -> Add
+  -> View
+  -> Razor View Empty -> Add
+  -> Digitar nome: Ola.cshtml   
+  -> Add
+
+
+// Depois
+// Ficheiro "Views\OlaMundo\Hello.cshtml"
+
+@*
+    For more information on enabling MVC for empty projects, 
+    visit https://go.microsoft.com/fwlink/?LinkID=397860
+*@
+@{
+
+// Bloco de código C#
+    ViewData["Title"] = "View Ola!";
+}
+
+<h1> View Ola do Controlador OlaMundo!</h1>
+<p> Esta é a página "Ola" do controlador OlaMundo!</p>
+
+
+
+
+Código a acrescentar:
+ 
+ // OlaMundoController.cs 
+
+using Microsoft.AspNetCore.Mvc;
+
+namespace P01_NST_PROG21_ASPNETC_MVC.Controllers
+{
+    public class OlaMundoController : Controller
+    {
+
+        // 1. Dados
+
+
+        // 2. Funções
+        
+        // 2.1 Função predefinida 
+        // Vai chamar a VIEW com o mesmo nome
+        public IActionResult Index()
+        {
+            return View();
+        } // Fim da função.
+        
+
+        // 2.2 Função predefinida  <- 01. ACRESCENTAR
+        // Vai chamar a VIEW com o mesmo nome
+        public IActionResult Ola()
+        {
+            return View();
+        } // Fim da função.
+     
+
+
+        /*
+        // 2.3 Função criada que é executada logo - COMENTAR
+        //     que o controlador é chamado.
+        //     https://localhost:7171/OlaMundo
+        public string Index()
+        {
+            return "This is the Index pIdade";
+
+        } // Fim da função.
+        */
+
+        // 02. COMENTAR
+        /*
+        // 2.4 Função criada que é executada logo   -> COMENTAR
+        //     que o controlador é chamado com a nova página.
+        //     https://localhost:7171/OlaMundo/Hello
+        public string Hello()
+        {
+            return "Who's there?";
+
+        } // Fim da função.
+        */
+
+
+    } // Fim da classe
+}  // Fim do "namespace".
+
+
+************************************************************************
+
+
+04.11 Execução do projeto
+-------------------------------------------------------------
+
+-> Quando executa o projeto aparece a página Index do 
+   OlaMundoController.
+
+   -> Clique no link do menu -> View Ola
+
+**************************************************************
+
+
+
+
+05. Modelo 
+    - Criar ficheiro de classe
+--------------------------------------------------------------
+--------------------------------------------------------------
+
+05.01 Dentro da pasta "Models"
+      criar ficheiro de classe: 
+      "ClasseCao"
+05.02 Ficheiro "ClasseCao"
+05.03 Atualização do ficheiro do controlador
+      "OlaMundoController.cs"
+05.04 Atualização do ficheiro da View
+      "Views/OlaMundo/Index.cshtml"
+      para receber os dados do objeto 
+05.05 Execução do projeto
+05.06 Atualização da navegação
+05.07 Execução do projeto
+
+
+
+05.01 Dentro da pasta "Models"
+      criar ficheiro de classe: 
+      "ClasseCao"
+-------------------------------------------------------------
+
+    - Na Pasta "Models"
+        -> TDR -> Add -> Class
+           -> "ClasseCao"
+
+
+   ViewModel 
+   -> dados que podem ser apresentados por uma View
+
+   Model
+   -> Dados acedidos pelo controlador
+
+**************************************************************
+
+
+05.02 Ficheiro "ClasseCao"
+-------------------------------------------------------------
+
+    - Digitar o seguinte código:
+
+    public class ClasseCao
+    {
+        public string Nome { get; set; }
+        public int Idade { get; set; }
+
+    } // Fim da classe
+
+    - No final fica:
+
+
+namespace P01_NST_PROG21_ASPNETC_MVC.Models
+{
+    public class ClasseCao
+    {
+        public string Nome { get; set; }
+        public int Idade { get; set; }
+
+    } // Fim da classe
+} // Fim do namespace
+
+
+**************************************************************
+
+
+
+
+05.03 Atualização do ficheiro do controlador
+      "OlaMundoController.cs"
+-------------------------------------------------------------
+
+using Microsoft.AspNetCore.Mvc;
+// ACRESCENTAR para aceder aos Modelos
+using P01_NST_PROG21_ASPNETC_MVC.Models;
+
+namespace P01_NST_PROG21_ASPNETC_MVC.Controllers
+{
+    public class OlaMundoController : Controller
+    {
+
+        // 1. Dados
+
+        // 2. Funções
+
+        // 2.1 Função predefinida: "Action" Index
+        // Vai chamar a VIEW com o mesmo nome
+        public IActionResult Index()
+        {
+            // ACRESCENTAR:
+            // Declaração de um objeto de n ome "dog"
+            // da classe "ClasseCao".
+            ClasseCao dog = new ClasseCao() { Nome = "Sif", Idade = 2 };
+
+            return View(dog);
+        } // Fim da função.
+
+
+        // 2.2 Função "Action" Hello
+        // Vai chamar a VIEW com o mesmo nome
+        public IActionResult Ola()
+        {
+            return View();
+            // return View("Ola.cshtml"); -> para chamar uma View especifica
+        } // Fim da função.
+
+    } // Fim da classe
+}  // Fim do "namespace".
+
+
+**************************************************************
+
+
+
+
+05.04 Atualização do ficheiro da View
+      "Views/OlaMundo/Index.cshtml"
+      para receber os dados do objeto 
+-------------------------------------------------------------
+
+<!-- ACRESCENTAR O MODELO -->
+<!-- arroba -> para introduzir C# -->
+@*
+    @model P01_Turma_ASPNETC_MVC_App1.Models.ClasseCao
+*@
+@model P01_NST_PROG21_ASPNETC_MVC.Models.ClasseCao
+
+
+@*
+    For more information on enabling MVC for empty projects, 
+     visit https://go.microsoft.com/fwlink/?LinkID=397860
+*@
+@{
+
+    // Bloco de código C#
+    ViewData["Title"] = "Ola Mundo!";
+}
+
+
+<h1>  Hello World  </h1>
+<p> Esta é a página Index do Controlador OlaMundo </p>
+<!-- ACRESCENTAR PARA ACEDER AOS DADOS  -->
+<h2> Dados </h2>
+<h3>O cão chama-se @Model.Nome e tem @Model.Idade anos.</h3>
+
+
+
+**************************************************************
+
+
+
+
+05.05 Execução do projeto
+-------------------------------------------------------------
+
+-> Quando executa o projeto aparece a página Index do 
+   OlaMundoController.
+
+   Clicando no Index da barra de navegação 
+   perde-se o acesso.
+
+
+**************************************************************
+
+
+
+
+05.06 Atualização da navegação
+-------------------------------------------------------------
+
+// Ficheiro: "Views\Shared\_Layout.cshtml"
+// Alterar a parte da navegação de
+
+        <nav class="navbar navbar-expand-sm navbar-toggleable-sm navbar-light bg-white border-bottom box-shadow mb-3">
+            <div class="container-fluid">
+                <a class="navbar-brand" asp-area="" asp-controller="Home" asp-action="Index">P01_NST_PROG21_ASPNETC_MVC</a>
+                <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target=".navbar-collapse" aria-controls="navbarSupportedContent"
+                        aria-expanded="false" aria-label="Toggle navigation">
+                    <span class="navbar-toggler-icon"></span>
+                </button>
+                <div class="navbar-collapse collapse d-sm-inline-flex justify-content-between">
+                    <ul class="navbar-nav flex-grow-1">
+                        <li class="nav-item">
+                            <a class="nav-link text-dark" asp-area="" asp-controller="Home" asp-action="Index">Home</a>
+                        </li>
+                        <li class="nav-item">
+                            <a class="nav-link text-dark" asp-area="" asp-controller="Home" asp-action="Privacy">Privacy</a>
+                        </li>
+                    </ul>
+                </div>
+            </div>
+        </nav>
+
+// Para o novo controller
+
+
+        <nav class="navbar navbar-expand-sm navbar-toggleable-sm navbar-light bg-white border-bottom box-shadow mb-3">
+            <div class="container-fluid">                            AQUI
+                <a class="navbar-brand" asp-area="" asp-controller="OlaMundo" asp-action="Index">P01_NST_PROG21_ASPNETC_MVC</a>
+                <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target=".navbar-collapse" aria-controls="navbarSupportedContent"
+                        aria-expanded="false" aria-label="Toggle navigation">
+                    <span class="navbar-toggler-icon"></span>
+                </button>
+                <div class="navbar-collapse collapse d-sm-inline-flex justify-content-between">
+                    <ul class="navbar-nav flex-grow-1">
+                        <li class="nav-item">                                          AQUI
+                            <a class="nav-link text-dark" asp-area="" asp-controller="OlaMundo" asp-action="Index">Dog</a>
+                        </li>
+                        <li class="nav-item">
+                            <a class="nav-link text-dark" asp-area="" asp-controller="Home" asp-action="Privacy">Privacy</a>
+                        </li>
+                    </ul>
+                </div>
+            </div>
+        </nav>
+
+
+**************************************************************
+
+
+05.07 Execução do projeto
+-------------------------------------------------------------
+
+-> Quando executa o projeto aparece a página Index do 
+   OlaMundoController.
+
+   Clicando no Dog da barra de navegação 
+   acede-se ao "Index" do  "OlaMundoController".
+
+
+************************************************************************
+
+
+
+06. Modelo II
+    - Inserção de dados
+    - Apresentação de dados
+--------------------------------------------------------------
+--------------------------------------------------------------
+
+
+06.01 Criação da Razor View "Create" 
+06.02 Atualização da Navegação
+      "View\Shared\_Layout.cshtml"
+06.03 Código da Razor View "Create"
+      - Form 
+06.04 Processar dados do Form 
+06.05 Execução do Projeto
+06.06 Processar dados do Form 
+      Atualização do controller 
+06.07 Execução do Projeto
+06.08 Guardar dados do Form
+      Atualização do controller 
+06.09 Guardar dados do Form II
+      Atualização da View Index 
+06.10 Execução do Projeto
+
+
+
+
+06.01 Criação da Razor View "Create"  
+-------------------------------------------------------------
+
+  Pasta "Views\OlaMundo"
+  -> TDR -> Add
+  -> View
+  -> Razor View Empty -> Add
+  -> Digitar nome: Create.cshtml   
+  -> Add
+
+
+**************************************************************
+
+
+
+
+06.02 Atualização da Navegação
+      "View\Shared\_Layout.cshtml"
+-------------------------------------------------------------
+
+        <nav class="navbar navbar-expand-sm navbar-toggleable-sm navbar-light bg-white border-bottom box-shadow mb-3">
+            <div class="container-fluid">                            AQUI
+                <a class="navbar-brand" asp-area="" asp-controller="OlaMundo" asp-action="Index">P01_NST_PROG21_ASPNETC_MVC</a>
+                <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target=".navbar-collapse" aria-controls="navbarSupportedContent"
+                        aria-expanded="false" aria-label="Toggle navigation">
+                    <span class="navbar-toggler-icon"></span>
+                </button>
+                <div class="navbar-collapse collapse d-sm-inline-flex justify-content-between">
+                    <ul class="navbar-nav flex-grow-1">
+                        <li class="nav-item">                                          AQUI
+                            <a class="nav-link text-dark" asp-area="" asp-controller="OlaMundo" asp-action="Index">Dog</a>
+                        </li>
+                        
+                        <!-- ACRESCENTAR -->
+                        <li class="nav-item">                                         
+                            <a class="nav-link text-dark" asp-area="" asp-controller="OlaMundo" 
+                                                                      asp-action="Create">Inserir Cão</a>
+                        </li>
+                        <!-- FIM DO ACRESCENTAR -->
+
+                        <li class="nav-item">
+                            <a class="nav-link text-dark" 
+                                     asp-area="" asp-controller="Home" 
+                                     asp-action="Privacy">Privacy</a>
+                        </li>
+                    </ul>
+                </div>
+            </div>
+        </nav>
+
+
+
+**************************************************************
+
+
+06.03 Código da Razor View "Create"
+      - Form 
+-------------------------------------------------------------
+
+<!-- ACRESCENTAR para usar o Model -->
+@model ClasseCao
+
+
+<h1>Create</h1>
+<hr />
+<div class="row">
+	<div class="col-6"> <!-- Metade da largura: 6-->
+            <!-- CARD DIV: 3 DIVS: HEADER, BODY, FOOTER -->
+		<div class="card">
+		   <div class="card-header">
+          	      <h5>Create a new dog</h5>
+		   </div>
+		   <div class="card-body">
+				<form asp-controller="OlaMundo" 
+                                      asp-action="CriarCao" 
+                                      method="post"> 
+					<div class="mb-3"> <!-- mb-3 = margin-bottom 3 -->
+						<label class="form-label">Cão - Nome</label>
+						<input asp-for=Nome type="text" class="form-control" />
+                                                <!-- Data binding -> asp-for para o Nome do Model -->
+					</div>
+
+					<div class="mb-3">
+						<label class="form-label">Cão - Idade</label>
+						<input asp-for=Idade type="number" class="form-control" />
+                                                <!-- Data binding -> asp-for para a Idade do Model -->
+					</div>
+
+					<div class="mb-3">
+						<button type="submit" class="btn btn-primary">Save</button>
+					</div>
+
+				</form>
+			</div>
+
+			<div class="card-footer">
+			</div>
+		</div>
+	</div>
+</div>
+
+**************************************************************
+
+
+06.04 Processar dados do Form 
+      Atualização do controller 
+-------------------------------------------------------------
+
+// Ficheiro: "OlaMundoController.cs":
+
+
+using Microsoft.AspNetCore.Mvc;
+// ACRESCENTAR para aceder aos Modelos
+using P01_NST_PROG21_ASPNETC_MVC.Models;
+
+namespace P01_NST_PROG21_ASPNETC_MVC.Controllers
+{
+    public class OlaMundoController : Controller
+    {
+
+        // 1. Dados
+
+
+        // 2. Funções
+
+        // 2.1 Função predefinida: "Action" Index
+        // Vai chamar a VIEW com o mesmo nome
+        public IActionResult Index()
+        {
+            
+            // Declaração de um objeto de n ome "dog"
+            // da classe "ClasseCao".
+            ClasseCao dog = new ClasseCao() { Nome = "Sif", Idade = 2 };
+
+            return View(dog);
+        } // Fim da função.
+
+
+
+        // 2.2 Função "Action" Ola
+        // Vai chamar a VIEW com o mesmo nome
+        public IActionResult Ola()
+        {
+            return View();
+            // return View("Ola.cshtml"); -> para chamar uma View especifica
+        } // Fim da função.
+
+
+        // 2.3 Função "Action" Create
+        // Vai chamar a VIEW com o mesmo nome
+        public IActionResult Create()
+        {
+            // Declaração de um objeto
+            var dogVm = new ClasseCao();
+            // Envia o objeto à View
+            return View(dogVm);  // Data binding
+        } // Fim da função.
+
+        // 2.4 Função de Processamento dos 
+        //     dados do formulário
+        public IActionResult CriarCao(ClasseCao Cao)
+        { // <---- COLOCAR AQUI UM BREAKPOINT
+
+            
+
+          return null;
+        } // Fim da função.
+
+
+    } // Fim da classe
+}  // Fim do "namespace".
+
+**************************************************************
+
+
+
+
+06.05 Execução do Projeto 
+-------------------------------------------------------------
+
+  Clicar no link CREATE
+
+  Inserir dados e submeter
+
+  Para no breakpoint
+
+  Pairar sobre o argumento da função "CriarCao()"
+  para observar os dados submetidos
+  clicando no triângulo.
+
+**************************************************************
+
+
+
+06.06 Processar dados do Form 
+      Atualização do controller 
+-------------------------------------------------------------
+
+// Ficheiro "OlaMundoController.cs"
+
+using Microsoft.AspNetCore.Mvc;
+// ACRESCENTAR para aceder aos Modelos
+using P01_NST_PROG21_ASPNETC_MVC.Models;
+
+namespace P01_NST_PROG21_ASPNETC_MVC.Controllers
+{
+    public class OlaMundoController : Controller
+    {
+
+        // 1. Dados
+        // ACRESCENTAR
+        // 1.1 Declaração de objeto de "caes" da classe ClasseCao
+        private static List<ClasseCao> caes = new List<ClasseCao>();
+
+        // 2. Funções
+
+        // 2.1 Função predefinida: "Action" Index
+        // Vai chamar a VIEW com o mesmo nome
+        public IActionResult Index()
+        {
+            
+            // Declaração de um objeto de n ome "dog"
+            // da classe "ClasseCao".
+            ClasseCao dog = new ClasseCao() { Nome = "Sif", Idade = 2 };
+
+            return View(dog);
+        } // Fim da função.
+
+
+
+        // 2.2 Função "Action" Ola
+        // Vai chamar a VIEW com o mesmo nome
+        public IActionResult Ola()
+        {
+            return View();
+            // return View("Ola.cshtml"); -> para chamar uma View especifica
+        } // Fim da função.
+
+
+        // 2.3 Função "Action" Create
+        // Vai chamar a VIEW com o mesmo nome
+        public IActionResult Create()
+        {
+            // Declaração de um objeto
+            var dogVm = new ClasseCao();
+            // Envia o objeto à View
+            return View(dogVm);  // Data binding
+        } // Fim da função.
+
+        // 2.4 Função de Processamento dos 
+        //     dados do formulário
+        public IActionResult CriarCao(ClasseCao cao)
+        {
+            // Acrescenta o objeto ao vetor
+            caes.Add(cao);
+            // Chama a função "Index()" que redirecciona para a View.
+            return RedirectToAction(nameof(Index));
+        } // Fim da função.
+
+
+    } // Fim da classe
+}  // Fim do "namespace".
+
+**************************************************************
+
+
+
+06.07 Execução do Projeto 
+-------------------------------------------------------------
+
+  Clicar no link CREATE
+
+  Inserir dados e submeter
+  Ver os resultados 
+                      -> Não aparecem!!
+
+
+**************************************************************
+
+
+
+06.08 Guardar dados do Form 
+      Atualização do controller 
+-------------------------------------------------------------
+
+// Ficheiro "OlaMundoController.cs"
+
+using Microsoft.AspNetCore.Mvc;
+// ACRESCENTAR para aceder aos Modelos
+using P01_NST_PROG21_ASPNETC_MVC.Models;
+
+namespace P01_NST_PROG21_ASPNETC_MVC.Controllers
+{
+    public class OlaMundoController : Controller
+    {
+
+        // 1. Dados
+        // 1.1 Declaração de objeto de "caes" da classe ClasseCao
+        private static List<ClasseCao> caes = new List<ClasseCao>();
+
+        // 2. Funções
+
+        ////////////////////////
+        // ALTERAR
+        ////////////////////////
+        // 2.1 Função predefinida: "Action" Index
+        // Vai chamar a VIEW com o mesmo nome
+        public IActionResult Index()
+        {
+            // ALTERAR
+            return View(caes);
+        } // Fim da função.
+
+
+
+        // 2.2 Função "Action" Ola
+        // Vai chamar a VIEW com o mesmo nome
+        public IActionResult Ola()
+        {
+            return View();
+            // return View("Ola.cshtml"); -> para chamar uma View especifica
+        } // Fim da função.
+
+
+        // 2.3 Função "Action" Create
+        // Vai chamar a VIEW com o mesmo nome
+        public IActionResult Create()
+        {
+            // Declaração de um objeto
+            var dogVm = new ClasseCao();
+            // Envia o objeto à View
+            return View(dogVm);  // Data binding
+        } // Fim da função.
+
+
+        // 2.4 Função de Processamento dos 
+        //     dados do formulário
+        public IActionResult CriarCao(ClasseCao cao)
+        {
+            // Acrescenta o objeto ao vetor
+            caes.Add(cao);
+            // Chama a função "Index()" que redirecciona para a View.
+            return RedirectToAction(nameof(Index));
+        } // Fim da função.
+
+
+    } // Fim da classe
+}  // Fim do "namespace".
+
+**************************************************************
+
+
+
+
+06.09 Guardar dados do Form II
+      Atualização da View Index
+-------------------------------------------------------------
+
+// Ficheiro: "View/OlaMundo/Index.cshtml"
+
+// ACRESCENTAR
+@model List<P01_NST_PROG21_ASPNETC_MVC.Models.ClasseCao>
+
+@*
+    For more information on enabling MVC for empty projects, 
+     visit https://go.microsoft.com/fwlink/?LinkID=397860
+*@
+@{
+
+    // Bloco de código C#
+    ViewData["Title"] = "Ola Mundo!";
+}
+
+
+<h1>  Hello World  </h1>
+<p> Esta é a página Index do Controlador OlaMundo </p>
+<!-- ACRESCENTAR PARA ACEDER AOS DADOS  -->
+<h2> Dados </h2>
+<ul>
+    @foreach (var cao in Model)
+    {
+
+        <li>@cao.Nome (@cao.Idade)</li>
+
+    }
+</ul>
+
+
+**************************************************************
+
+
+
+06.10 Execução do Projeto 
+-------------------------------------------------------------
+
+  Clicar no link CREATE
+
+  Inserir dados e submeter
+  Ver os resultados
+
+  Inserir vários elementos 
+  e ver a lista
+
+
+  Resumo dos Passos:
+
+  "CREATE" e "READ"
+
+
+  1.º Criar uma View "Views/OlaMundo/Create.cshtml"
+      Inserir o código HTML de um form.
+      submit -> asp-action="CriarCao"
+
+      @model ClasseCao
+
+
+      <form asp-controller="OlaMundo"
+	     asp-action="CriarCao"  <----------- CHAMADA QUANDO SUBMETIDO
+	     method="post">
+	<div class="mb-3">
+          <label class="form-label">Cão - Nome</label>
+	  <input asp-for=Nome type="text" class="form-control" />
+            <!-- Data binding -> asp-for para o Nome do Model -->
+        </div>
+
+	<div class="mb-3">
+	     <label class="form-label">Cão - Idade</label>
+	     <input asp-for=Idade type="number" class="form-control" />
+	      <!-- Data binding -> asp-for para a Idade do Model -->
+	</div>
+
+	<div class="mb-3">
+	    <button type="submit" class="btn btn-primary">Save</button>
+	</div>
+
+</form>
+
+
+  2.º No controlador "OlaMundoController.cs"
+
+      List <ClasseCao> caes = new ew List<ClasseCao>();
+
+      // Chama a View "Create"
+      public IActionResult Create() { return View();}   
+
+      // Função de processamento dos dados do Form
+      public IActionResult CriarCao(ClasseCao cao) {
+         caes.add(cao);
+         return RedirectToAction(Nomeof(Index));
+      } 
+
+      // Atualização da View "Index"
+      public IActionResult Index() { return View(caes);}   
+
+
+  3.º Atualização da view "Index()"
+
+       @model List<P01_NST_PROG21_ASPNETC_MVC.Models.ClasseCao>
+
+      <ul>
+    @foreach (var cao in Model)
+    {
+
+        <li>@cao.Nome (@cao.Idade)</li>
+
+    }
+    </ul>
+
+  4.º Atualizar a barra de navegação
+
+      <li class="nav-item">
+          <a class="nav-link text-dark" asp-area=""
+             asp-controller="OlaMundo"
+             asp-action="Create">   Inserir Cão   </a>
+      </li>
+
+
+************************************************************************
+
+
+10. Conclusão
+--------------------------------------------------------------
+--------------------------------------------------------------
+
+
+
+
+************************************************************************
+

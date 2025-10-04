@@ -1,0 +1,433 @@
+C:\Users\higor\OneDrive\Área de Trabalho\NST Prog21 IEFP\C# 10792 Pro.. ASP.NET Core MVC\P1504_MVCBiblio3_PROG21_ M02 - Cópia\P1504_MVCBiblio3_PROG21\obj\Debug\net9.0\P1504_MVCBiblio3_PROG21.csproj.AssemblyReference.cache
+C:\Users\higor\OneDrive\Área de Trabalho\NST Prog21 IEFP\C# 10792 Pro.. ASP.NET Core MVC\P1504_MVCBiblio3_PROG21_ M02 - Cópia\P1504_MVCBiblio3_PROG21\obj\Debug\net9.0\P1504_MVCBiblio3_PROG21.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\higor\OneDrive\Área de Trabalho\NST Prog21 IEFP\C# 10792 Pro.. ASP.NET Core MVC\P1504_MVCBiblio3_PROG21_ M02 - Cópia\P1504_MVCBiblio3_PROG21\obj\Debug\net9.0\P1504_MVCBiblio3_PROG21.AssemblyInfoInputs.cache
+C:\Users\higor\OneDrive\Área de Trabalho\NST Prog21 IEFP\C# 10792 Pro.. ASP.NET Core MVC\P1504_MVCBiblio3_PROG21_ M02 - Cópia\P1504_MVCBiblio3_PROG21\obj\Debug\net9.0\P1504_MVCBiblio3_PROG21.AssemblyInfo.cs
+C:\Users\higor\OneDrive\Área de Trabalho\NST Prog21 IEFP\C# 10792 Pro.. ASP.NET Core MVC\P1504_MVCBiblio3_PROG21_ M02 - Cópia\P1504_MVCBiblio3_PROG21\obj\Debug\net9.0\P1504_MVCBiblio3_PROG21.csproj.CoreCompileInputs.cache
+C:\Users\higor\OneDrive\Área de Trabalho\NST Prog21 IEFP\C# 10792 Pro.. ASP.NET Core MVC\P1504_MVCBiblio3_PROG21_ M02 - Cópia\P1504_MVCBiblio3_PROG21\obj\Debug\net9.0\P1504_MVCBiblio3_PROG21.MvcApplicationPartsAssemblyInfo.cache
+C:\Users\higor\OneDrive\Área de Trabalho\NST Prog21 IEFP\C# 10792 Pro.. ASP.NET Core MVC\P1504_MVCBiblio3_PROG21_ M02 - Cópia\P1504_MVCBiblio3_PROG21\obj\Debug\net9.0\P1504_MVCBiblio3_PROG21.RazorAssemblyInfo.cache
+C:\Users\higor\OneDrive\Área de Trabalho\NST Prog21 IEFP\C# 10792 Pro.. ASP.NET Core MVC\P1504_MVCBiblio3_PROG21_ M02 - Cópia\P1504_MVCBiblio3_PROG21\obj\Debug\net9.0\P1504_MVCBiblio3_PROG21.RazorAssemblyInfo.cs
+C:\Users\higor\OneDrive\Área de Trabalho\NST Prog21 IEFP\C# 10792 Pro.. ASP.NET Core MVC\P1504_MVCBiblio3_PROG21_ M02 - Cópia\P1504_MVCBiblio3_PROG21\obj\Debug\net9.0\scopedcss\Views\Shared\_Layout.cshtml.rz.scp.css
+C:\Users\higor\OneDrive\Área de Trabalho\NST Prog21 IEFP\C# 10792 Pro.. ASP.NET Core MVC\P1504_MVCBiblio3_PROG21_ M02 - Cópia\P1504_MVCBiblio3_PROG21\obj\Debug\net9.0\scopedcss\bundle\P1504_MVCBiblio3_PROG21.styles.css
+C:\Users\higor\OneDrive\Área de Trabalho\NST Prog21 IEFP\C# 10792 Pro.. ASP.NET Core MVC\P1504_MVCBiblio3_PROG21_ M02 - Cópia\P1504_MVCBiblio3_PROG21\obj\Debug\net9.0\scopedcss\projectbundle\P1504_MVCBiblio3_PROG21.bundle.scp.css
+C:\Users\higor\OneDrive\Área de Trabalho\NST Prog21 IEFP\C# 10792 Pro.. ASP.NET Core MVC\P1504_MVCBiblio3_PROG21_ M02 - Cópia\P1504_MVCBiblio3_PROG21\obj\Debug\net9.0\compressed\ciff32kcc8-b9sayid5wm.gz
+C:\Users\higor\OneDrive\Área de Trabalho\NST Prog21 IEFP\C# 10792 Pro.. ASP.NET Core MVC\P1504_MVCBiblio3_PROG21_ M02 - Cópia\P1504_MVCBiblio3_PROG21\obj\Debug\net9.0\compressed\5r8a94zv42-61n19gt1b8.gz
+C:\Users\higor\OneDrive\Área de Trabalho\NST Prog21 IEFP\C# 10792 Pro.. ASP.NET Core MVC\P1504_MVCBiblio3_PROG21_ M02 - Cópia\P1504_MVCBiblio3_PROG21\obj\Debug\net9.0\compressed\bneoc2saxf-xtxxf3hu2r.gz
+C:\Users\higor\OneDrive\Área de Trabalho\NST Prog21 IEFP\C# 10792 Pro.. ASP.NET Core MVC\P1504_MVCBiblio3_PROG21_ M02 - Cópia\P1504_MVCBiblio3_PROG21\obj\Debug\net9.0\compressed\gyc3ds3q6a-bqjiyaj88i.gz
+C:\Users\higor\OneDrive\Área de Trabalho\NST Prog21 IEFP\C# 10792 Pro.. ASP.NET Core MVC\P1504_MVCBiblio3_PROG21_ M02 - Cópia\P1504_MVCBiblio3_PROG21\obj\Debug\net9.0\compressed\t0ibvn5ahu-c2jlpeoesf.gz
+C:\Users\higor\OneDrive\Área de Trabalho\NST Prog21 IEFP\C# 10792 Pro.. ASP.NET Core MVC\P1504_MVCBiblio3_PROG21_ M02 - Cópia\P1504_MVCBiblio3_PROG21\obj\Debug\net9.0\compressed\priqmet2z1-erw9l3u2r3.gz
+C:\Users\higor\OneDrive\Área de Trabalho\NST Prog21 IEFP\C# 10792 Pro.. ASP.NET Core MVC\P1504_MVCBiblio3_PROG21_ M02 - Cópia\P1504_MVCBiblio3_PROG21\obj\Debug\net9.0\compressed\tpbwas681x-aexeepp0ev.gz
+C:\Users\higor\OneDrive\Área de Trabalho\NST Prog21 IEFP\C# 10792 Pro.. ASP.NET Core MVC\P1504_MVCBiblio3_PROG21_ M02 - Cópia\P1504_MVCBiblio3_PROG21\obj\Debug\net9.0\compressed\jkfhjn81hm-d7shbmvgxk.gz
+C:\Users\higor\OneDrive\Área de Trabalho\NST Prog21 IEFP\C# 10792 Pro.. ASP.NET Core MVC\P1504_MVCBiblio3_PROG21_ M02 - Cópia\P1504_MVCBiblio3_PROG21\obj\Debug\net9.0\compressed\98lkezx9y1-ausgxo2sd3.gz
+C:\Users\higor\OneDrive\Área de Trabalho\NST Prog21 IEFP\C# 10792 Pro.. ASP.NET Core MVC\P1504_MVCBiblio3_PROG21_ M02 - Cópia\P1504_MVCBiblio3_PROG21\obj\Debug\net9.0\compressed\anq59ncaq0-k8d9w2qqmf.gz
+C:\Users\higor\OneDrive\Área de Trabalho\NST Prog21 IEFP\C# 10792 Pro.. ASP.NET Core MVC\P1504_MVCBiblio3_PROG21_ M02 - Cópia\P1504_MVCBiblio3_PROG21\obj\Debug\net9.0\compressed\1b73zarjtl-cosvhxvwiu.gz
+C:\Users\higor\OneDrive\Área de Trabalho\NST Prog21 IEFP\C# 10792 Pro.. ASP.NET Core MVC\P1504_MVCBiblio3_PROG21_ M02 - Cópia\P1504_MVCBiblio3_PROG21\obj\Debug\net9.0\compressed\ky73btxd68-ub07r2b239.gz
+C:\Users\higor\OneDrive\Área de Trabalho\NST Prog21 IEFP\C# 10792 Pro.. ASP.NET Core MVC\P1504_MVCBiblio3_PROG21_ M02 - Cópia\P1504_MVCBiblio3_PROG21\obj\Debug\net9.0\compressed\6dbd3z0otr-fvhpjtyr6v.gz
+C:\Users\higor\OneDrive\Área de Trabalho\NST Prog21 IEFP\C# 10792 Pro.. ASP.NET Core MVC\P1504_MVCBiblio3_PROG21_ M02 - Cópia\P1504_MVCBiblio3_PROG21\obj\Debug\net9.0\compressed\5ipx0v7rp2-b7pk76d08c.gz
+C:\Users\higor\OneDrive\Área de Trabalho\NST Prog21 IEFP\C# 10792 Pro.. ASP.NET Core MVC\P1504_MVCBiblio3_PROG21_ M02 - Cópia\P1504_MVCBiblio3_PROG21\obj\Debug\net9.0\compressed\hw2d1rm6io-fsbi9cje9m.gz
+C:\Users\higor\OneDrive\Área de Trabalho\NST Prog21 IEFP\C# 10792 Pro.. ASP.NET Core MVC\P1504_MVCBiblio3_PROG21_ M02 - Cópia\P1504_MVCBiblio3_PROG21\obj\Debug\net9.0\compressed\0481uoo02l-rzd6atqjts.gz
+C:\Users\higor\OneDrive\Área de Trabalho\NST Prog21 IEFP\C# 10792 Pro.. ASP.NET Core MVC\P1504_MVCBiblio3_PROG21_ M02 - Cópia\P1504_MVCBiblio3_PROG21\obj\Debug\net9.0\compressed\htllrk84bi-ee0r1s7dh0.gz
+C:\Users\higor\OneDrive\Área de Trabalho\NST Prog21 IEFP\C# 10792 Pro.. ASP.NET Core MVC\P1504_MVCBiblio3_PROG21_ M02 - Cópia\P1504_MVCBiblio3_PROG21\obj\Debug\net9.0\compressed\xzrxcv9bit-dxx9fxp4il.gz
+C:\Users\higor\OneDrive\Área de Trabalho\NST Prog21 IEFP\C# 10792 Pro.. ASP.NET Core MVC\P1504_MVCBiblio3_PROG21_ M02 - Cópia\P1504_MVCBiblio3_PROG21\obj\Debug\net9.0\compressed\q5usmnct7m-jd9uben2k1.gz
+C:\Users\higor\OneDrive\Área de Trabalho\NST Prog21 IEFP\C# 10792 Pro.. ASP.NET Core MVC\P1504_MVCBiblio3_PROG21_ M02 - Cópia\P1504_MVCBiblio3_PROG21\obj\Debug\net9.0\compressed\g5c66dr2rr-khv3u5hwcm.gz
+C:\Users\higor\OneDrive\Área de Trabalho\NST Prog21 IEFP\C# 10792 Pro.. ASP.NET Core MVC\P1504_MVCBiblio3_PROG21_ M02 - Cópia\P1504_MVCBiblio3_PROG21\obj\Debug\net9.0\compressed\fhgtzn0bf2-r4e9w2rdcm.gz
+C:\Users\higor\OneDrive\Área de Trabalho\NST Prog21 IEFP\C# 10792 Pro.. ASP.NET Core MVC\P1504_MVCBiblio3_PROG21_ M02 - Cópia\P1504_MVCBiblio3_PROG21\obj\Debug\net9.0\compressed\9g52h3tx2g-lcd1t2u6c8.gz
+C:\Users\higor\OneDrive\Área de Trabalho\NST Prog21 IEFP\C# 10792 Pro.. ASP.NET Core MVC\P1504_MVCBiblio3_PROG21_ M02 - Cópia\P1504_MVCBiblio3_PROG21\obj\Debug\net9.0\compressed\c3cv53dlv6-c2oey78nd0.gz
+C:\Users\higor\OneDrive\Área de Trabalho\NST Prog21 IEFP\C# 10792 Pro.. ASP.NET Core MVC\P1504_MVCBiblio3_PROG21_ M02 - Cópia\P1504_MVCBiblio3_PROG21\obj\Debug\net9.0\compressed\bpco7gemtv-tdbxkamptv.gz
+C:\Users\higor\OneDrive\Área de Trabalho\NST Prog21 IEFP\C# 10792 Pro.. ASP.NET Core MVC\P1504_MVCBiblio3_PROG21_ M02 - Cópia\P1504_MVCBiblio3_PROG21\obj\Debug\net9.0\compressed\7xpl7sbcwv-j5mq2jizvt.gz
+C:\Users\higor\OneDrive\Área de Trabalho\NST Prog21 IEFP\C# 10792 Pro.. ASP.NET Core MVC\P1504_MVCBiblio3_PROG21_ M02 - Cópia\P1504_MVCBiblio3_PROG21\obj\Debug\net9.0\compressed\hbqfvuyh4j-06098lyss8.gz
+C:\Users\higor\OneDrive\Área de Trabalho\NST Prog21 IEFP\C# 10792 Pro.. ASP.NET Core MVC\P1504_MVCBiblio3_PROG21_ M02 - Cópia\P1504_MVCBiblio3_PROG21\obj\Debug\net9.0\compressed\6fysk6tros-nvvlpmu67g.gz
+C:\Users\higor\OneDrive\Área de Trabalho\NST Prog21 IEFP\C# 10792 Pro.. ASP.NET Core MVC\P1504_MVCBiblio3_PROG21_ M02 - Cópia\P1504_MVCBiblio3_PROG21\obj\Debug\net9.0\compressed\856uq18sg3-s35ty4nyc5.gz
+C:\Users\higor\OneDrive\Área de Trabalho\NST Prog21 IEFP\C# 10792 Pro.. ASP.NET Core MVC\P1504_MVCBiblio3_PROG21_ M02 - Cópia\P1504_MVCBiblio3_PROG21\obj\Debug\net9.0\compressed\fi8n79dhk8-pj5nd1wqec.gz
+C:\Users\higor\OneDrive\Área de Trabalho\NST Prog21 IEFP\C# 10792 Pro.. ASP.NET Core MVC\P1504_MVCBiblio3_PROG21_ M02 - Cópia\P1504_MVCBiblio3_PROG21\obj\Debug\net9.0\compressed\z3nhb4d2o5-61m7ine0if.gz
+C:\Users\higor\OneDrive\Área de Trabalho\NST Prog21 IEFP\C# 10792 Pro.. ASP.NET Core MVC\P1504_MVCBiblio3_PROG21_ M02 - Cópia\P1504_MVCBiblio3_PROG21\obj\Debug\net9.0\compressed\7ttduv3997-46ein0sx1k.gz
+C:\Users\higor\OneDrive\Área de Trabalho\NST Prog21 IEFP\C# 10792 Pro.. ASP.NET Core MVC\P1504_MVCBiblio3_PROG21_ M02 - Cópia\P1504_MVCBiblio3_PROG21\obj\Debug\net9.0\compressed\2w5hcrhtq6-v0zj4ognzu.gz
+C:\Users\higor\OneDrive\Área de Trabalho\NST Prog21 IEFP\C# 10792 Pro.. ASP.NET Core MVC\P1504_MVCBiblio3_PROG21_ M02 - Cópia\P1504_MVCBiblio3_PROG21\obj\Debug\net9.0\compressed\c3w5cz9w5w-37tfw0ft22.gz
+C:\Users\higor\OneDrive\Área de Trabalho\NST Prog21 IEFP\C# 10792 Pro.. ASP.NET Core MVC\P1504_MVCBiblio3_PROG21_ M02 - Cópia\P1504_MVCBiblio3_PROG21\obj\Debug\net9.0\compressed\dztg26aqdo-hrwsygsryq.gz
+C:\Users\higor\OneDrive\Área de Trabalho\NST Prog21 IEFP\C# 10792 Pro.. ASP.NET Core MVC\P1504_MVCBiblio3_PROG21_ M02 - Cópia\P1504_MVCBiblio3_PROG21\obj\Debug\net9.0\compressed\3alnynhomq-pk9g2wxc8p.gz
+C:\Users\higor\OneDrive\Área de Trabalho\NST Prog21 IEFP\C# 10792 Pro.. ASP.NET Core MVC\P1504_MVCBiblio3_PROG21_ M02 - Cópia\P1504_MVCBiblio3_PROG21\obj\Debug\net9.0\compressed\bwdxo9tmj3-ft3s53vfgj.gz
+C:\Users\higor\OneDrive\Área de Trabalho\NST Prog21 IEFP\C# 10792 Pro.. ASP.NET Core MVC\P1504_MVCBiblio3_PROG21_ M02 - Cópia\P1504_MVCBiblio3_PROG21\obj\Debug\net9.0\compressed\9w3y6deyia-8tx5k94lxz.gz
+C:\Users\higor\OneDrive\Área de Trabalho\NST Prog21 IEFP\C# 10792 Pro.. ASP.NET Core MVC\P1504_MVCBiblio3_PROG21_ M02 - Cópia\P1504_MVCBiblio3_PROG21\obj\Debug\net9.0\compressed\pz0bex3lbl-z7jskjtqyw.gz
+C:\Users\higor\OneDrive\Área de Trabalho\NST Prog21 IEFP\C# 10792 Pro.. ASP.NET Core MVC\P1504_MVCBiblio3_PROG21_ M02 - Cópia\P1504_MVCBiblio3_PROG21\obj\Debug\net9.0\compressed\okq0efktt7-6cfz1n2cew.gz
+C:\Users\higor\OneDrive\Área de Trabalho\NST Prog21 IEFP\C# 10792 Pro.. ASP.NET Core MVC\P1504_MVCBiblio3_PROG21_ M02 - Cópia\P1504_MVCBiblio3_PROG21\obj\Debug\net9.0\compressed\gk64fbmy1u-6pdc2jztkx.gz
+C:\Users\higor\OneDrive\Área de Trabalho\NST Prog21 IEFP\C# 10792 Pro.. ASP.NET Core MVC\P1504_MVCBiblio3_PROG21_ M02 - Cópia\P1504_MVCBiblio3_PROG21\obj\Debug\net9.0\compressed\ehhgre0kwn-493y06b0oq.gz
+C:\Users\higor\OneDrive\Área de Trabalho\NST Prog21 IEFP\C# 10792 Pro.. ASP.NET Core MVC\P1504_MVCBiblio3_PROG21_ M02 - Cópia\P1504_MVCBiblio3_PROG21\obj\Debug\net9.0\compressed\ohhmp8y072-iovd86k7lj.gz
+C:\Users\higor\OneDrive\Área de Trabalho\NST Prog21 IEFP\C# 10792 Pro.. ASP.NET Core MVC\P1504_MVCBiblio3_PROG21_ M02 - Cópia\P1504_MVCBiblio3_PROG21\obj\Debug\net9.0\compressed\x2b7gzr01q-vr1egmr9el.gz
+C:\Users\higor\OneDrive\Área de Trabalho\NST Prog21 IEFP\C# 10792 Pro.. ASP.NET Core MVC\P1504_MVCBiblio3_PROG21_ M02 - Cópia\P1504_MVCBiblio3_PROG21\obj\Debug\net9.0\compressed\iwr11dnvac-kbrnm935zg.gz
+C:\Users\higor\OneDrive\Área de Trabalho\NST Prog21 IEFP\C# 10792 Pro.. ASP.NET Core MVC\P1504_MVCBiblio3_PROG21_ M02 - Cópia\P1504_MVCBiblio3_PROG21\obj\Debug\net9.0\compressed\oiawqg3glc-jj8uyg4cgr.gz
+C:\Users\higor\OneDrive\Área de Trabalho\NST Prog21 IEFP\C# 10792 Pro.. ASP.NET Core MVC\P1504_MVCBiblio3_PROG21_ M02 - Cópia\P1504_MVCBiblio3_PROG21\obj\Debug\net9.0\compressed\8jpakav8re-y7v9cxd14o.gz
+C:\Users\higor\OneDrive\Área de Trabalho\NST Prog21 IEFP\C# 10792 Pro.. ASP.NET Core MVC\P1504_MVCBiblio3_PROG21_ M02 - Cópia\P1504_MVCBiblio3_PROG21\obj\Debug\net9.0\compressed\3c0p54tfv1-notf2xhcfb.gz
+C:\Users\higor\OneDrive\Área de Trabalho\NST Prog21 IEFP\C# 10792 Pro.. ASP.NET Core MVC\P1504_MVCBiblio3_PROG21_ M02 - Cópia\P1504_MVCBiblio3_PROG21\obj\Debug\net9.0\compressed\iacrb0pni5-h1s4sie4z3.gz
+C:\Users\higor\OneDrive\Área de Trabalho\NST Prog21 IEFP\C# 10792 Pro.. ASP.NET Core MVC\P1504_MVCBiblio3_PROG21_ M02 - Cópia\P1504_MVCBiblio3_PROG21\obj\Debug\net9.0\compressed\m7g7ufu58k-63fj8s7r0e.gz
+C:\Users\higor\OneDrive\Área de Trabalho\NST Prog21 IEFP\C# 10792 Pro.. ASP.NET Core MVC\P1504_MVCBiblio3_PROG21_ M02 - Cópia\P1504_MVCBiblio3_PROG21\obj\Debug\net9.0\compressed\1u4k65hc74-0j3bgjxly4.gz
+C:\Users\higor\OneDrive\Área de Trabalho\NST Prog21 IEFP\C# 10792 Pro.. ASP.NET Core MVC\P1504_MVCBiblio3_PROG21_ M02 - Cópia\P1504_MVCBiblio3_PROG21\obj\Debug\net9.0\compressed\ly4hboj0cl-47otxtyo56.gz
+C:\Users\higor\OneDrive\Área de Trabalho\NST Prog21 IEFP\C# 10792 Pro.. ASP.NET Core MVC\P1504_MVCBiblio3_PROG21_ M02 - Cópia\P1504_MVCBiblio3_PROG21\obj\Debug\net9.0\compressed\eqvj6tqj91-4v8eqarkd7.gz
+C:\Users\higor\OneDrive\Área de Trabalho\NST Prog21 IEFP\C# 10792 Pro.. ASP.NET Core MVC\P1504_MVCBiblio3_PROG21_ M02 - Cópia\P1504_MVCBiblio3_PROG21\obj\Debug\net9.0\compressed\r3ggnun4l7-356vix0kms.gz
+C:\Users\higor\OneDrive\Área de Trabalho\NST Prog21 IEFP\C# 10792 Pro.. ASP.NET Core MVC\P1504_MVCBiblio3_PROG21_ M02 - Cópia\P1504_MVCBiblio3_PROG21\obj\Debug\net9.0\compressed\aumpw8ulcu-83jwlth58m.gz
+C:\Users\higor\OneDrive\Área de Trabalho\NST Prog21 IEFP\C# 10792 Pro.. ASP.NET Core MVC\P1504_MVCBiblio3_PROG21_ M02 - Cópia\P1504_MVCBiblio3_PROG21\obj\Debug\net9.0\compressed\u5usfankir-mrlpezrjn3.gz
+C:\Users\higor\OneDrive\Área de Trabalho\NST Prog21 IEFP\C# 10792 Pro.. ASP.NET Core MVC\P1504_MVCBiblio3_PROG21_ M02 - Cópia\P1504_MVCBiblio3_PROG21\obj\Debug\net9.0\compressed\xv1k7ggm41-lzl9nlhx6b.gz
+C:\Users\higor\OneDrive\Área de Trabalho\NST Prog21 IEFP\C# 10792 Pro.. ASP.NET Core MVC\P1504_MVCBiblio3_PROG21_ M02 - Cópia\P1504_MVCBiblio3_PROG21\obj\Debug\net9.0\compressed\0t6u79macw-ag7o75518u.gz
+C:\Users\higor\OneDrive\Área de Trabalho\NST Prog21 IEFP\C# 10792 Pro.. ASP.NET Core MVC\P1504_MVCBiblio3_PROG21_ M02 - Cópia\P1504_MVCBiblio3_PROG21\obj\Debug\net9.0\compressed\feogbv8vgp-x0q3zqp4vz.gz
+C:\Users\higor\OneDrive\Área de Trabalho\NST Prog21 IEFP\C# 10792 Pro.. ASP.NET Core MVC\P1504_MVCBiblio3_PROG21_ M02 - Cópia\P1504_MVCBiblio3_PROG21\obj\Debug\net9.0\compressed\yg37by6wka-0i3buxo5is.gz
+C:\Users\higor\OneDrive\Área de Trabalho\NST Prog21 IEFP\C# 10792 Pro.. ASP.NET Core MVC\P1504_MVCBiblio3_PROG21_ M02 - Cópia\P1504_MVCBiblio3_PROG21\obj\Debug\net9.0\compressed\r97pkumz9u-o1o13a6vjx.gz
+C:\Users\higor\OneDrive\Área de Trabalho\NST Prog21 IEFP\C# 10792 Pro.. ASP.NET Core MVC\P1504_MVCBiblio3_PROG21_ M02 - Cópia\P1504_MVCBiblio3_PROG21\obj\Debug\net9.0\compressed\jw45wpkt0d-ttgo8qnofa.gz
+C:\Users\higor\OneDrive\Área de Trabalho\NST Prog21 IEFP\C# 10792 Pro.. ASP.NET Core MVC\P1504_MVCBiblio3_PROG21_ M02 - Cópia\P1504_MVCBiblio3_PROG21\obj\Debug\net9.0\compressed\jc73cesd4o-2z0ns9nrw6.gz
+C:\Users\higor\OneDrive\Área de Trabalho\NST Prog21 IEFP\C# 10792 Pro.. ASP.NET Core MVC\P1504_MVCBiblio3_PROG21_ M02 - Cópia\P1504_MVCBiblio3_PROG21\obj\Debug\net9.0\compressed\swglbjcaec-muycvpuwrr.gz
+C:\Users\higor\OneDrive\Área de Trabalho\NST Prog21 IEFP\C# 10792 Pro.. ASP.NET Core MVC\P1504_MVCBiblio3_PROG21_ M02 - Cópia\P1504_MVCBiblio3_PROG21\obj\Debug\net9.0\compressed\1omowh39fj-87fc7y1x7t.gz
+C:\Users\higor\OneDrive\Área de Trabalho\NST Prog21 IEFP\C# 10792 Pro.. ASP.NET Core MVC\P1504_MVCBiblio3_PROG21_ M02 - Cópia\P1504_MVCBiblio3_PROG21\obj\Debug\net9.0\compressed\v2zgbposyf-mlv21k5csn.gz
+C:\Users\higor\OneDrive\Área de Trabalho\NST Prog21 IEFP\C# 10792 Pro.. ASP.NET Core MVC\P1504_MVCBiblio3_PROG21_ M02 - Cópia\P1504_MVCBiblio3_PROG21\obj\Debug\net9.0\compressed\2s6uhpzko0-2pxvlokffd.gz
+C:\Users\higor\OneDrive\Área de Trabalho\NST Prog21 IEFP\C# 10792 Pro.. ASP.NET Core MVC\P1504_MVCBiblio3_PROG21_ M02 - Cópia\P1504_MVCBiblio3_PROG21\obj\Debug\net9.0\compressed\qi2jasqiv7-2pxvlokffd.gz
+C:\Users\higor\OneDrive\Área de Trabalho\NST Prog21 IEFP\C# 10792 Pro.. ASP.NET Core MVC\P1504_MVCBiblio3_PROG21_ M02 - Cópia\P1504_MVCBiblio3_PROG21\obj\Debug\net9.0\staticwebassets.build.json
+C:\Users\higor\OneDrive\Área de Trabalho\NST Prog21 IEFP\C# 10792 Pro.. ASP.NET Core MVC\P1504_MVCBiblio3_PROG21_ M02 - Cópia\P1504_MVCBiblio3_PROG21\obj\Debug\net9.0\staticwebassets.development.json
+C:\Users\higor\OneDrive\Área de Trabalho\NST Prog21 IEFP\C# 10792 Pro.. ASP.NET Core MVC\P1504_MVCBiblio3_PROG21_ M02 - Cópia\P1504_MVCBiblio3_PROG21\obj\Debug\net9.0\staticwebassets.build.endpoints.json
+C:\Users\higor\OneDrive\Área de Trabalho\NST Prog21 IEFP\C# 10792 Pro.. ASP.NET Core MVC\P1504_MVCBiblio3_PROG21_ M02 - Cópia\P1504_MVCBiblio3_PROG21\obj\Debug\net9.0\staticwebassets\msbuild.P1504_MVCBiblio3_PROG21.Microsoft.AspNetCore.StaticWebAssets.props
+C:\Users\higor\OneDrive\Área de Trabalho\NST Prog21 IEFP\C# 10792 Pro.. ASP.NET Core MVC\P1504_MVCBiblio3_PROG21_ M02 - Cópia\P1504_MVCBiblio3_PROG21\obj\Debug\net9.0\staticwebassets\msbuild.P1504_MVCBiblio3_PROG21.Microsoft.AspNetCore.StaticWebAssetEndpoints.props
+C:\Users\higor\OneDrive\Área de Trabalho\NST Prog21 IEFP\C# 10792 Pro.. ASP.NET Core MVC\P1504_MVCBiblio3_PROG21_ M02 - Cópia\P1504_MVCBiblio3_PROG21\obj\Debug\net9.0\staticwebassets\msbuild.build.P1504_MVCBiblio3_PROG21.props
+C:\Users\higor\OneDrive\Área de Trabalho\NST Prog21 IEFP\C# 10792 Pro.. ASP.NET Core MVC\P1504_MVCBiblio3_PROG21_ M02 - Cópia\P1504_MVCBiblio3_PROG21\obj\Debug\net9.0\staticwebassets\msbuild.buildMultiTargeting.P1504_MVCBiblio3_PROG21.props
+C:\Users\higor\OneDrive\Área de Trabalho\NST Prog21 IEFP\C# 10792 Pro.. ASP.NET Core MVC\P1504_MVCBiblio3_PROG21_ M02 - Cópia\P1504_MVCBiblio3_PROG21\obj\Debug\net9.0\staticwebassets\msbuild.buildTransitive.P1504_MVCBiblio3_PROG21.props
+C:\Users\higor\OneDrive\Área de Trabalho\NST Prog21 IEFP\C# 10792 Pro.. ASP.NET Core MVC\P1504_MVCBiblio3_PROG21_ M02 - Cópia\P1504_MVCBiblio3_PROG21\obj\Debug\net9.0\staticwebassets.pack.json
+C:\Users\higor\OneDrive\Área de Trabalho\NST Prog21 IEFP\C# 10792 Pro.. ASP.NET Core MVC\P1504_MVCBiblio3_PROG21_ M02 - Cópia\P1504_MVCBiblio3_PROG21\obj\Debug\net9.0\P1504_MVCBiblio3_PROG21.dll
+C:\Users\higor\OneDrive\Área de Trabalho\NST Prog21 IEFP\C# 10792 Pro.. ASP.NET Core MVC\P1504_MVCBiblio3_PROG21_ M02 - Cópia\P1504_MVCBiblio3_PROG21\obj\Debug\net9.0\refint\P1504_MVCBiblio3_PROG21.dll
+C:\Users\higor\OneDrive\Área de Trabalho\NST Prog21 IEFP\C# 10792 Pro.. ASP.NET Core MVC\P1504_MVCBiblio3_PROG21_ M02 - Cópia\P1504_MVCBiblio3_PROG21\obj\Debug\net9.0\P1504_MVCBiblio3_PROG21.pdb
+C:\Users\higor\OneDrive\Área de Trabalho\NST Prog21 IEFP\C# 10792 Pro.. ASP.NET Core MVC\CProjetosMVCBiblio\P1504_MVCBiblio3_PROG21\bin\Debug\net9.0\appsettings.Development.json
+C:\Users\higor\OneDrive\Área de Trabalho\NST Prog21 IEFP\C# 10792 Pro.. ASP.NET Core MVC\CProjetosMVCBiblio\P1504_MVCBiblio3_PROG21\bin\Debug\net9.0\appsettings.json
+C:\Users\higor\OneDrive\Área de Trabalho\NST Prog21 IEFP\C# 10792 Pro.. ASP.NET Core MVC\CProjetosMVCBiblio\P1504_MVCBiblio3_PROG21\bin\Debug\net9.0\P1504_MVCBiblio3_PROG21.staticwebassets.runtime.json
+C:\Users\higor\OneDrive\Área de Trabalho\NST Prog21 IEFP\C# 10792 Pro.. ASP.NET Core MVC\CProjetosMVCBiblio\P1504_MVCBiblio3_PROG21\bin\Debug\net9.0\P1504_MVCBiblio3_PROG21.staticwebassets.endpoints.json
+C:\Users\higor\OneDrive\Área de Trabalho\NST Prog21 IEFP\C# 10792 Pro.. ASP.NET Core MVC\CProjetosMVCBiblio\P1504_MVCBiblio3_PROG21\bin\Debug\net9.0\P1504_MVCBiblio3_PROG21.exe
+C:\Users\higor\OneDrive\Área de Trabalho\NST Prog21 IEFP\C# 10792 Pro.. ASP.NET Core MVC\CProjetosMVCBiblio\P1504_MVCBiblio3_PROG21\bin\Debug\net9.0\P1504_MVCBiblio3_PROG21.deps.json
+C:\Users\higor\OneDrive\Área de Trabalho\NST Prog21 IEFP\C# 10792 Pro.. ASP.NET Core MVC\CProjetosMVCBiblio\P1504_MVCBiblio3_PROG21\bin\Debug\net9.0\P1504_MVCBiblio3_PROG21.runtimeconfig.json
+C:\Users\higor\OneDrive\Área de Trabalho\NST Prog21 IEFP\C# 10792 Pro.. ASP.NET Core MVC\CProjetosMVCBiblio\P1504_MVCBiblio3_PROG21\bin\Debug\net9.0\P1504_MVCBiblio3_PROG21.dll
+C:\Users\higor\OneDrive\Área de Trabalho\NST Prog21 IEFP\C# 10792 Pro.. ASP.NET Core MVC\CProjetosMVCBiblio\P1504_MVCBiblio3_PROG21\bin\Debug\net9.0\P1504_MVCBiblio3_PROG21.pdb
+C:\Users\higor\OneDrive\Área de Trabalho\NST Prog21 IEFP\C# 10792 Pro.. ASP.NET Core MVC\CProjetosMVCBiblio\P1504_MVCBiblio3_PROG21\bin\Debug\net9.0\Azure.Core.dll
+C:\Users\higor\OneDrive\Área de Trabalho\NST Prog21 IEFP\C# 10792 Pro.. ASP.NET Core MVC\CProjetosMVCBiblio\P1504_MVCBiblio3_PROG21\bin\Debug\net9.0\Azure.Identity.dll
+C:\Users\higor\OneDrive\Área de Trabalho\NST Prog21 IEFP\C# 10792 Pro.. ASP.NET Core MVC\CProjetosMVCBiblio\P1504_MVCBiblio3_PROG21\bin\Debug\net9.0\Humanizer.dll
+C:\Users\higor\OneDrive\Área de Trabalho\NST Prog21 IEFP\C# 10792 Pro.. ASP.NET Core MVC\CProjetosMVCBiblio\P1504_MVCBiblio3_PROG21\bin\Debug\net9.0\Microsoft.AspNetCore.Razor.Language.dll
+C:\Users\higor\OneDrive\Área de Trabalho\NST Prog21 IEFP\C# 10792 Pro.. ASP.NET Core MVC\CProjetosMVCBiblio\P1504_MVCBiblio3_PROG21\bin\Debug\net9.0\Microsoft.Bcl.AsyncInterfaces.dll
+C:\Users\higor\OneDrive\Área de Trabalho\NST Prog21 IEFP\C# 10792 Pro.. ASP.NET Core MVC\CProjetosMVCBiblio\P1504_MVCBiblio3_PROG21\bin\Debug\net9.0\Microsoft.Build.dll
+C:\Users\higor\OneDrive\Área de Trabalho\NST Prog21 IEFP\C# 10792 Pro.. ASP.NET Core MVC\CProjetosMVCBiblio\P1504_MVCBiblio3_PROG21\bin\Debug\net9.0\Microsoft.Build.Framework.dll
+C:\Users\higor\OneDrive\Área de Trabalho\NST Prog21 IEFP\C# 10792 Pro.. ASP.NET Core MVC\CProjetosMVCBiblio\P1504_MVCBiblio3_PROG21\bin\Debug\net9.0\Microsoft.Build.Locator.dll
+C:\Users\higor\OneDrive\Área de Trabalho\NST Prog21 IEFP\C# 10792 Pro.. ASP.NET Core MVC\CProjetosMVCBiblio\P1504_MVCBiblio3_PROG21\bin\Debug\net9.0\Microsoft.CodeAnalysis.AnalyzerUtilities.dll
+C:\Users\higor\OneDrive\Área de Trabalho\NST Prog21 IEFP\C# 10792 Pro.. ASP.NET Core MVC\CProjetosMVCBiblio\P1504_MVCBiblio3_PROG21\bin\Debug\net9.0\Microsoft.CodeAnalysis.dll
+C:\Users\higor\OneDrive\Área de Trabalho\NST Prog21 IEFP\C# 10792 Pro.. ASP.NET Core MVC\CProjetosMVCBiblio\P1504_MVCBiblio3_PROG21\bin\Debug\net9.0\Microsoft.CodeAnalysis.CSharp.dll
+C:\Users\higor\OneDrive\Área de Trabalho\NST Prog21 IEFP\C# 10792 Pro.. ASP.NET Core MVC\CProjetosMVCBiblio\P1504_MVCBiblio3_PROG21\bin\Debug\net9.0\Microsoft.CodeAnalysis.CSharp.Features.dll
+C:\Users\higor\OneDrive\Área de Trabalho\NST Prog21 IEFP\C# 10792 Pro.. ASP.NET Core MVC\CProjetosMVCBiblio\P1504_MVCBiblio3_PROG21\bin\Debug\net9.0\Microsoft.CodeAnalysis.CSharp.Workspaces.dll
+C:\Users\higor\OneDrive\Área de Trabalho\NST Prog21 IEFP\C# 10792 Pro.. ASP.NET Core MVC\CProjetosMVCBiblio\P1504_MVCBiblio3_PROG21\bin\Debug\net9.0\Microsoft.CodeAnalysis.Elfie.dll
+C:\Users\higor\OneDrive\Área de Trabalho\NST Prog21 IEFP\C# 10792 Pro.. ASP.NET Core MVC\CProjetosMVCBiblio\P1504_MVCBiblio3_PROG21\bin\Debug\net9.0\Microsoft.CodeAnalysis.Features.dll
+C:\Users\higor\OneDrive\Área de Trabalho\NST Prog21 IEFP\C# 10792 Pro.. ASP.NET Core MVC\CProjetosMVCBiblio\P1504_MVCBiblio3_PROG21\bin\Debug\net9.0\Microsoft.CodeAnalysis.Razor.dll
+C:\Users\higor\OneDrive\Área de Trabalho\NST Prog21 IEFP\C# 10792 Pro.. ASP.NET Core MVC\CProjetosMVCBiblio\P1504_MVCBiblio3_PROG21\bin\Debug\net9.0\Microsoft.CodeAnalysis.Scripting.dll
+C:\Users\higor\OneDrive\Área de Trabalho\NST Prog21 IEFP\C# 10792 Pro.. ASP.NET Core MVC\CProjetosMVCBiblio\P1504_MVCBiblio3_PROG21\bin\Debug\net9.0\Microsoft.CodeAnalysis.Workspaces.dll
+C:\Users\higor\OneDrive\Área de Trabalho\NST Prog21 IEFP\C# 10792 Pro.. ASP.NET Core MVC\CProjetosMVCBiblio\P1504_MVCBiblio3_PROG21\bin\Debug\net9.0\Microsoft.CodeAnalysis.Workspaces.MSBuild.BuildHost.dll
+C:\Users\higor\OneDrive\Área de Trabalho\NST Prog21 IEFP\C# 10792 Pro.. ASP.NET Core MVC\CProjetosMVCBiblio\P1504_MVCBiblio3_PROG21\bin\Debug\net9.0\Microsoft.CodeAnalysis.Workspaces.MSBuild.dll
+C:\Users\higor\OneDrive\Área de Trabalho\NST Prog21 IEFP\C# 10792 Pro.. ASP.NET Core MVC\CProjetosMVCBiblio\P1504_MVCBiblio3_PROG21\bin\Debug\net9.0\Microsoft.Data.SqlClient.dll
+C:\Users\higor\OneDrive\Área de Trabalho\NST Prog21 IEFP\C# 10792 Pro.. ASP.NET Core MVC\CProjetosMVCBiblio\P1504_MVCBiblio3_PROG21\bin\Debug\net9.0\Microsoft.DiaSymReader.dll
+C:\Users\higor\OneDrive\Área de Trabalho\NST Prog21 IEFP\C# 10792 Pro.. ASP.NET Core MVC\CProjetosMVCBiblio\P1504_MVCBiblio3_PROG21\bin\Debug\net9.0\Microsoft.DotNet.Scaffolding.Shared.dll
+C:\Users\higor\OneDrive\Área de Trabalho\NST Prog21 IEFP\C# 10792 Pro.. ASP.NET Core MVC\CProjetosMVCBiblio\P1504_MVCBiblio3_PROG21\bin\Debug\net9.0\Microsoft.EntityFrameworkCore.dll
+C:\Users\higor\OneDrive\Área de Trabalho\NST Prog21 IEFP\C# 10792 Pro.. ASP.NET Core MVC\CProjetosMVCBiblio\P1504_MVCBiblio3_PROG21\bin\Debug\net9.0\Microsoft.EntityFrameworkCore.Abstractions.dll
+C:\Users\higor\OneDrive\Área de Trabalho\NST Prog21 IEFP\C# 10792 Pro.. ASP.NET Core MVC\CProjetosMVCBiblio\P1504_MVCBiblio3_PROG21\bin\Debug\net9.0\Microsoft.EntityFrameworkCore.Design.dll
+C:\Users\higor\OneDrive\Área de Trabalho\NST Prog21 IEFP\C# 10792 Pro.. ASP.NET Core MVC\CProjetosMVCBiblio\P1504_MVCBiblio3_PROG21\bin\Debug\net9.0\Microsoft.EntityFrameworkCore.Relational.dll
+C:\Users\higor\OneDrive\Área de Trabalho\NST Prog21 IEFP\C# 10792 Pro.. ASP.NET Core MVC\CProjetosMVCBiblio\P1504_MVCBiblio3_PROG21\bin\Debug\net9.0\Microsoft.EntityFrameworkCore.SqlServer.dll
+C:\Users\higor\OneDrive\Área de Trabalho\NST Prog21 IEFP\C# 10792 Pro.. ASP.NET Core MVC\CProjetosMVCBiblio\P1504_MVCBiblio3_PROG21\bin\Debug\net9.0\Microsoft.Extensions.Caching.Abstractions.dll
+C:\Users\higor\OneDrive\Área de Trabalho\NST Prog21 IEFP\C# 10792 Pro.. ASP.NET Core MVC\CProjetosMVCBiblio\P1504_MVCBiblio3_PROG21\bin\Debug\net9.0\Microsoft.Extensions.Caching.Memory.dll
+C:\Users\higor\OneDrive\Área de Trabalho\NST Prog21 IEFP\C# 10792 Pro.. ASP.NET Core MVC\CProjetosMVCBiblio\P1504_MVCBiblio3_PROG21\bin\Debug\net9.0\Microsoft.Extensions.Configuration.Abstractions.dll
+C:\Users\higor\OneDrive\Área de Trabalho\NST Prog21 IEFP\C# 10792 Pro.. ASP.NET Core MVC\CProjetosMVCBiblio\P1504_MVCBiblio3_PROG21\bin\Debug\net9.0\Microsoft.Extensions.DependencyInjection.dll
+C:\Users\higor\OneDrive\Área de Trabalho\NST Prog21 IEFP\C# 10792 Pro.. ASP.NET Core MVC\CProjetosMVCBiblio\P1504_MVCBiblio3_PROG21\bin\Debug\net9.0\Microsoft.Extensions.DependencyInjection.Abstractions.dll
+C:\Users\higor\OneDrive\Área de Trabalho\NST Prog21 IEFP\C# 10792 Pro.. ASP.NET Core MVC\CProjetosMVCBiblio\P1504_MVCBiblio3_PROG21\bin\Debug\net9.0\Microsoft.Extensions.DependencyModel.dll
+C:\Users\higor\OneDrive\Área de Trabalho\NST Prog21 IEFP\C# 10792 Pro.. ASP.NET Core MVC\CProjetosMVCBiblio\P1504_MVCBiblio3_PROG21\bin\Debug\net9.0\Microsoft.Extensions.Logging.dll
+C:\Users\higor\OneDrive\Área de Trabalho\NST Prog21 IEFP\C# 10792 Pro.. ASP.NET Core MVC\CProjetosMVCBiblio\P1504_MVCBiblio3_PROG21\bin\Debug\net9.0\Microsoft.Extensions.Logging.Abstractions.dll
+C:\Users\higor\OneDrive\Área de Trabalho\NST Prog21 IEFP\C# 10792 Pro.. ASP.NET Core MVC\CProjetosMVCBiblio\P1504_MVCBiblio3_PROG21\bin\Debug\net9.0\Microsoft.Extensions.Options.dll
+C:\Users\higor\OneDrive\Área de Trabalho\NST Prog21 IEFP\C# 10792 Pro.. ASP.NET Core MVC\CProjetosMVCBiblio\P1504_MVCBiblio3_PROG21\bin\Debug\net9.0\Microsoft.Extensions.Primitives.dll
+C:\Users\higor\OneDrive\Área de Trabalho\NST Prog21 IEFP\C# 10792 Pro.. ASP.NET Core MVC\CProjetosMVCBiblio\P1504_MVCBiblio3_PROG21\bin\Debug\net9.0\Microsoft.Identity.Client.dll
+C:\Users\higor\OneDrive\Área de Trabalho\NST Prog21 IEFP\C# 10792 Pro.. ASP.NET Core MVC\CProjetosMVCBiblio\P1504_MVCBiblio3_PROG21\bin\Debug\net9.0\Microsoft.Identity.Client.Extensions.Msal.dll
+C:\Users\higor\OneDrive\Área de Trabalho\NST Prog21 IEFP\C# 10792 Pro.. ASP.NET Core MVC\CProjetosMVCBiblio\P1504_MVCBiblio3_PROG21\bin\Debug\net9.0\Microsoft.IdentityModel.Abstractions.dll
+C:\Users\higor\OneDrive\Área de Trabalho\NST Prog21 IEFP\C# 10792 Pro.. ASP.NET Core MVC\CProjetosMVCBiblio\P1504_MVCBiblio3_PROG21\bin\Debug\net9.0\Microsoft.IdentityModel.JsonWebTokens.dll
+C:\Users\higor\OneDrive\Área de Trabalho\NST Prog21 IEFP\C# 10792 Pro.. ASP.NET Core MVC\CProjetosMVCBiblio\P1504_MVCBiblio3_PROG21\bin\Debug\net9.0\Microsoft.IdentityModel.Logging.dll
+C:\Users\higor\OneDrive\Área de Trabalho\NST Prog21 IEFP\C# 10792 Pro.. ASP.NET Core MVC\CProjetosMVCBiblio\P1504_MVCBiblio3_PROG21\bin\Debug\net9.0\Microsoft.IdentityModel.Protocols.dll
+C:\Users\higor\OneDrive\Área de Trabalho\NST Prog21 IEFP\C# 10792 Pro.. ASP.NET Core MVC\CProjetosMVCBiblio\P1504_MVCBiblio3_PROG21\bin\Debug\net9.0\Microsoft.IdentityModel.Protocols.OpenIdConnect.dll
+C:\Users\higor\OneDrive\Área de Trabalho\NST Prog21 IEFP\C# 10792 Pro.. ASP.NET Core MVC\CProjetosMVCBiblio\P1504_MVCBiblio3_PROG21\bin\Debug\net9.0\Microsoft.IdentityModel.Tokens.dll
+C:\Users\higor\OneDrive\Área de Trabalho\NST Prog21 IEFP\C# 10792 Pro.. ASP.NET Core MVC\CProjetosMVCBiblio\P1504_MVCBiblio3_PROG21\bin\Debug\net9.0\Microsoft.NET.StringTools.dll
+C:\Users\higor\OneDrive\Área de Trabalho\NST Prog21 IEFP\C# 10792 Pro.. ASP.NET Core MVC\CProjetosMVCBiblio\P1504_MVCBiblio3_PROG21\bin\Debug\net9.0\Microsoft.SqlServer.Server.dll
+C:\Users\higor\OneDrive\Área de Trabalho\NST Prog21 IEFP\C# 10792 Pro.. ASP.NET Core MVC\CProjetosMVCBiblio\P1504_MVCBiblio3_PROG21\bin\Debug\net9.0\Microsoft.VisualStudio.Web.CodeGeneration.dll
+C:\Users\higor\OneDrive\Área de Trabalho\NST Prog21 IEFP\C# 10792 Pro.. ASP.NET Core MVC\CProjetosMVCBiblio\P1504_MVCBiblio3_PROG21\bin\Debug\net9.0\Microsoft.VisualStudio.Web.CodeGeneration.Core.dll
+C:\Users\higor\OneDrive\Área de Trabalho\NST Prog21 IEFP\C# 10792 Pro.. ASP.NET Core MVC\CProjetosMVCBiblio\P1504_MVCBiblio3_PROG21\bin\Debug\net9.0\dotnet-aspnet-codegenerator-design.dll
+C:\Users\higor\OneDrive\Área de Trabalho\NST Prog21 IEFP\C# 10792 Pro.. ASP.NET Core MVC\CProjetosMVCBiblio\P1504_MVCBiblio3_PROG21\bin\Debug\net9.0\Microsoft.VisualStudio.Web.CodeGeneration.EntityFrameworkCore.dll
+C:\Users\higor\OneDrive\Área de Trabalho\NST Prog21 IEFP\C# 10792 Pro.. ASP.NET Core MVC\CProjetosMVCBiblio\P1504_MVCBiblio3_PROG21\bin\Debug\net9.0\Microsoft.VisualStudio.Web.CodeGeneration.Templating.dll
+C:\Users\higor\OneDrive\Área de Trabalho\NST Prog21 IEFP\C# 10792 Pro.. ASP.NET Core MVC\CProjetosMVCBiblio\P1504_MVCBiblio3_PROG21\bin\Debug\net9.0\Microsoft.VisualStudio.Web.CodeGeneration.Utils.dll
+C:\Users\higor\OneDrive\Área de Trabalho\NST Prog21 IEFP\C# 10792 Pro.. ASP.NET Core MVC\CProjetosMVCBiblio\P1504_MVCBiblio3_PROG21\bin\Debug\net9.0\Microsoft.VisualStudio.Web.CodeGenerators.Mvc.dll
+C:\Users\higor\OneDrive\Área de Trabalho\NST Prog21 IEFP\C# 10792 Pro.. ASP.NET Core MVC\CProjetosMVCBiblio\P1504_MVCBiblio3_PROG21\bin\Debug\net9.0\Mono.TextTemplating.dll
+C:\Users\higor\OneDrive\Área de Trabalho\NST Prog21 IEFP\C# 10792 Pro.. ASP.NET Core MVC\CProjetosMVCBiblio\P1504_MVCBiblio3_PROG21\bin\Debug\net9.0\Newtonsoft.Json.dll
+C:\Users\higor\OneDrive\Área de Trabalho\NST Prog21 IEFP\C# 10792 Pro.. ASP.NET Core MVC\CProjetosMVCBiblio\P1504_MVCBiblio3_PROG21\bin\Debug\net9.0\NuGet.Common.dll
+C:\Users\higor\OneDrive\Área de Trabalho\NST Prog21 IEFP\C# 10792 Pro.. ASP.NET Core MVC\CProjetosMVCBiblio\P1504_MVCBiblio3_PROG21\bin\Debug\net9.0\NuGet.Configuration.dll
+C:\Users\higor\OneDrive\Área de Trabalho\NST Prog21 IEFP\C# 10792 Pro.. ASP.NET Core MVC\CProjetosMVCBiblio\P1504_MVCBiblio3_PROG21\bin\Debug\net9.0\NuGet.DependencyResolver.Core.dll
+C:\Users\higor\OneDrive\Área de Trabalho\NST Prog21 IEFP\C# 10792 Pro.. ASP.NET Core MVC\CProjetosMVCBiblio\P1504_MVCBiblio3_PROG21\bin\Debug\net9.0\NuGet.Frameworks.dll
+C:\Users\higor\OneDrive\Área de Trabalho\NST Prog21 IEFP\C# 10792 Pro.. ASP.NET Core MVC\CProjetosMVCBiblio\P1504_MVCBiblio3_PROG21\bin\Debug\net9.0\NuGet.LibraryModel.dll
+C:\Users\higor\OneDrive\Área de Trabalho\NST Prog21 IEFP\C# 10792 Pro.. ASP.NET Core MVC\CProjetosMVCBiblio\P1504_MVCBiblio3_PROG21\bin\Debug\net9.0\NuGet.Packaging.dll
+C:\Users\higor\OneDrive\Área de Trabalho\NST Prog21 IEFP\C# 10792 Pro.. ASP.NET Core MVC\CProjetosMVCBiblio\P1504_MVCBiblio3_PROG21\bin\Debug\net9.0\NuGet.ProjectModel.dll
+C:\Users\higor\OneDrive\Área de Trabalho\NST Prog21 IEFP\C# 10792 Pro.. ASP.NET Core MVC\CProjetosMVCBiblio\P1504_MVCBiblio3_PROG21\bin\Debug\net9.0\NuGet.Protocol.dll
+C:\Users\higor\OneDrive\Área de Trabalho\NST Prog21 IEFP\C# 10792 Pro.. ASP.NET Core MVC\CProjetosMVCBiblio\P1504_MVCBiblio3_PROG21\bin\Debug\net9.0\NuGet.Versioning.dll
+C:\Users\higor\OneDrive\Área de Trabalho\NST Prog21 IEFP\C# 10792 Pro.. ASP.NET Core MVC\CProjetosMVCBiblio\P1504_MVCBiblio3_PROG21\bin\Debug\net9.0\System.ClientModel.dll
+C:\Users\higor\OneDrive\Área de Trabalho\NST Prog21 IEFP\C# 10792 Pro.. ASP.NET Core MVC\CProjetosMVCBiblio\P1504_MVCBiblio3_PROG21\bin\Debug\net9.0\System.CodeDom.dll
+C:\Users\higor\OneDrive\Área de Trabalho\NST Prog21 IEFP\C# 10792 Pro.. ASP.NET Core MVC\CProjetosMVCBiblio\P1504_MVCBiblio3_PROG21\bin\Debug\net9.0\System.Composition.AttributedModel.dll
+C:\Users\higor\OneDrive\Área de Trabalho\NST Prog21 IEFP\C# 10792 Pro.. ASP.NET Core MVC\CProjetosMVCBiblio\P1504_MVCBiblio3_PROG21\bin\Debug\net9.0\System.Composition.Convention.dll
+C:\Users\higor\OneDrive\Área de Trabalho\NST Prog21 IEFP\C# 10792 Pro.. ASP.NET Core MVC\CProjetosMVCBiblio\P1504_MVCBiblio3_PROG21\bin\Debug\net9.0\System.Composition.Hosting.dll
+C:\Users\higor\OneDrive\Área de Trabalho\NST Prog21 IEFP\C# 10792 Pro.. ASP.NET Core MVC\CProjetosMVCBiblio\P1504_MVCBiblio3_PROG21\bin\Debug\net9.0\System.Composition.Runtime.dll
+C:\Users\higor\OneDrive\Área de Trabalho\NST Prog21 IEFP\C# 10792 Pro.. ASP.NET Core MVC\CProjetosMVCBiblio\P1504_MVCBiblio3_PROG21\bin\Debug\net9.0\System.Composition.TypedParts.dll
+C:\Users\higor\OneDrive\Área de Trabalho\NST Prog21 IEFP\C# 10792 Pro.. ASP.NET Core MVC\CProjetosMVCBiblio\P1504_MVCBiblio3_PROG21\bin\Debug\net9.0\System.Configuration.ConfigurationManager.dll
+C:\Users\higor\OneDrive\Área de Trabalho\NST Prog21 IEFP\C# 10792 Pro.. ASP.NET Core MVC\CProjetosMVCBiblio\P1504_MVCBiblio3_PROG21\bin\Debug\net9.0\System.Formats.Asn1.dll
+C:\Users\higor\OneDrive\Área de Trabalho\NST Prog21 IEFP\C# 10792 Pro.. ASP.NET Core MVC\CProjetosMVCBiblio\P1504_MVCBiblio3_PROG21\bin\Debug\net9.0\System.IdentityModel.Tokens.Jwt.dll
+C:\Users\higor\OneDrive\Área de Trabalho\NST Prog21 IEFP\C# 10792 Pro.. ASP.NET Core MVC\CProjetosMVCBiblio\P1504_MVCBiblio3_PROG21\bin\Debug\net9.0\System.Memory.Data.dll
+C:\Users\higor\OneDrive\Área de Trabalho\NST Prog21 IEFP\C# 10792 Pro.. ASP.NET Core MVC\CProjetosMVCBiblio\P1504_MVCBiblio3_PROG21\bin\Debug\net9.0\System.Reflection.MetadataLoadContext.dll
+C:\Users\higor\OneDrive\Área de Trabalho\NST Prog21 IEFP\C# 10792 Pro.. ASP.NET Core MVC\CProjetosMVCBiblio\P1504_MVCBiblio3_PROG21\bin\Debug\net9.0\System.Runtime.Caching.dll
+C:\Users\higor\OneDrive\Área de Trabalho\NST Prog21 IEFP\C# 10792 Pro.. ASP.NET Core MVC\CProjetosMVCBiblio\P1504_MVCBiblio3_PROG21\bin\Debug\net9.0\System.Security.Cryptography.ProtectedData.dll
+C:\Users\higor\OneDrive\Área de Trabalho\NST Prog21 IEFP\C# 10792 Pro.. ASP.NET Core MVC\CProjetosMVCBiblio\P1504_MVCBiblio3_PROG21\bin\Debug\net9.0\System.Text.Json.dll
+C:\Users\higor\OneDrive\Área de Trabalho\NST Prog21 IEFP\C# 10792 Pro.. ASP.NET Core MVC\CProjetosMVCBiblio\P1504_MVCBiblio3_PROG21\bin\Debug\net9.0\af\Humanizer.resources.dll
+C:\Users\higor\OneDrive\Área de Trabalho\NST Prog21 IEFP\C# 10792 Pro.. ASP.NET Core MVC\CProjetosMVCBiblio\P1504_MVCBiblio3_PROG21\bin\Debug\net9.0\ar\Humanizer.resources.dll
+C:\Users\higor\OneDrive\Área de Trabalho\NST Prog21 IEFP\C# 10792 Pro.. ASP.NET Core MVC\CProjetosMVCBiblio\P1504_MVCBiblio3_PROG21\bin\Debug\net9.0\az\Humanizer.resources.dll
+C:\Users\higor\OneDrive\Área de Trabalho\NST Prog21 IEFP\C# 10792 Pro.. ASP.NET Core MVC\CProjetosMVCBiblio\P1504_MVCBiblio3_PROG21\bin\Debug\net9.0\bg\Humanizer.resources.dll
+C:\Users\higor\OneDrive\Área de Trabalho\NST Prog21 IEFP\C# 10792 Pro.. ASP.NET Core MVC\CProjetosMVCBiblio\P1504_MVCBiblio3_PROG21\bin\Debug\net9.0\bn-BD\Humanizer.resources.dll
+C:\Users\higor\OneDrive\Área de Trabalho\NST Prog21 IEFP\C# 10792 Pro.. ASP.NET Core MVC\CProjetosMVCBiblio\P1504_MVCBiblio3_PROG21\bin\Debug\net9.0\cs\Humanizer.resources.dll
+C:\Users\higor\OneDrive\Área de Trabalho\NST Prog21 IEFP\C# 10792 Pro.. ASP.NET Core MVC\CProjetosMVCBiblio\P1504_MVCBiblio3_PROG21\bin\Debug\net9.0\da\Humanizer.resources.dll
+C:\Users\higor\OneDrive\Área de Trabalho\NST Prog21 IEFP\C# 10792 Pro.. ASP.NET Core MVC\CProjetosMVCBiblio\P1504_MVCBiblio3_PROG21\bin\Debug\net9.0\de\Humanizer.resources.dll
+C:\Users\higor\OneDrive\Área de Trabalho\NST Prog21 IEFP\C# 10792 Pro.. ASP.NET Core MVC\CProjetosMVCBiblio\P1504_MVCBiblio3_PROG21\bin\Debug\net9.0\el\Humanizer.resources.dll
+C:\Users\higor\OneDrive\Área de Trabalho\NST Prog21 IEFP\C# 10792 Pro.. ASP.NET Core MVC\CProjetosMVCBiblio\P1504_MVCBiblio3_PROG21\bin\Debug\net9.0\es\Humanizer.resources.dll
+C:\Users\higor\OneDrive\Área de Trabalho\NST Prog21 IEFP\C# 10792 Pro.. ASP.NET Core MVC\CProjetosMVCBiblio\P1504_MVCBiblio3_PROG21\bin\Debug\net9.0\fa\Humanizer.resources.dll
+C:\Users\higor\OneDrive\Área de Trabalho\NST Prog21 IEFP\C# 10792 Pro.. ASP.NET Core MVC\CProjetosMVCBiblio\P1504_MVCBiblio3_PROG21\bin\Debug\net9.0\fi-FI\Humanizer.resources.dll
+C:\Users\higor\OneDrive\Área de Trabalho\NST Prog21 IEFP\C# 10792 Pro.. ASP.NET Core MVC\CProjetosMVCBiblio\P1504_MVCBiblio3_PROG21\bin\Debug\net9.0\fr\Humanizer.resources.dll
+C:\Users\higor\OneDrive\Área de Trabalho\NST Prog21 IEFP\C# 10792 Pro.. ASP.NET Core MVC\CProjetosMVCBiblio\P1504_MVCBiblio3_PROG21\bin\Debug\net9.0\fr-BE\Humanizer.resources.dll
+C:\Users\higor\OneDrive\Área de Trabalho\NST Prog21 IEFP\C# 10792 Pro.. ASP.NET Core MVC\CProjetosMVCBiblio\P1504_MVCBiblio3_PROG21\bin\Debug\net9.0\he\Humanizer.resources.dll
+C:\Users\higor\OneDrive\Área de Trabalho\NST Prog21 IEFP\C# 10792 Pro.. ASP.NET Core MVC\CProjetosMVCBiblio\P1504_MVCBiblio3_PROG21\bin\Debug\net9.0\hr\Humanizer.resources.dll
+C:\Users\higor\OneDrive\Área de Trabalho\NST Prog21 IEFP\C# 10792 Pro.. ASP.NET Core MVC\CProjetosMVCBiblio\P1504_MVCBiblio3_PROG21\bin\Debug\net9.0\hu\Humanizer.resources.dll
+C:\Users\higor\OneDrive\Área de Trabalho\NST Prog21 IEFP\C# 10792 Pro.. ASP.NET Core MVC\CProjetosMVCBiblio\P1504_MVCBiblio3_PROG21\bin\Debug\net9.0\hy\Humanizer.resources.dll
+C:\Users\higor\OneDrive\Área de Trabalho\NST Prog21 IEFP\C# 10792 Pro.. ASP.NET Core MVC\CProjetosMVCBiblio\P1504_MVCBiblio3_PROG21\bin\Debug\net9.0\id\Humanizer.resources.dll
+C:\Users\higor\OneDrive\Área de Trabalho\NST Prog21 IEFP\C# 10792 Pro.. ASP.NET Core MVC\CProjetosMVCBiblio\P1504_MVCBiblio3_PROG21\bin\Debug\net9.0\is\Humanizer.resources.dll
+C:\Users\higor\OneDrive\Área de Trabalho\NST Prog21 IEFP\C# 10792 Pro.. ASP.NET Core MVC\CProjetosMVCBiblio\P1504_MVCBiblio3_PROG21\bin\Debug\net9.0\it\Humanizer.resources.dll
+C:\Users\higor\OneDrive\Área de Trabalho\NST Prog21 IEFP\C# 10792 Pro.. ASP.NET Core MVC\CProjetosMVCBiblio\P1504_MVCBiblio3_PROG21\bin\Debug\net9.0\ja\Humanizer.resources.dll
+C:\Users\higor\OneDrive\Área de Trabalho\NST Prog21 IEFP\C# 10792 Pro.. ASP.NET Core MVC\CProjetosMVCBiblio\P1504_MVCBiblio3_PROG21\bin\Debug\net9.0\ko-KR\Humanizer.resources.dll
+C:\Users\higor\OneDrive\Área de Trabalho\NST Prog21 IEFP\C# 10792 Pro.. ASP.NET Core MVC\CProjetosMVCBiblio\P1504_MVCBiblio3_PROG21\bin\Debug\net9.0\ku\Humanizer.resources.dll
+C:\Users\higor\OneDrive\Área de Trabalho\NST Prog21 IEFP\C# 10792 Pro.. ASP.NET Core MVC\CProjetosMVCBiblio\P1504_MVCBiblio3_PROG21\bin\Debug\net9.0\lv\Humanizer.resources.dll
+C:\Users\higor\OneDrive\Área de Trabalho\NST Prog21 IEFP\C# 10792 Pro.. ASP.NET Core MVC\CProjetosMVCBiblio\P1504_MVCBiblio3_PROG21\bin\Debug\net9.0\ms-MY\Humanizer.resources.dll
+C:\Users\higor\OneDrive\Área de Trabalho\NST Prog21 IEFP\C# 10792 Pro.. ASP.NET Core MVC\CProjetosMVCBiblio\P1504_MVCBiblio3_PROG21\bin\Debug\net9.0\mt\Humanizer.resources.dll
+C:\Users\higor\OneDrive\Área de Trabalho\NST Prog21 IEFP\C# 10792 Pro.. ASP.NET Core MVC\CProjetosMVCBiblio\P1504_MVCBiblio3_PROG21\bin\Debug\net9.0\nb\Humanizer.resources.dll
+C:\Users\higor\OneDrive\Área de Trabalho\NST Prog21 IEFP\C# 10792 Pro.. ASP.NET Core MVC\CProjetosMVCBiblio\P1504_MVCBiblio3_PROG21\bin\Debug\net9.0\nb-NO\Humanizer.resources.dll
+C:\Users\higor\OneDrive\Área de Trabalho\NST Prog21 IEFP\C# 10792 Pro.. ASP.NET Core MVC\CProjetosMVCBiblio\P1504_MVCBiblio3_PROG21\bin\Debug\net9.0\nl\Humanizer.resources.dll
+C:\Users\higor\OneDrive\Área de Trabalho\NST Prog21 IEFP\C# 10792 Pro.. ASP.NET Core MVC\CProjetosMVCBiblio\P1504_MVCBiblio3_PROG21\bin\Debug\net9.0\pl\Humanizer.resources.dll
+C:\Users\higor\OneDrive\Área de Trabalho\NST Prog21 IEFP\C# 10792 Pro.. ASP.NET Core MVC\CProjetosMVCBiblio\P1504_MVCBiblio3_PROG21\bin\Debug\net9.0\pt\Humanizer.resources.dll
+C:\Users\higor\OneDrive\Área de Trabalho\NST Prog21 IEFP\C# 10792 Pro.. ASP.NET Core MVC\CProjetosMVCBiblio\P1504_MVCBiblio3_PROG21\bin\Debug\net9.0\ro\Humanizer.resources.dll
+C:\Users\higor\OneDrive\Área de Trabalho\NST Prog21 IEFP\C# 10792 Pro.. ASP.NET Core MVC\CProjetosMVCBiblio\P1504_MVCBiblio3_PROG21\bin\Debug\net9.0\ru\Humanizer.resources.dll
+C:\Users\higor\OneDrive\Área de Trabalho\NST Prog21 IEFP\C# 10792 Pro.. ASP.NET Core MVC\CProjetosMVCBiblio\P1504_MVCBiblio3_PROG21\bin\Debug\net9.0\sk\Humanizer.resources.dll
+C:\Users\higor\OneDrive\Área de Trabalho\NST Prog21 IEFP\C# 10792 Pro.. ASP.NET Core MVC\CProjetosMVCBiblio\P1504_MVCBiblio3_PROG21\bin\Debug\net9.0\sl\Humanizer.resources.dll
+C:\Users\higor\OneDrive\Área de Trabalho\NST Prog21 IEFP\C# 10792 Pro.. ASP.NET Core MVC\CProjetosMVCBiblio\P1504_MVCBiblio3_PROG21\bin\Debug\net9.0\sr\Humanizer.resources.dll
+C:\Users\higor\OneDrive\Área de Trabalho\NST Prog21 IEFP\C# 10792 Pro.. ASP.NET Core MVC\CProjetosMVCBiblio\P1504_MVCBiblio3_PROG21\bin\Debug\net9.0\sr-Latn\Humanizer.resources.dll
+C:\Users\higor\OneDrive\Área de Trabalho\NST Prog21 IEFP\C# 10792 Pro.. ASP.NET Core MVC\CProjetosMVCBiblio\P1504_MVCBiblio3_PROG21\bin\Debug\net9.0\sv\Humanizer.resources.dll
+C:\Users\higor\OneDrive\Área de Trabalho\NST Prog21 IEFP\C# 10792 Pro.. ASP.NET Core MVC\CProjetosMVCBiblio\P1504_MVCBiblio3_PROG21\bin\Debug\net9.0\th-TH\Humanizer.resources.dll
+C:\Users\higor\OneDrive\Área de Trabalho\NST Prog21 IEFP\C# 10792 Pro.. ASP.NET Core MVC\CProjetosMVCBiblio\P1504_MVCBiblio3_PROG21\bin\Debug\net9.0\tr\Humanizer.resources.dll
+C:\Users\higor\OneDrive\Área de Trabalho\NST Prog21 IEFP\C# 10792 Pro.. ASP.NET Core MVC\CProjetosMVCBiblio\P1504_MVCBiblio3_PROG21\bin\Debug\net9.0\uk\Humanizer.resources.dll
+C:\Users\higor\OneDrive\Área de Trabalho\NST Prog21 IEFP\C# 10792 Pro.. ASP.NET Core MVC\CProjetosMVCBiblio\P1504_MVCBiblio3_PROG21\bin\Debug\net9.0\uz-Cyrl-UZ\Humanizer.resources.dll
+C:\Users\higor\OneDrive\Área de Trabalho\NST Prog21 IEFP\C# 10792 Pro.. ASP.NET Core MVC\CProjetosMVCBiblio\P1504_MVCBiblio3_PROG21\bin\Debug\net9.0\uz-Latn-UZ\Humanizer.resources.dll
+C:\Users\higor\OneDrive\Área de Trabalho\NST Prog21 IEFP\C# 10792 Pro.. ASP.NET Core MVC\CProjetosMVCBiblio\P1504_MVCBiblio3_PROG21\bin\Debug\net9.0\vi\Humanizer.resources.dll
+C:\Users\higor\OneDrive\Área de Trabalho\NST Prog21 IEFP\C# 10792 Pro.. ASP.NET Core MVC\CProjetosMVCBiblio\P1504_MVCBiblio3_PROG21\bin\Debug\net9.0\zh-CN\Humanizer.resources.dll
+C:\Users\higor\OneDrive\Área de Trabalho\NST Prog21 IEFP\C# 10792 Pro.. ASP.NET Core MVC\CProjetosMVCBiblio\P1504_MVCBiblio3_PROG21\bin\Debug\net9.0\zh-Hans\Humanizer.resources.dll
+C:\Users\higor\OneDrive\Área de Trabalho\NST Prog21 IEFP\C# 10792 Pro.. ASP.NET Core MVC\CProjetosMVCBiblio\P1504_MVCBiblio3_PROG21\bin\Debug\net9.0\zh-Hant\Humanizer.resources.dll
+C:\Users\higor\OneDrive\Área de Trabalho\NST Prog21 IEFP\C# 10792 Pro.. ASP.NET Core MVC\CProjetosMVCBiblio\P1504_MVCBiblio3_PROG21\bin\Debug\net9.0\cs\Microsoft.CodeAnalysis.resources.dll
+C:\Users\higor\OneDrive\Área de Trabalho\NST Prog21 IEFP\C# 10792 Pro.. ASP.NET Core MVC\CProjetosMVCBiblio\P1504_MVCBiblio3_PROG21\bin\Debug\net9.0\de\Microsoft.CodeAnalysis.resources.dll
+C:\Users\higor\OneDrive\Área de Trabalho\NST Prog21 IEFP\C# 10792 Pro.. ASP.NET Core MVC\CProjetosMVCBiblio\P1504_MVCBiblio3_PROG21\bin\Debug\net9.0\es\Microsoft.CodeAnalysis.resources.dll
+C:\Users\higor\OneDrive\Área de Trabalho\NST Prog21 IEFP\C# 10792 Pro.. ASP.NET Core MVC\CProjetosMVCBiblio\P1504_MVCBiblio3_PROG21\bin\Debug\net9.0\fr\Microsoft.CodeAnalysis.resources.dll
+C:\Users\higor\OneDrive\Área de Trabalho\NST Prog21 IEFP\C# 10792 Pro.. ASP.NET Core MVC\CProjetosMVCBiblio\P1504_MVCBiblio3_PROG21\bin\Debug\net9.0\it\Microsoft.CodeAnalysis.resources.dll
+C:\Users\higor\OneDrive\Área de Trabalho\NST Prog21 IEFP\C# 10792 Pro.. ASP.NET Core MVC\CProjetosMVCBiblio\P1504_MVCBiblio3_PROG21\bin\Debug\net9.0\ja\Microsoft.CodeAnalysis.resources.dll
+C:\Users\higor\OneDrive\Área de Trabalho\NST Prog21 IEFP\C# 10792 Pro.. ASP.NET Core MVC\CProjetosMVCBiblio\P1504_MVCBiblio3_PROG21\bin\Debug\net9.0\ko\Microsoft.CodeAnalysis.resources.dll
+C:\Users\higor\OneDrive\Área de Trabalho\NST Prog21 IEFP\C# 10792 Pro.. ASP.NET Core MVC\CProjetosMVCBiblio\P1504_MVCBiblio3_PROG21\bin\Debug\net9.0\pl\Microsoft.CodeAnalysis.resources.dll
+C:\Users\higor\OneDrive\Área de Trabalho\NST Prog21 IEFP\C# 10792 Pro.. ASP.NET Core MVC\CProjetosMVCBiblio\P1504_MVCBiblio3_PROG21\bin\Debug\net9.0\pt-BR\Microsoft.CodeAnalysis.resources.dll
+C:\Users\higor\OneDrive\Área de Trabalho\NST Prog21 IEFP\C# 10792 Pro.. ASP.NET Core MVC\CProjetosMVCBiblio\P1504_MVCBiblio3_PROG21\bin\Debug\net9.0\ru\Microsoft.CodeAnalysis.resources.dll
+C:\Users\higor\OneDrive\Área de Trabalho\NST Prog21 IEFP\C# 10792 Pro.. ASP.NET Core MVC\CProjetosMVCBiblio\P1504_MVCBiblio3_PROG21\bin\Debug\net9.0\tr\Microsoft.CodeAnalysis.resources.dll
+C:\Users\higor\OneDrive\Área de Trabalho\NST Prog21 IEFP\C# 10792 Pro.. ASP.NET Core MVC\CProjetosMVCBiblio\P1504_MVCBiblio3_PROG21\bin\Debug\net9.0\zh-Hans\Microsoft.CodeAnalysis.resources.dll
+C:\Users\higor\OneDrive\Área de Trabalho\NST Prog21 IEFP\C# 10792 Pro.. ASP.NET Core MVC\CProjetosMVCBiblio\P1504_MVCBiblio3_PROG21\bin\Debug\net9.0\zh-Hant\Microsoft.CodeAnalysis.resources.dll
+C:\Users\higor\OneDrive\Área de Trabalho\NST Prog21 IEFP\C# 10792 Pro.. ASP.NET Core MVC\CProjetosMVCBiblio\P1504_MVCBiblio3_PROG21\bin\Debug\net9.0\cs\Microsoft.CodeAnalysis.CSharp.resources.dll
+C:\Users\higor\OneDrive\Área de Trabalho\NST Prog21 IEFP\C# 10792 Pro.. ASP.NET Core MVC\CProjetosMVCBiblio\P1504_MVCBiblio3_PROG21\bin\Debug\net9.0\de\Microsoft.CodeAnalysis.CSharp.resources.dll
+C:\Users\higor\OneDrive\Área de Trabalho\NST Prog21 IEFP\C# 10792 Pro.. ASP.NET Core MVC\CProjetosMVCBiblio\P1504_MVCBiblio3_PROG21\bin\Debug\net9.0\es\Microsoft.CodeAnalysis.CSharp.resources.dll
+C:\Users\higor\OneDrive\Área de Trabalho\NST Prog21 IEFP\C# 10792 Pro.. ASP.NET Core MVC\CProjetosMVCBiblio\P1504_MVCBiblio3_PROG21\bin\Debug\net9.0\fr\Microsoft.CodeAnalysis.CSharp.resources.dll
+C:\Users\higor\OneDrive\Área de Trabalho\NST Prog21 IEFP\C# 10792 Pro.. ASP.NET Core MVC\CProjetosMVCBiblio\P1504_MVCBiblio3_PROG21\bin\Debug\net9.0\it\Microsoft.CodeAnalysis.CSharp.resources.dll
+C:\Users\higor\OneDrive\Área de Trabalho\NST Prog21 IEFP\C# 10792 Pro.. ASP.NET Core MVC\CProjetosMVCBiblio\P1504_MVCBiblio3_PROG21\bin\Debug\net9.0\ja\Microsoft.CodeAnalysis.CSharp.resources.dll
+C:\Users\higor\OneDrive\Área de Trabalho\NST Prog21 IEFP\C# 10792 Pro.. ASP.NET Core MVC\CProjetosMVCBiblio\P1504_MVCBiblio3_PROG21\bin\Debug\net9.0\ko\Microsoft.CodeAnalysis.CSharp.resources.dll
+C:\Users\higor\OneDrive\Área de Trabalho\NST Prog21 IEFP\C# 10792 Pro.. ASP.NET Core MVC\CProjetosMVCBiblio\P1504_MVCBiblio3_PROG21\bin\Debug\net9.0\pl\Microsoft.CodeAnalysis.CSharp.resources.dll
+C:\Users\higor\OneDrive\Área de Trabalho\NST Prog21 IEFP\C# 10792 Pro.. ASP.NET Core MVC\CProjetosMVCBiblio\P1504_MVCBiblio3_PROG21\bin\Debug\net9.0\pt-BR\Microsoft.CodeAnalysis.CSharp.resources.dll
+C:\Users\higor\OneDrive\Área de Trabalho\NST Prog21 IEFP\C# 10792 Pro.. ASP.NET Core MVC\CProjetosMVCBiblio\P1504_MVCBiblio3_PROG21\bin\Debug\net9.0\ru\Microsoft.CodeAnalysis.CSharp.resources.dll
+C:\Users\higor\OneDrive\Área de Trabalho\NST Prog21 IEFP\C# 10792 Pro.. ASP.NET Core MVC\CProjetosMVCBiblio\P1504_MVCBiblio3_PROG21\bin\Debug\net9.0\tr\Microsoft.CodeAnalysis.CSharp.resources.dll
+C:\Users\higor\OneDrive\Área de Trabalho\NST Prog21 IEFP\C# 10792 Pro.. ASP.NET Core MVC\CProjetosMVCBiblio\P1504_MVCBiblio3_PROG21\bin\Debug\net9.0\zh-Hans\Microsoft.CodeAnalysis.CSharp.resources.dll
+C:\Users\higor\OneDrive\Área de Trabalho\NST Prog21 IEFP\C# 10792 Pro.. ASP.NET Core MVC\CProjetosMVCBiblio\P1504_MVCBiblio3_PROG21\bin\Debug\net9.0\zh-Hant\Microsoft.CodeAnalysis.CSharp.resources.dll
+C:\Users\higor\OneDrive\Área de Trabalho\NST Prog21 IEFP\C# 10792 Pro.. ASP.NET Core MVC\CProjetosMVCBiblio\P1504_MVCBiblio3_PROG21\bin\Debug\net9.0\cs\Microsoft.CodeAnalysis.CSharp.Features.resources.dll
+C:\Users\higor\OneDrive\Área de Trabalho\NST Prog21 IEFP\C# 10792 Pro.. ASP.NET Core MVC\CProjetosMVCBiblio\P1504_MVCBiblio3_PROG21\bin\Debug\net9.0\de\Microsoft.CodeAnalysis.CSharp.Features.resources.dll
+C:\Users\higor\OneDrive\Área de Trabalho\NST Prog21 IEFP\C# 10792 Pro.. ASP.NET Core MVC\CProjetosMVCBiblio\P1504_MVCBiblio3_PROG21\bin\Debug\net9.0\es\Microsoft.CodeAnalysis.CSharp.Features.resources.dll
+C:\Users\higor\OneDrive\Área de Trabalho\NST Prog21 IEFP\C# 10792 Pro.. ASP.NET Core MVC\CProjetosMVCBiblio\P1504_MVCBiblio3_PROG21\bin\Debug\net9.0\fr\Microsoft.CodeAnalysis.CSharp.Features.resources.dll
+C:\Users\higor\OneDrive\Área de Trabalho\NST Prog21 IEFP\C# 10792 Pro.. ASP.NET Core MVC\CProjetosMVCBiblio\P1504_MVCBiblio3_PROG21\bin\Debug\net9.0\it\Microsoft.CodeAnalysis.CSharp.Features.resources.dll
+C:\Users\higor\OneDrive\Área de Trabalho\NST Prog21 IEFP\C# 10792 Pro.. ASP.NET Core MVC\CProjetosMVCBiblio\P1504_MVCBiblio3_PROG21\bin\Debug\net9.0\ja\Microsoft.CodeAnalysis.CSharp.Features.resources.dll
+C:\Users\higor\OneDrive\Área de Trabalho\NST Prog21 IEFP\C# 10792 Pro.. ASP.NET Core MVC\CProjetosMVCBiblio\P1504_MVCBiblio3_PROG21\bin\Debug\net9.0\ko\Microsoft.CodeAnalysis.CSharp.Features.resources.dll
+C:\Users\higor\OneDrive\Área de Trabalho\NST Prog21 IEFP\C# 10792 Pro.. ASP.NET Core MVC\CProjetosMVCBiblio\P1504_MVCBiblio3_PROG21\bin\Debug\net9.0\pl\Microsoft.CodeAnalysis.CSharp.Features.resources.dll
+C:\Users\higor\OneDrive\Área de Trabalho\NST Prog21 IEFP\C# 10792 Pro.. ASP.NET Core MVC\CProjetosMVCBiblio\P1504_MVCBiblio3_PROG21\bin\Debug\net9.0\pt-BR\Microsoft.CodeAnalysis.CSharp.Features.resources.dll
+C:\Users\higor\OneDrive\Área de Trabalho\NST Prog21 IEFP\C# 10792 Pro.. ASP.NET Core MVC\CProjetosMVCBiblio\P1504_MVCBiblio3_PROG21\bin\Debug\net9.0\ru\Microsoft.CodeAnalysis.CSharp.Features.resources.dll
+C:\Users\higor\OneDrive\Área de Trabalho\NST Prog21 IEFP\C# 10792 Pro.. ASP.NET Core MVC\CProjetosMVCBiblio\P1504_MVCBiblio3_PROG21\bin\Debug\net9.0\tr\Microsoft.CodeAnalysis.CSharp.Features.resources.dll
+C:\Users\higor\OneDrive\Área de Trabalho\NST Prog21 IEFP\C# 10792 Pro.. ASP.NET Core MVC\CProjetosMVCBiblio\P1504_MVCBiblio3_PROG21\bin\Debug\net9.0\zh-Hans\Microsoft.CodeAnalysis.CSharp.Features.resources.dll
+C:\Users\higor\OneDrive\Área de Trabalho\NST Prog21 IEFP\C# 10792 Pro.. ASP.NET Core MVC\CProjetosMVCBiblio\P1504_MVCBiblio3_PROG21\bin\Debug\net9.0\zh-Hant\Microsoft.CodeAnalysis.CSharp.Features.resources.dll
+C:\Users\higor\OneDrive\Área de Trabalho\NST Prog21 IEFP\C# 10792 Pro.. ASP.NET Core MVC\CProjetosMVCBiblio\P1504_MVCBiblio3_PROG21\bin\Debug\net9.0\cs\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+C:\Users\higor\OneDrive\Área de Trabalho\NST Prog21 IEFP\C# 10792 Pro.. ASP.NET Core MVC\CProjetosMVCBiblio\P1504_MVCBiblio3_PROG21\bin\Debug\net9.0\de\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+C:\Users\higor\OneDrive\Área de Trabalho\NST Prog21 IEFP\C# 10792 Pro.. ASP.NET Core MVC\CProjetosMVCBiblio\P1504_MVCBiblio3_PROG21\bin\Debug\net9.0\es\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+C:\Users\higor\OneDrive\Área de Trabalho\NST Prog21 IEFP\C# 10792 Pro.. ASP.NET Core MVC\CProjetosMVCBiblio\P1504_MVCBiblio3_PROG21\bin\Debug\net9.0\fr\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+C:\Users\higor\OneDrive\Área de Trabalho\NST Prog21 IEFP\C# 10792 Pro.. ASP.NET Core MVC\CProjetosMVCBiblio\P1504_MVCBiblio3_PROG21\bin\Debug\net9.0\it\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+C:\Users\higor\OneDrive\Área de Trabalho\NST Prog21 IEFP\C# 10792 Pro.. ASP.NET Core MVC\CProjetosMVCBiblio\P1504_MVCBiblio3_PROG21\bin\Debug\net9.0\ja\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+C:\Users\higor\OneDrive\Área de Trabalho\NST Prog21 IEFP\C# 10792 Pro.. ASP.NET Core MVC\CProjetosMVCBiblio\P1504_MVCBiblio3_PROG21\bin\Debug\net9.0\ko\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+C:\Users\higor\OneDrive\Área de Trabalho\NST Prog21 IEFP\C# 10792 Pro.. ASP.NET Core MVC\CProjetosMVCBiblio\P1504_MVCBiblio3_PROG21\bin\Debug\net9.0\pl\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+C:\Users\higor\OneDrive\Área de Trabalho\NST Prog21 IEFP\C# 10792 Pro.. ASP.NET Core MVC\CProjetosMVCBiblio\P1504_MVCBiblio3_PROG21\bin\Debug\net9.0\pt-BR\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+C:\Users\higor\OneDrive\Área de Trabalho\NST Prog21 IEFP\C# 10792 Pro.. ASP.NET Core MVC\CProjetosMVCBiblio\P1504_MVCBiblio3_PROG21\bin\Debug\net9.0\ru\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+C:\Users\higor\OneDrive\Área de Trabalho\NST Prog21 IEFP\C# 10792 Pro.. ASP.NET Core MVC\CProjetosMVCBiblio\P1504_MVCBiblio3_PROG21\bin\Debug\net9.0\tr\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+C:\Users\higor\OneDrive\Área de Trabalho\NST Prog21 IEFP\C# 10792 Pro.. ASP.NET Core MVC\CProjetosMVCBiblio\P1504_MVCBiblio3_PROG21\bin\Debug\net9.0\zh-Hans\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+C:\Users\higor\OneDrive\Área de Trabalho\NST Prog21 IEFP\C# 10792 Pro.. ASP.NET Core MVC\CProjetosMVCBiblio\P1504_MVCBiblio3_PROG21\bin\Debug\net9.0\zh-Hant\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+C:\Users\higor\OneDrive\Área de Trabalho\NST Prog21 IEFP\C# 10792 Pro.. ASP.NET Core MVC\CProjetosMVCBiblio\P1504_MVCBiblio3_PROG21\bin\Debug\net9.0\cs\Microsoft.CodeAnalysis.Features.resources.dll
+C:\Users\higor\OneDrive\Área de Trabalho\NST Prog21 IEFP\C# 10792 Pro.. ASP.NET Core MVC\CProjetosMVCBiblio\P1504_MVCBiblio3_PROG21\bin\Debug\net9.0\de\Microsoft.CodeAnalysis.Features.resources.dll
+C:\Users\higor\OneDrive\Área de Trabalho\NST Prog21 IEFP\C# 10792 Pro.. ASP.NET Core MVC\CProjetosMVCBiblio\P1504_MVCBiblio3_PROG21\bin\Debug\net9.0\es\Microsoft.CodeAnalysis.Features.resources.dll
+C:\Users\higor\OneDrive\Área de Trabalho\NST Prog21 IEFP\C# 10792 Pro.. ASP.NET Core MVC\CProjetosMVCBiblio\P1504_MVCBiblio3_PROG21\bin\Debug\net9.0\fr\Microsoft.CodeAnalysis.Features.resources.dll
+C:\Users\higor\OneDrive\Área de Trabalho\NST Prog21 IEFP\C# 10792 Pro.. ASP.NET Core MVC\CProjetosMVCBiblio\P1504_MVCBiblio3_PROG21\bin\Debug\net9.0\it\Microsoft.CodeAnalysis.Features.resources.dll
+C:\Users\higor\OneDrive\Área de Trabalho\NST Prog21 IEFP\C# 10792 Pro.. ASP.NET Core MVC\CProjetosMVCBiblio\P1504_MVCBiblio3_PROG21\bin\Debug\net9.0\ja\Microsoft.CodeAnalysis.Features.resources.dll
+C:\Users\higor\OneDrive\Área de Trabalho\NST Prog21 IEFP\C# 10792 Pro.. ASP.NET Core MVC\CProjetosMVCBiblio\P1504_MVCBiblio3_PROG21\bin\Debug\net9.0\ko\Microsoft.CodeAnalysis.Features.resources.dll
+C:\Users\higor\OneDrive\Área de Trabalho\NST Prog21 IEFP\C# 10792 Pro.. ASP.NET Core MVC\CProjetosMVCBiblio\P1504_MVCBiblio3_PROG21\bin\Debug\net9.0\pl\Microsoft.CodeAnalysis.Features.resources.dll
+C:\Users\higor\OneDrive\Área de Trabalho\NST Prog21 IEFP\C# 10792 Pro.. ASP.NET Core MVC\CProjetosMVCBiblio\P1504_MVCBiblio3_PROG21\bin\Debug\net9.0\pt-BR\Microsoft.CodeAnalysis.Features.resources.dll
+C:\Users\higor\OneDrive\Área de Trabalho\NST Prog21 IEFP\C# 10792 Pro.. ASP.NET Core MVC\CProjetosMVCBiblio\P1504_MVCBiblio3_PROG21\bin\Debug\net9.0\ru\Microsoft.CodeAnalysis.Features.resources.dll
+C:\Users\higor\OneDrive\Área de Trabalho\NST Prog21 IEFP\C# 10792 Pro.. ASP.NET Core MVC\CProjetosMVCBiblio\P1504_MVCBiblio3_PROG21\bin\Debug\net9.0\tr\Microsoft.CodeAnalysis.Features.resources.dll
+C:\Users\higor\OneDrive\Área de Trabalho\NST Prog21 IEFP\C# 10792 Pro.. ASP.NET Core MVC\CProjetosMVCBiblio\P1504_MVCBiblio3_PROG21\bin\Debug\net9.0\zh-Hans\Microsoft.CodeAnalysis.Features.resources.dll
+C:\Users\higor\OneDrive\Área de Trabalho\NST Prog21 IEFP\C# 10792 Pro.. ASP.NET Core MVC\CProjetosMVCBiblio\P1504_MVCBiblio3_PROG21\bin\Debug\net9.0\zh-Hant\Microsoft.CodeAnalysis.Features.resources.dll
+C:\Users\higor\OneDrive\Área de Trabalho\NST Prog21 IEFP\C# 10792 Pro.. ASP.NET Core MVC\CProjetosMVCBiblio\P1504_MVCBiblio3_PROG21\bin\Debug\net9.0\cs\Microsoft.CodeAnalysis.Scripting.resources.dll
+C:\Users\higor\OneDrive\Área de Trabalho\NST Prog21 IEFP\C# 10792 Pro.. ASP.NET Core MVC\CProjetosMVCBiblio\P1504_MVCBiblio3_PROG21\bin\Debug\net9.0\de\Microsoft.CodeAnalysis.Scripting.resources.dll
+C:\Users\higor\OneDrive\Área de Trabalho\NST Prog21 IEFP\C# 10792 Pro.. ASP.NET Core MVC\CProjetosMVCBiblio\P1504_MVCBiblio3_PROG21\bin\Debug\net9.0\es\Microsoft.CodeAnalysis.Scripting.resources.dll
+C:\Users\higor\OneDrive\Área de Trabalho\NST Prog21 IEFP\C# 10792 Pro.. ASP.NET Core MVC\CProjetosMVCBiblio\P1504_MVCBiblio3_PROG21\bin\Debug\net9.0\fr\Microsoft.CodeAnalysis.Scripting.resources.dll
+C:\Users\higor\OneDrive\Área de Trabalho\NST Prog21 IEFP\C# 10792 Pro.. ASP.NET Core MVC\CProjetosMVCBiblio\P1504_MVCBiblio3_PROG21\bin\Debug\net9.0\it\Microsoft.CodeAnalysis.Scripting.resources.dll
+C:\Users\higor\OneDrive\Área de Trabalho\NST Prog21 IEFP\C# 10792 Pro.. ASP.NET Core MVC\CProjetosMVCBiblio\P1504_MVCBiblio3_PROG21\bin\Debug\net9.0\ja\Microsoft.CodeAnalysis.Scripting.resources.dll
+C:\Users\higor\OneDrive\Área de Trabalho\NST Prog21 IEFP\C# 10792 Pro.. ASP.NET Core MVC\CProjetosMVCBiblio\P1504_MVCBiblio3_PROG21\bin\Debug\net9.0\ko\Microsoft.CodeAnalysis.Scripting.resources.dll
+C:\Users\higor\OneDrive\Área de Trabalho\NST Prog21 IEFP\C# 10792 Pro.. ASP.NET Core MVC\CProjetosMVCBiblio\P1504_MVCBiblio3_PROG21\bin\Debug\net9.0\pl\Microsoft.CodeAnalysis.Scripting.resources.dll
+C:\Users\higor\OneDrive\Área de Trabalho\NST Prog21 IEFP\C# 10792 Pro.. ASP.NET Core MVC\CProjetosMVCBiblio\P1504_MVCBiblio3_PROG21\bin\Debug\net9.0\pt-BR\Microsoft.CodeAnalysis.Scripting.resources.dll
+C:\Users\higor\OneDrive\Área de Trabalho\NST Prog21 IEFP\C# 10792 Pro.. ASP.NET Core MVC\CProjetosMVCBiblio\P1504_MVCBiblio3_PROG21\bin\Debug\net9.0\ru\Microsoft.CodeAnalysis.Scripting.resources.dll
+C:\Users\higor\OneDrive\Área de Trabalho\NST Prog21 IEFP\C# 10792 Pro.. ASP.NET Core MVC\CProjetosMVCBiblio\P1504_MVCBiblio3_PROG21\bin\Debug\net9.0\tr\Microsoft.CodeAnalysis.Scripting.resources.dll
+C:\Users\higor\OneDrive\Área de Trabalho\NST Prog21 IEFP\C# 10792 Pro.. ASP.NET Core MVC\CProjetosMVCBiblio\P1504_MVCBiblio3_PROG21\bin\Debug\net9.0\zh-Hans\Microsoft.CodeAnalysis.Scripting.resources.dll
+C:\Users\higor\OneDrive\Área de Trabalho\NST Prog21 IEFP\C# 10792 Pro.. ASP.NET Core MVC\CProjetosMVCBiblio\P1504_MVCBiblio3_PROG21\bin\Debug\net9.0\zh-Hant\Microsoft.CodeAnalysis.Scripting.resources.dll
+C:\Users\higor\OneDrive\Área de Trabalho\NST Prog21 IEFP\C# 10792 Pro.. ASP.NET Core MVC\CProjetosMVCBiblio\P1504_MVCBiblio3_PROG21\bin\Debug\net9.0\cs\Microsoft.CodeAnalysis.Workspaces.resources.dll
+C:\Users\higor\OneDrive\Área de Trabalho\NST Prog21 IEFP\C# 10792 Pro.. ASP.NET Core MVC\CProjetosMVCBiblio\P1504_MVCBiblio3_PROG21\bin\Debug\net9.0\de\Microsoft.CodeAnalysis.Workspaces.resources.dll
+C:\Users\higor\OneDrive\Área de Trabalho\NST Prog21 IEFP\C# 10792 Pro.. ASP.NET Core MVC\CProjetosMVCBiblio\P1504_MVCBiblio3_PROG21\bin\Debug\net9.0\es\Microsoft.CodeAnalysis.Workspaces.resources.dll
+C:\Users\higor\OneDrive\Área de Trabalho\NST Prog21 IEFP\C# 10792 Pro.. ASP.NET Core MVC\CProjetosMVCBiblio\P1504_MVCBiblio3_PROG21\bin\Debug\net9.0\fr\Microsoft.CodeAnalysis.Workspaces.resources.dll
+C:\Users\higor\OneDrive\Área de Trabalho\NST Prog21 IEFP\C# 10792 Pro.. ASP.NET Core MVC\CProjetosMVCBiblio\P1504_MVCBiblio3_PROG21\bin\Debug\net9.0\it\Microsoft.CodeAnalysis.Workspaces.resources.dll
+C:\Users\higor\OneDrive\Área de Trabalho\NST Prog21 IEFP\C# 10792 Pro.. ASP.NET Core MVC\CProjetosMVCBiblio\P1504_MVCBiblio3_PROG21\bin\Debug\net9.0\ja\Microsoft.CodeAnalysis.Workspaces.resources.dll
+C:\Users\higor\OneDrive\Área de Trabalho\NST Prog21 IEFP\C# 10792 Pro.. ASP.NET Core MVC\CProjetosMVCBiblio\P1504_MVCBiblio3_PROG21\bin\Debug\net9.0\ko\Microsoft.CodeAnalysis.Workspaces.resources.dll
+C:\Users\higor\OneDrive\Área de Trabalho\NST Prog21 IEFP\C# 10792 Pro.. ASP.NET Core MVC\CProjetosMVCBiblio\P1504_MVCBiblio3_PROG21\bin\Debug\net9.0\pl\Microsoft.CodeAnalysis.Workspaces.resources.dll
+C:\Users\higor\OneDrive\Área de Trabalho\NST Prog21 IEFP\C# 10792 Pro.. ASP.NET Core MVC\CProjetosMVCBiblio\P1504_MVCBiblio3_PROG21\bin\Debug\net9.0\pt-BR\Microsoft.CodeAnalysis.Workspaces.resources.dll
+C:\Users\higor\OneDrive\Área de Trabalho\NST Prog21 IEFP\C# 10792 Pro.. ASP.NET Core MVC\CProjetosMVCBiblio\P1504_MVCBiblio3_PROG21\bin\Debug\net9.0\ru\Microsoft.CodeAnalysis.Workspaces.resources.dll
+C:\Users\higor\OneDrive\Área de Trabalho\NST Prog21 IEFP\C# 10792 Pro.. ASP.NET Core MVC\CProjetosMVCBiblio\P1504_MVCBiblio3_PROG21\bin\Debug\net9.0\tr\Microsoft.CodeAnalysis.Workspaces.resources.dll
+C:\Users\higor\OneDrive\Área de Trabalho\NST Prog21 IEFP\C# 10792 Pro.. ASP.NET Core MVC\CProjetosMVCBiblio\P1504_MVCBiblio3_PROG21\bin\Debug\net9.0\zh-Hans\Microsoft.CodeAnalysis.Workspaces.resources.dll
+C:\Users\higor\OneDrive\Área de Trabalho\NST Prog21 IEFP\C# 10792 Pro.. ASP.NET Core MVC\CProjetosMVCBiblio\P1504_MVCBiblio3_PROG21\bin\Debug\net9.0\zh-Hant\Microsoft.CodeAnalysis.Workspaces.resources.dll
+C:\Users\higor\OneDrive\Área de Trabalho\NST Prog21 IEFP\C# 10792 Pro.. ASP.NET Core MVC\CProjetosMVCBiblio\P1504_MVCBiblio3_PROG21\bin\Debug\net9.0\cs\Microsoft.CodeAnalysis.Workspaces.MSBuild.BuildHost.resources.dll
+C:\Users\higor\OneDrive\Área de Trabalho\NST Prog21 IEFP\C# 10792 Pro.. ASP.NET Core MVC\CProjetosMVCBiblio\P1504_MVCBiblio3_PROG21\bin\Debug\net9.0\de\Microsoft.CodeAnalysis.Workspaces.MSBuild.BuildHost.resources.dll
+C:\Users\higor\OneDrive\Área de Trabalho\NST Prog21 IEFP\C# 10792 Pro.. ASP.NET Core MVC\CProjetosMVCBiblio\P1504_MVCBiblio3_PROG21\bin\Debug\net9.0\es\Microsoft.CodeAnalysis.Workspaces.MSBuild.BuildHost.resources.dll
+C:\Users\higor\OneDrive\Área de Trabalho\NST Prog21 IEFP\C# 10792 Pro.. ASP.NET Core MVC\CProjetosMVCBiblio\P1504_MVCBiblio3_PROG21\bin\Debug\net9.0\fr\Microsoft.CodeAnalysis.Workspaces.MSBuild.BuildHost.resources.dll
+C:\Users\higor\OneDrive\Área de Trabalho\NST Prog21 IEFP\C# 10792 Pro.. ASP.NET Core MVC\CProjetosMVCBiblio\P1504_MVCBiblio3_PROG21\bin\Debug\net9.0\it\Microsoft.CodeAnalysis.Workspaces.MSBuild.BuildHost.resources.dll
+C:\Users\higor\OneDrive\Área de Trabalho\NST Prog21 IEFP\C# 10792 Pro.. ASP.NET Core MVC\CProjetosMVCBiblio\P1504_MVCBiblio3_PROG21\bin\Debug\net9.0\ja\Microsoft.CodeAnalysis.Workspaces.MSBuild.BuildHost.resources.dll
+C:\Users\higor\OneDrive\Área de Trabalho\NST Prog21 IEFP\C# 10792 Pro.. ASP.NET Core MVC\CProjetosMVCBiblio\P1504_MVCBiblio3_PROG21\bin\Debug\net9.0\ko\Microsoft.CodeAnalysis.Workspaces.MSBuild.BuildHost.resources.dll
+C:\Users\higor\OneDrive\Área de Trabalho\NST Prog21 IEFP\C# 10792 Pro.. ASP.NET Core MVC\CProjetosMVCBiblio\P1504_MVCBiblio3_PROG21\bin\Debug\net9.0\pl\Microsoft.CodeAnalysis.Workspaces.MSBuild.BuildHost.resources.dll
+C:\Users\higor\OneDrive\Área de Trabalho\NST Prog21 IEFP\C# 10792 Pro.. ASP.NET Core MVC\CProjetosMVCBiblio\P1504_MVCBiblio3_PROG21\bin\Debug\net9.0\pt-BR\Microsoft.CodeAnalysis.Workspaces.MSBuild.BuildHost.resources.dll
+C:\Users\higor\OneDrive\Área de Trabalho\NST Prog21 IEFP\C# 10792 Pro.. ASP.NET Core MVC\CProjetosMVCBiblio\P1504_MVCBiblio3_PROG21\bin\Debug\net9.0\ru\Microsoft.CodeAnalysis.Workspaces.MSBuild.BuildHost.resources.dll
+C:\Users\higor\OneDrive\Área de Trabalho\NST Prog21 IEFP\C# 10792 Pro.. ASP.NET Core MVC\CProjetosMVCBiblio\P1504_MVCBiblio3_PROG21\bin\Debug\net9.0\tr\Microsoft.CodeAnalysis.Workspaces.MSBuild.BuildHost.resources.dll
+C:\Users\higor\OneDrive\Área de Trabalho\NST Prog21 IEFP\C# 10792 Pro.. ASP.NET Core MVC\CProjetosMVCBiblio\P1504_MVCBiblio3_PROG21\bin\Debug\net9.0\zh-Hans\Microsoft.CodeAnalysis.Workspaces.MSBuild.BuildHost.resources.dll
+C:\Users\higor\OneDrive\Área de Trabalho\NST Prog21 IEFP\C# 10792 Pro.. ASP.NET Core MVC\CProjetosMVCBiblio\P1504_MVCBiblio3_PROG21\bin\Debug\net9.0\zh-Hant\Microsoft.CodeAnalysis.Workspaces.MSBuild.BuildHost.resources.dll
+C:\Users\higor\OneDrive\Área de Trabalho\NST Prog21 IEFP\C# 10792 Pro.. ASP.NET Core MVC\CProjetosMVCBiblio\P1504_MVCBiblio3_PROG21\bin\Debug\net9.0\runtimes\unix\lib\net6.0\Microsoft.Data.SqlClient.dll
+C:\Users\higor\OneDrive\Área de Trabalho\NST Prog21 IEFP\C# 10792 Pro.. ASP.NET Core MVC\CProjetosMVCBiblio\P1504_MVCBiblio3_PROG21\bin\Debug\net9.0\runtimes\win\lib\net6.0\Microsoft.Data.SqlClient.dll
+C:\Users\higor\OneDrive\Área de Trabalho\NST Prog21 IEFP\C# 10792 Pro.. ASP.NET Core MVC\CProjetosMVCBiblio\P1504_MVCBiblio3_PROG21\bin\Debug\net9.0\runtimes\win-arm\native\Microsoft.Data.SqlClient.SNI.dll
+C:\Users\higor\OneDrive\Área de Trabalho\NST Prog21 IEFP\C# 10792 Pro.. ASP.NET Core MVC\CProjetosMVCBiblio\P1504_MVCBiblio3_PROG21\bin\Debug\net9.0\runtimes\win-arm64\native\Microsoft.Data.SqlClient.SNI.dll
+C:\Users\higor\OneDrive\Área de Trabalho\NST Prog21 IEFP\C# 10792 Pro.. ASP.NET Core MVC\CProjetosMVCBiblio\P1504_MVCBiblio3_PROG21\bin\Debug\net9.0\runtimes\win-x64\native\Microsoft.Data.SqlClient.SNI.dll
+C:\Users\higor\OneDrive\Área de Trabalho\NST Prog21 IEFP\C# 10792 Pro.. ASP.NET Core MVC\CProjetosMVCBiblio\P1504_MVCBiblio3_PROG21\bin\Debug\net9.0\runtimes\win-x86\native\Microsoft.Data.SqlClient.SNI.dll
+C:\Users\higor\OneDrive\Área de Trabalho\NST Prog21 IEFP\C# 10792 Pro.. ASP.NET Core MVC\CProjetosMVCBiblio\P1504_MVCBiblio3_PROG21\bin\Debug\net9.0\runtimes\win\lib\net6.0\System.Runtime.Caching.dll
+C:\Users\higor\OneDrive\Área de Trabalho\NST Prog21 IEFP\C# 10792 Pro.. ASP.NET Core MVC\CProjetosMVCBiblio\P1504_MVCBiblio3_PROG21\obj\Debug\net9.0\P1504_MVCBiblio3_PROG21.csproj.AssemblyReference.cache
+C:\Users\higor\OneDrive\Área de Trabalho\NST Prog21 IEFP\C# 10792 Pro.. ASP.NET Core MVC\CProjetosMVCBiblio\P1504_MVCBiblio3_PROG21\obj\Debug\net9.0\P1504_MVCBiblio3_PROG21.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\higor\OneDrive\Área de Trabalho\NST Prog21 IEFP\C# 10792 Pro.. ASP.NET Core MVC\CProjetosMVCBiblio\P1504_MVCBiblio3_PROG21\obj\Debug\net9.0\P1504_MVCBiblio3_PROG21.AssemblyInfoInputs.cache
+C:\Users\higor\OneDrive\Área de Trabalho\NST Prog21 IEFP\C# 10792 Pro.. ASP.NET Core MVC\CProjetosMVCBiblio\P1504_MVCBiblio3_PROG21\obj\Debug\net9.0\P1504_MVCBiblio3_PROG21.AssemblyInfo.cs
+C:\Users\higor\OneDrive\Área de Trabalho\NST Prog21 IEFP\C# 10792 Pro.. ASP.NET Core MVC\CProjetosMVCBiblio\P1504_MVCBiblio3_PROG21\obj\Debug\net9.0\P1504_MVCBiblio3_PROG21.csproj.CoreCompileInputs.cache
+C:\Users\higor\OneDrive\Área de Trabalho\NST Prog21 IEFP\C# 10792 Pro.. ASP.NET Core MVC\CProjetosMVCBiblio\P1504_MVCBiblio3_PROG21\obj\Debug\net9.0\P1504_MVCBiblio3_PROG21.MvcApplicationPartsAssemblyInfo.cache
+C:\Users\higor\OneDrive\Área de Trabalho\NST Prog21 IEFP\C# 10792 Pro.. ASP.NET Core MVC\CProjetosMVCBiblio\P1504_MVCBiblio3_PROG21\obj\Debug\net9.0\P1504_MVCBiblio3_PROG21.RazorAssemblyInfo.cache
+C:\Users\higor\OneDrive\Área de Trabalho\NST Prog21 IEFP\C# 10792 Pro.. ASP.NET Core MVC\CProjetosMVCBiblio\P1504_MVCBiblio3_PROG21\obj\Debug\net9.0\P1504_MVCBiblio3_PROG21.RazorAssemblyInfo.cs
+C:\Users\higor\OneDrive\Área de Trabalho\NST Prog21 IEFP\C# 10792 Pro.. ASP.NET Core MVC\CProjetosMVCBiblio\P1504_MVCBiblio3_PROG21\obj\Debug\net9.0\scopedcss\Views\Shared\_Layout.cshtml.rz.scp.css
+C:\Users\higor\OneDrive\Área de Trabalho\NST Prog21 IEFP\C# 10792 Pro.. ASP.NET Core MVC\CProjetosMVCBiblio\P1504_MVCBiblio3_PROG21\obj\Debug\net9.0\scopedcss\bundle\P1504_MVCBiblio3_PROG21.styles.css
+C:\Users\higor\OneDrive\Área de Trabalho\NST Prog21 IEFP\C# 10792 Pro.. ASP.NET Core MVC\CProjetosMVCBiblio\P1504_MVCBiblio3_PROG21\obj\Debug\net9.0\scopedcss\projectbundle\P1504_MVCBiblio3_PROG21.bundle.scp.css
+C:\Users\higor\OneDrive\Área de Trabalho\NST Prog21 IEFP\C# 10792 Pro.. ASP.NET Core MVC\CProjetosMVCBiblio\P1504_MVCBiblio3_PROG21\obj\Debug\net9.0\compressed\ciff32kcc8-b9sayid5wm.gz
+C:\Users\higor\OneDrive\Área de Trabalho\NST Prog21 IEFP\C# 10792 Pro.. ASP.NET Core MVC\CProjetosMVCBiblio\P1504_MVCBiblio3_PROG21\obj\Debug\net9.0\compressed\5r8a94zv42-61n19gt1b8.gz
+C:\Users\higor\OneDrive\Área de Trabalho\NST Prog21 IEFP\C# 10792 Pro.. ASP.NET Core MVC\CProjetosMVCBiblio\P1504_MVCBiblio3_PROG21\obj\Debug\net9.0\compressed\bneoc2saxf-xtxxf3hu2r.gz
+C:\Users\higor\OneDrive\Área de Trabalho\NST Prog21 IEFP\C# 10792 Pro.. ASP.NET Core MVC\CProjetosMVCBiblio\P1504_MVCBiblio3_PROG21\obj\Debug\net9.0\compressed\gyc3ds3q6a-bqjiyaj88i.gz
+C:\Users\higor\OneDrive\Área de Trabalho\NST Prog21 IEFP\C# 10792 Pro.. ASP.NET Core MVC\CProjetosMVCBiblio\P1504_MVCBiblio3_PROG21\obj\Debug\net9.0\compressed\t0ibvn5ahu-c2jlpeoesf.gz
+C:\Users\higor\OneDrive\Área de Trabalho\NST Prog21 IEFP\C# 10792 Pro.. ASP.NET Core MVC\CProjetosMVCBiblio\P1504_MVCBiblio3_PROG21\obj\Debug\net9.0\compressed\priqmet2z1-erw9l3u2r3.gz
+C:\Users\higor\OneDrive\Área de Trabalho\NST Prog21 IEFP\C# 10792 Pro.. ASP.NET Core MVC\CProjetosMVCBiblio\P1504_MVCBiblio3_PROG21\obj\Debug\net9.0\compressed\tpbwas681x-aexeepp0ev.gz
+C:\Users\higor\OneDrive\Área de Trabalho\NST Prog21 IEFP\C# 10792 Pro.. ASP.NET Core MVC\CProjetosMVCBiblio\P1504_MVCBiblio3_PROG21\obj\Debug\net9.0\compressed\jkfhjn81hm-d7shbmvgxk.gz
+C:\Users\higor\OneDrive\Área de Trabalho\NST Prog21 IEFP\C# 10792 Pro.. ASP.NET Core MVC\CProjetosMVCBiblio\P1504_MVCBiblio3_PROG21\obj\Debug\net9.0\compressed\98lkezx9y1-ausgxo2sd3.gz
+C:\Users\higor\OneDrive\Área de Trabalho\NST Prog21 IEFP\C# 10792 Pro.. ASP.NET Core MVC\CProjetosMVCBiblio\P1504_MVCBiblio3_PROG21\obj\Debug\net9.0\compressed\anq59ncaq0-k8d9w2qqmf.gz
+C:\Users\higor\OneDrive\Área de Trabalho\NST Prog21 IEFP\C# 10792 Pro.. ASP.NET Core MVC\CProjetosMVCBiblio\P1504_MVCBiblio3_PROG21\obj\Debug\net9.0\compressed\1b73zarjtl-cosvhxvwiu.gz
+C:\Users\higor\OneDrive\Área de Trabalho\NST Prog21 IEFP\C# 10792 Pro.. ASP.NET Core MVC\CProjetosMVCBiblio\P1504_MVCBiblio3_PROG21\obj\Debug\net9.0\compressed\ky73btxd68-ub07r2b239.gz
+C:\Users\higor\OneDrive\Área de Trabalho\NST Prog21 IEFP\C# 10792 Pro.. ASP.NET Core MVC\CProjetosMVCBiblio\P1504_MVCBiblio3_PROG21\obj\Debug\net9.0\compressed\6dbd3z0otr-fvhpjtyr6v.gz
+C:\Users\higor\OneDrive\Área de Trabalho\NST Prog21 IEFP\C# 10792 Pro.. ASP.NET Core MVC\CProjetosMVCBiblio\P1504_MVCBiblio3_PROG21\obj\Debug\net9.0\compressed\5ipx0v7rp2-b7pk76d08c.gz
+C:\Users\higor\OneDrive\Área de Trabalho\NST Prog21 IEFP\C# 10792 Pro.. ASP.NET Core MVC\CProjetosMVCBiblio\P1504_MVCBiblio3_PROG21\obj\Debug\net9.0\compressed\hw2d1rm6io-fsbi9cje9m.gz
+C:\Users\higor\OneDrive\Área de Trabalho\NST Prog21 IEFP\C# 10792 Pro.. ASP.NET Core MVC\CProjetosMVCBiblio\P1504_MVCBiblio3_PROG21\obj\Debug\net9.0\compressed\0481uoo02l-rzd6atqjts.gz
+C:\Users\higor\OneDrive\Área de Trabalho\NST Prog21 IEFP\C# 10792 Pro.. ASP.NET Core MVC\CProjetosMVCBiblio\P1504_MVCBiblio3_PROG21\obj\Debug\net9.0\compressed\htllrk84bi-ee0r1s7dh0.gz
+C:\Users\higor\OneDrive\Área de Trabalho\NST Prog21 IEFP\C# 10792 Pro.. ASP.NET Core MVC\CProjetosMVCBiblio\P1504_MVCBiblio3_PROG21\obj\Debug\net9.0\compressed\xzrxcv9bit-dxx9fxp4il.gz
+C:\Users\higor\OneDrive\Área de Trabalho\NST Prog21 IEFP\C# 10792 Pro.. ASP.NET Core MVC\CProjetosMVCBiblio\P1504_MVCBiblio3_PROG21\obj\Debug\net9.0\compressed\q5usmnct7m-jd9uben2k1.gz
+C:\Users\higor\OneDrive\Área de Trabalho\NST Prog21 IEFP\C# 10792 Pro.. ASP.NET Core MVC\CProjetosMVCBiblio\P1504_MVCBiblio3_PROG21\obj\Debug\net9.0\compressed\g5c66dr2rr-khv3u5hwcm.gz
+C:\Users\higor\OneDrive\Área de Trabalho\NST Prog21 IEFP\C# 10792 Pro.. ASP.NET Core MVC\CProjetosMVCBiblio\P1504_MVCBiblio3_PROG21\obj\Debug\net9.0\compressed\fhgtzn0bf2-r4e9w2rdcm.gz
+C:\Users\higor\OneDrive\Área de Trabalho\NST Prog21 IEFP\C# 10792 Pro.. ASP.NET Core MVC\CProjetosMVCBiblio\P1504_MVCBiblio3_PROG21\obj\Debug\net9.0\compressed\9g52h3tx2g-lcd1t2u6c8.gz
+C:\Users\higor\OneDrive\Área de Trabalho\NST Prog21 IEFP\C# 10792 Pro.. ASP.NET Core MVC\CProjetosMVCBiblio\P1504_MVCBiblio3_PROG21\obj\Debug\net9.0\compressed\c3cv53dlv6-c2oey78nd0.gz
+C:\Users\higor\OneDrive\Área de Trabalho\NST Prog21 IEFP\C# 10792 Pro.. ASP.NET Core MVC\CProjetosMVCBiblio\P1504_MVCBiblio3_PROG21\obj\Debug\net9.0\compressed\bpco7gemtv-tdbxkamptv.gz
+C:\Users\higor\OneDrive\Área de Trabalho\NST Prog21 IEFP\C# 10792 Pro.. ASP.NET Core MVC\CProjetosMVCBiblio\P1504_MVCBiblio3_PROG21\obj\Debug\net9.0\compressed\7xpl7sbcwv-j5mq2jizvt.gz
+C:\Users\higor\OneDrive\Área de Trabalho\NST Prog21 IEFP\C# 10792 Pro.. ASP.NET Core MVC\CProjetosMVCBiblio\P1504_MVCBiblio3_PROG21\obj\Debug\net9.0\compressed\hbqfvuyh4j-06098lyss8.gz
+C:\Users\higor\OneDrive\Área de Trabalho\NST Prog21 IEFP\C# 10792 Pro.. ASP.NET Core MVC\CProjetosMVCBiblio\P1504_MVCBiblio3_PROG21\obj\Debug\net9.0\compressed\6fysk6tros-nvvlpmu67g.gz
+C:\Users\higor\OneDrive\Área de Trabalho\NST Prog21 IEFP\C# 10792 Pro.. ASP.NET Core MVC\CProjetosMVCBiblio\P1504_MVCBiblio3_PROG21\obj\Debug\net9.0\compressed\856uq18sg3-s35ty4nyc5.gz
+C:\Users\higor\OneDrive\Área de Trabalho\NST Prog21 IEFP\C# 10792 Pro.. ASP.NET Core MVC\CProjetosMVCBiblio\P1504_MVCBiblio3_PROG21\obj\Debug\net9.0\compressed\fi8n79dhk8-pj5nd1wqec.gz
+C:\Users\higor\OneDrive\Área de Trabalho\NST Prog21 IEFP\C# 10792 Pro.. ASP.NET Core MVC\CProjetosMVCBiblio\P1504_MVCBiblio3_PROG21\obj\Debug\net9.0\compressed\z3nhb4d2o5-61m7ine0if.gz
+C:\Users\higor\OneDrive\Área de Trabalho\NST Prog21 IEFP\C# 10792 Pro.. ASP.NET Core MVC\CProjetosMVCBiblio\P1504_MVCBiblio3_PROG21\obj\Debug\net9.0\compressed\7ttduv3997-46ein0sx1k.gz
+C:\Users\higor\OneDrive\Área de Trabalho\NST Prog21 IEFP\C# 10792 Pro.. ASP.NET Core MVC\CProjetosMVCBiblio\P1504_MVCBiblio3_PROG21\obj\Debug\net9.0\compressed\2w5hcrhtq6-v0zj4ognzu.gz
+C:\Users\higor\OneDrive\Área de Trabalho\NST Prog21 IEFP\C# 10792 Pro.. ASP.NET Core MVC\CProjetosMVCBiblio\P1504_MVCBiblio3_PROG21\obj\Debug\net9.0\compressed\c3w5cz9w5w-37tfw0ft22.gz
+C:\Users\higor\OneDrive\Área de Trabalho\NST Prog21 IEFP\C# 10792 Pro.. ASP.NET Core MVC\CProjetosMVCBiblio\P1504_MVCBiblio3_PROG21\obj\Debug\net9.0\compressed\dztg26aqdo-hrwsygsryq.gz
+C:\Users\higor\OneDrive\Área de Trabalho\NST Prog21 IEFP\C# 10792 Pro.. ASP.NET Core MVC\CProjetosMVCBiblio\P1504_MVCBiblio3_PROG21\obj\Debug\net9.0\compressed\3alnynhomq-pk9g2wxc8p.gz
+C:\Users\higor\OneDrive\Área de Trabalho\NST Prog21 IEFP\C# 10792 Pro.. ASP.NET Core MVC\CProjetosMVCBiblio\P1504_MVCBiblio3_PROG21\obj\Debug\net9.0\compressed\bwdxo9tmj3-ft3s53vfgj.gz
+C:\Users\higor\OneDrive\Área de Trabalho\NST Prog21 IEFP\C# 10792 Pro.. ASP.NET Core MVC\CProjetosMVCBiblio\P1504_MVCBiblio3_PROG21\obj\Debug\net9.0\compressed\9w3y6deyia-8tx5k94lxz.gz
+C:\Users\higor\OneDrive\Área de Trabalho\NST Prog21 IEFP\C# 10792 Pro.. ASP.NET Core MVC\CProjetosMVCBiblio\P1504_MVCBiblio3_PROG21\obj\Debug\net9.0\compressed\okq0efktt7-6cfz1n2cew.gz
+C:\Users\higor\OneDrive\Área de Trabalho\NST Prog21 IEFP\C# 10792 Pro.. ASP.NET Core MVC\CProjetosMVCBiblio\P1504_MVCBiblio3_PROG21\obj\Debug\net9.0\compressed\gk64fbmy1u-6pdc2jztkx.gz
+C:\Users\higor\OneDrive\Área de Trabalho\NST Prog21 IEFP\C# 10792 Pro.. ASP.NET Core MVC\CProjetosMVCBiblio\P1504_MVCBiblio3_PROG21\obj\Debug\net9.0\compressed\ehhgre0kwn-493y06b0oq.gz
+C:\Users\higor\OneDrive\Área de Trabalho\NST Prog21 IEFP\C# 10792 Pro.. ASP.NET Core MVC\CProjetosMVCBiblio\P1504_MVCBiblio3_PROG21\obj\Debug\net9.0\compressed\ohhmp8y072-iovd86k7lj.gz
+C:\Users\higor\OneDrive\Área de Trabalho\NST Prog21 IEFP\C# 10792 Pro.. ASP.NET Core MVC\CProjetosMVCBiblio\P1504_MVCBiblio3_PROG21\obj\Debug\net9.0\compressed\x2b7gzr01q-vr1egmr9el.gz
+C:\Users\higor\OneDrive\Área de Trabalho\NST Prog21 IEFP\C# 10792 Pro.. ASP.NET Core MVC\CProjetosMVCBiblio\P1504_MVCBiblio3_PROG21\obj\Debug\net9.0\compressed\iwr11dnvac-kbrnm935zg.gz
+C:\Users\higor\OneDrive\Área de Trabalho\NST Prog21 IEFP\C# 10792 Pro.. ASP.NET Core MVC\CProjetosMVCBiblio\P1504_MVCBiblio3_PROG21\obj\Debug\net9.0\compressed\oiawqg3glc-jj8uyg4cgr.gz
+C:\Users\higor\OneDrive\Área de Trabalho\NST Prog21 IEFP\C# 10792 Pro.. ASP.NET Core MVC\CProjetosMVCBiblio\P1504_MVCBiblio3_PROG21\obj\Debug\net9.0\compressed\8jpakav8re-y7v9cxd14o.gz
+C:\Users\higor\OneDrive\Área de Trabalho\NST Prog21 IEFP\C# 10792 Pro.. ASP.NET Core MVC\CProjetosMVCBiblio\P1504_MVCBiblio3_PROG21\obj\Debug\net9.0\compressed\3c0p54tfv1-notf2xhcfb.gz
+C:\Users\higor\OneDrive\Área de Trabalho\NST Prog21 IEFP\C# 10792 Pro.. ASP.NET Core MVC\CProjetosMVCBiblio\P1504_MVCBiblio3_PROG21\obj\Debug\net9.0\compressed\iacrb0pni5-h1s4sie4z3.gz
+C:\Users\higor\OneDrive\Área de Trabalho\NST Prog21 IEFP\C# 10792 Pro.. ASP.NET Core MVC\CProjetosMVCBiblio\P1504_MVCBiblio3_PROG21\obj\Debug\net9.0\compressed\m7g7ufu58k-63fj8s7r0e.gz
+C:\Users\higor\OneDrive\Área de Trabalho\NST Prog21 IEFP\C# 10792 Pro.. ASP.NET Core MVC\CProjetosMVCBiblio\P1504_MVCBiblio3_PROG21\obj\Debug\net9.0\compressed\1u4k65hc74-0j3bgjxly4.gz
+C:\Users\higor\OneDrive\Área de Trabalho\NST Prog21 IEFP\C# 10792 Pro.. ASP.NET Core MVC\CProjetosMVCBiblio\P1504_MVCBiblio3_PROG21\obj\Debug\net9.0\compressed\ly4hboj0cl-47otxtyo56.gz
+C:\Users\higor\OneDrive\Área de Trabalho\NST Prog21 IEFP\C# 10792 Pro.. ASP.NET Core MVC\CProjetosMVCBiblio\P1504_MVCBiblio3_PROG21\obj\Debug\net9.0\compressed\eqvj6tqj91-4v8eqarkd7.gz
+C:\Users\higor\OneDrive\Área de Trabalho\NST Prog21 IEFP\C# 10792 Pro.. ASP.NET Core MVC\CProjetosMVCBiblio\P1504_MVCBiblio3_PROG21\obj\Debug\net9.0\compressed\r3ggnun4l7-356vix0kms.gz
+C:\Users\higor\OneDrive\Área de Trabalho\NST Prog21 IEFP\C# 10792 Pro.. ASP.NET Core MVC\CProjetosMVCBiblio\P1504_MVCBiblio3_PROG21\obj\Debug\net9.0\compressed\aumpw8ulcu-83jwlth58m.gz
+C:\Users\higor\OneDrive\Área de Trabalho\NST Prog21 IEFP\C# 10792 Pro.. ASP.NET Core MVC\CProjetosMVCBiblio\P1504_MVCBiblio3_PROG21\obj\Debug\net9.0\compressed\u5usfankir-mrlpezrjn3.gz
+C:\Users\higor\OneDrive\Área de Trabalho\NST Prog21 IEFP\C# 10792 Pro.. ASP.NET Core MVC\CProjetosMVCBiblio\P1504_MVCBiblio3_PROG21\obj\Debug\net9.0\compressed\xv1k7ggm41-lzl9nlhx6b.gz
+C:\Users\higor\OneDrive\Área de Trabalho\NST Prog21 IEFP\C# 10792 Pro.. ASP.NET Core MVC\CProjetosMVCBiblio\P1504_MVCBiblio3_PROG21\obj\Debug\net9.0\compressed\0t6u79macw-ag7o75518u.gz
+C:\Users\higor\OneDrive\Área de Trabalho\NST Prog21 IEFP\C# 10792 Pro.. ASP.NET Core MVC\CProjetosMVCBiblio\P1504_MVCBiblio3_PROG21\obj\Debug\net9.0\compressed\feogbv8vgp-x0q3zqp4vz.gz
+C:\Users\higor\OneDrive\Área de Trabalho\NST Prog21 IEFP\C# 10792 Pro.. ASP.NET Core MVC\CProjetosMVCBiblio\P1504_MVCBiblio3_PROG21\obj\Debug\net9.0\compressed\yg37by6wka-0i3buxo5is.gz
+C:\Users\higor\OneDrive\Área de Trabalho\NST Prog21 IEFP\C# 10792 Pro.. ASP.NET Core MVC\CProjetosMVCBiblio\P1504_MVCBiblio3_PROG21\obj\Debug\net9.0\compressed\r97pkumz9u-o1o13a6vjx.gz
+C:\Users\higor\OneDrive\Área de Trabalho\NST Prog21 IEFP\C# 10792 Pro.. ASP.NET Core MVC\CProjetosMVCBiblio\P1504_MVCBiblio3_PROG21\obj\Debug\net9.0\compressed\jw45wpkt0d-ttgo8qnofa.gz
+C:\Users\higor\OneDrive\Área de Trabalho\NST Prog21 IEFP\C# 10792 Pro.. ASP.NET Core MVC\CProjetosMVCBiblio\P1504_MVCBiblio3_PROG21\obj\Debug\net9.0\compressed\jc73cesd4o-2z0ns9nrw6.gz
+C:\Users\higor\OneDrive\Área de Trabalho\NST Prog21 IEFP\C# 10792 Pro.. ASP.NET Core MVC\CProjetosMVCBiblio\P1504_MVCBiblio3_PROG21\obj\Debug\net9.0\compressed\swglbjcaec-muycvpuwrr.gz
+C:\Users\higor\OneDrive\Área de Trabalho\NST Prog21 IEFP\C# 10792 Pro.. ASP.NET Core MVC\CProjetosMVCBiblio\P1504_MVCBiblio3_PROG21\obj\Debug\net9.0\compressed\1omowh39fj-87fc7y1x7t.gz
+C:\Users\higor\OneDrive\Área de Trabalho\NST Prog21 IEFP\C# 10792 Pro.. ASP.NET Core MVC\CProjetosMVCBiblio\P1504_MVCBiblio3_PROG21\obj\Debug\net9.0\compressed\v2zgbposyf-mlv21k5csn.gz
+C:\Users\higor\OneDrive\Área de Trabalho\NST Prog21 IEFP\C# 10792 Pro.. ASP.NET Core MVC\CProjetosMVCBiblio\P1504_MVCBiblio3_PROG21\obj\Debug\net9.0\compressed\2s6uhpzko0-2pxvlokffd.gz
+C:\Users\higor\OneDrive\Área de Trabalho\NST Prog21 IEFP\C# 10792 Pro.. ASP.NET Core MVC\CProjetosMVCBiblio\P1504_MVCBiblio3_PROG21\obj\Debug\net9.0\compressed\qi2jasqiv7-2pxvlokffd.gz
+C:\Users\higor\OneDrive\Área de Trabalho\NST Prog21 IEFP\C# 10792 Pro.. ASP.NET Core MVC\CProjetosMVCBiblio\P1504_MVCBiblio3_PROG21\obj\Debug\net9.0\staticwebassets.build.json
+C:\Users\higor\OneDrive\Área de Trabalho\NST Prog21 IEFP\C# 10792 Pro.. ASP.NET Core MVC\CProjetosMVCBiblio\P1504_MVCBiblio3_PROG21\obj\Debug\net9.0\staticwebassets.development.json
+C:\Users\higor\OneDrive\Área de Trabalho\NST Prog21 IEFP\C# 10792 Pro.. ASP.NET Core MVC\CProjetosMVCBiblio\P1504_MVCBiblio3_PROG21\obj\Debug\net9.0\staticwebassets.build.endpoints.json
+C:\Users\higor\OneDrive\Área de Trabalho\NST Prog21 IEFP\C# 10792 Pro.. ASP.NET Core MVC\CProjetosMVCBiblio\P1504_MVCBiblio3_PROG21\obj\Debug\net9.0\staticwebassets\msbuild.P1504_MVCBiblio3_PROG21.Microsoft.AspNetCore.StaticWebAssets.props
+C:\Users\higor\OneDrive\Área de Trabalho\NST Prog21 IEFP\C# 10792 Pro.. ASP.NET Core MVC\CProjetosMVCBiblio\P1504_MVCBiblio3_PROG21\obj\Debug\net9.0\staticwebassets\msbuild.P1504_MVCBiblio3_PROG21.Microsoft.AspNetCore.StaticWebAssetEndpoints.props
+C:\Users\higor\OneDrive\Área de Trabalho\NST Prog21 IEFP\C# 10792 Pro.. ASP.NET Core MVC\CProjetosMVCBiblio\P1504_MVCBiblio3_PROG21\obj\Debug\net9.0\staticwebassets\msbuild.build.P1504_MVCBiblio3_PROG21.props
+C:\Users\higor\OneDrive\Área de Trabalho\NST Prog21 IEFP\C# 10792 Pro.. ASP.NET Core MVC\CProjetosMVCBiblio\P1504_MVCBiblio3_PROG21\obj\Debug\net9.0\staticwebassets\msbuild.buildMultiTargeting.P1504_MVCBiblio3_PROG21.props
+C:\Users\higor\OneDrive\Área de Trabalho\NST Prog21 IEFP\C# 10792 Pro.. ASP.NET Core MVC\CProjetosMVCBiblio\P1504_MVCBiblio3_PROG21\obj\Debug\net9.0\staticwebassets\msbuild.buildTransitive.P1504_MVCBiblio3_PROG21.props
+C:\Users\higor\OneDrive\Área de Trabalho\NST Prog21 IEFP\C# 10792 Pro.. ASP.NET Core MVC\CProjetosMVCBiblio\P1504_MVCBiblio3_PROG21\obj\Debug\net9.0\staticwebassets.pack.json
+C:\Users\higor\OneDrive\Área de Trabalho\NST Prog21 IEFP\C# 10792 Pro.. ASP.NET Core MVC\CProjetosMVCBiblio\P1504_MVCBiblio3_PROG21\obj\Debug\net9.0\staticwebassets.upToDateCheck.txt
+C:\Users\higor\OneDrive\Área de Trabalho\NST Prog21 IEFP\C# 10792 Pro.. ASP.NET Core MVC\CProjetosMVCBiblio\P1504_MVCBiblio3_PROG21\obj\Debug\net9.0\P1504_MV.A879D77E.Up2Date
+C:\Users\higor\OneDrive\Área de Trabalho\NST Prog21 IEFP\C# 10792 Pro.. ASP.NET Core MVC\CProjetosMVCBiblio\P1504_MVCBiblio3_PROG21\obj\Debug\net9.0\P1504_MVCBiblio3_PROG21.dll
+C:\Users\higor\OneDrive\Área de Trabalho\NST Prog21 IEFP\C# 10792 Pro.. ASP.NET Core MVC\CProjetosMVCBiblio\P1504_MVCBiblio3_PROG21\obj\Debug\net9.0\refint\P1504_MVCBiblio3_PROG21.dll
+C:\Users\higor\OneDrive\Área de Trabalho\NST Prog21 IEFP\C# 10792 Pro.. ASP.NET Core MVC\CProjetosMVCBiblio\P1504_MVCBiblio3_PROG21\obj\Debug\net9.0\P1504_MVCBiblio3_PROG21.pdb
+C:\Users\higor\OneDrive\Área de Trabalho\NST Prog21 IEFP\C# 10792 Pro.. ASP.NET Core MVC\CProjetosMVCBiblio\P1504_MVCBiblio3_PROG21\obj\Debug\net9.0\P1504_MVCBiblio3_PROG21.genruntimeconfig.cache
+C:\Users\higor\OneDrive\Área de Trabalho\NST Prog21 IEFP\C# 10792 Pro.. ASP.NET Core MVC\CProjetosMVCBiblio\P1504_MVCBiblio3_PROG21\obj\Debug\net9.0\ref\P1504_MVCBiblio3_PROG21.dll
+C:\Users\higor\OneDrive\Área de Trabalho\NST Prog21 IEFP\C# 10792 Pro.. ASP.NET Core MVC\CProjetosMVCBiblio\P1504_MVCBiblio3_PROG21\obj\Debug\net9.0\compressed\wcey988qyt-z7jskjtqyw.gz

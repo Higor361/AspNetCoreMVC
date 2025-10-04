@@ -1,0 +1,42 @@
+﻿@model ClasseCao
+
+
+<h1>Create</h1>
+<hr />
+<div class="row">
+	<div class="col-6">
+		<!-- Metade da largura: 6-->
+		<!-- CARD DIV: 3 DIVS: HEADER, BODY, FOOTER -->
+		<div class="card">
+			<div class="card-header">
+				<h5>Create a new dog</h5>
+			</div>
+			<div class="card-body">
+				<form asp-controller="OlaMundo"
+					  asp-action="CriarCao"
+					  method="post">
+					<div class="mb-3">
+						<!-- mb-3 = margin-bottom 3 -->
+						<label class="form-label">Cão - Nome</label>
+						<input asp-for=Nome type="text" class="form-control" />
+						<!-- Data binding -> asp-for para o Nome do Model -->
+					</div>
+
+					<div class="mb-3">
+						<label class="form-label">Cão - Idade</label>
+						<input asp-for=Idade type="number" class="form-control" />
+						<!-- Data binding -> asp-for para a Idade do Model -->
+					</div>
+
+					<div class="mb-3">
+						<button type="submit" class="btn btn-primary">Save</button>
+					</div>
+
+				</form>
+			</div>
+
+			<div class="card-footer">
+			</div>
+		</div>
+	</div>
+</div>

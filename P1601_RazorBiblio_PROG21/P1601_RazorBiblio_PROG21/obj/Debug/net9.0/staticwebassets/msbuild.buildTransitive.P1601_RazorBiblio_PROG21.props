@@ -1,0 +1,3 @@
+﻿<Project>
+  <Import Project="..\buildMultiTargeting\P1601_RazorBiblio_PROG21.props" />
+</Project>

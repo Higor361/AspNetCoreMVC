@@ -1,0 +1,49 @@
+﻿@model P1504_MVCBiblio3_PROG21.Models.Requisicao
+
+@{
+    ViewData["Title"] = "Details";
+    Layout = "_Layout";
+
+
+}
+
+<h1>Details</h1>
+
+<div>
+    <h4>Requisicao</h4>
+    <hr />
+    <dl class="row">
+        <hr />
+        <dt class="col-sm-2">
+            @Html.DisplayNameFor(model => model.Livro)
+        </dt>
+        <dd class="col-sm-10">
+            @Html.DisplayFor(model => model.Livro.IDLivro)
+            @Html.DisplayFor(model => model.Livro.Titulo)
+        </dd>
+        <dt class="col-sm-2">
+            @Html.DisplayNameFor(model => model.Leitor)
+            -  @Html.DisplayFor(model => model.Leitor.Nome)
+        </dt>
+        <dd class="col-sm-10">
+            @Html.DisplayFor(model => model.Leitor.IDLeitor)
+        </dd>
+        <dl class="row">
+            <dt class="col-sm-2">
+                @Html.DisplayNameFor(model => model.DataLevantamento)
+            </dt>
+            <dd class="col-sm-10">
+                @Html.DisplayFor(model => model.DataLevantamento)
+            </dd>
+            <dt class="col-sm-2">
+                @Html.DisplayNameFor(model => model.DataEntrega)
+            </dt>
+            <dd class="col-sm-10">
+                @Html.DisplayFor(model => model.DataEntrega)
+            </dd>
+    </dl>
+</div>
+<div>
+    <a asp-action="Edit" asp-route-id="@Model?.IDRequisicao">Edit</a> |
+    <a asp-action="Index">Back to List</a>
+</div>

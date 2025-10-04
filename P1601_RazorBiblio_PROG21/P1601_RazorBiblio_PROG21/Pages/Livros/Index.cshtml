@@ -1,0 +1,107 @@
+﻿@page
+@model P1601_RazorBiblio_PROG21.Pages.Livros.IndexModel
+@{
+}
+<div class="container row p-0 m-0">
+    <!-- Contentor Bootstrap -->
+    <!--  Título da Página   -->
+    <div class="col-9">
+        <h2 class="text-info">Livraria </h2>
+    </div>
+    <!--  Hiperligação para criar novo Livro    -->
+    <div class="col-3">
+        <a asp-page="Create"
+           class="btn btn-info form-control text-white">Inserir novo Livro</a>
+    </div>
+
+
+    <div class="col-12 border p-3 mt-3">
+        <form method="post">
+            @if (Model.Books != null && Model.Books.Count() > 0)  // Razor sign @ -> C# syntax
+            { // Se houverem livros -> apresenta uma tabela
+                <table class="table table-striped border">
+                    <tr class="table-secondary">
+                        <!-- Cabeçalho da Tabela -->
+                       
+                        <th>
+                            <label asp-for="Books.FirstOrDefault().IDLivro">
+
+                            </label>
+                        </th>
+                        <th>
+                            <label asp-for="Books.FirstOrDefault().Titulo">
+
+                            </label>
+                        </th>
+                        <th>
+                            @*@Html.DisplayNameFor(m=>m.Books.FirstOrDefault().Autor)*@
+                            <label asp-for="Books.FirstOrDefault().Autor">
+
+                            </label>
+                        </th>
+                        <th>
+                            <label asp-for="Books.FirstOrDefault().ISBN">
+
+                            </label>
+                        </th>
+                        <th>
+                            <label asp-for="Books.FirstOrDefault().Cota">
+
+                            </label>
+                        </th>
+                        <th>
+
+                        </th>
+                    </tr>
+
+                    <!-- Dados da Tabela -->
+                    @foreach (var item in Model.Books)
+                    {
+                        <tr>
+                            <td>
+                                <!-- m => faz o link   -->
+                                @Html.DisplayFor(m => item.IDLivro)
+                            </td>
+                            <td>
+                                <!-- m => faz o link   -->
+                                @Html.DisplayFor(m => item.Titulo)
+                            </td>
+                            <td>
+                                @Html.DisplayFor(m => item.Autor)
+                            </td>
+                            <td>
+                                @Html.DisplayFor(m => item.ISBN)
+                            </td>
+                            <td>
+                                @Html.DisplayFor(m => item.Cota)
+                            </td>
+                            <td>
+                                <!-- Botão de "Delete"      -->
+                                <button asp-page-handler="Delete"
+                                        asp-route-id="@item.IDLivro"
+                                        onclick="return confirm('Tem a certeza que quer apagar o livro?')"
+                                        class="btn btn-danger btn-sm text-white">
+                                    Delete
+                                </button>
+
+                                <!-- Botão de "Edit"      -->
+                                <a asp-page="Edit"
+                                   asp-route-id="@item.IDLivro"
+                                   class="btn btn-success btn-sm text-white">Edit</a>
+                            </td>
+                        </tr>
+                    }
+                </table>
+            }
+            else
+            {  // Se não houverem livros
+                <p> Não existem livros.</p>
+            }
+        </form>
+    </div>
+
+</div>
+@section Scripts {
+    <script src="~/js/Livros.js"></script>
+}
+

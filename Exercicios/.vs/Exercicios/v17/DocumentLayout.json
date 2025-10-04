@@ -1,0 +1,70 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\higor\\OneDrive\\\u00C1rea de Trabalho\\NST Prog21 IEFP\\C# 10792 Pro.. ASP.NET Core MVC\\Exercicios\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{2D390549-6E31-4385-AC26-96936B9048EF}|Exercicios\\Estacionamento.csproj|c:\\users\\higor\\onedrive\\\u00E1rea de trabalho\\nst prog21 iefp\\c# 10792 pro.. asp.net core mvc\\exercicios\\exercicios\\estacionamento.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|",
+      "RelativeMoniker": "D:0:0:{2D390549-6E31-4385-AC26-96936B9048EF}|Exercicios\\Estacionamento.csproj|solutionrelative:exercicios\\estacionamento.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{2D390549-6E31-4385-AC26-96936B9048EF}|Exercicios\\Estacionamento.csproj|c:\\users\\higor\\onedrive\\\u00E1rea de trabalho\\nst prog21 iefp\\c# 10792 pro.. asp.net core mvc\\exercicios\\exercicios\\a0201_parquev4_structs.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{2D390549-6E31-4385-AC26-96936B9048EF}|Exercicios\\Estacionamento.csproj|solutionrelative:exercicios\\a0201_parquev4_structs.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{2D390549-6E31-4385-AC26-96936B9048EF}|Exercicios\\Estacionamento.csproj|c:\\users\\higor\\onedrive\\\u00E1rea de trabalho\\nst prog21 iefp\\c# 10792 pro.. asp.net core mvc\\exercicios\\exercicios\\a0202_parquev5_func.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{2D390549-6E31-4385-AC26-96936B9048EF}|Exercicios\\Estacionamento.csproj|solutionrelative:exercicios\\a0202_parquev5_func.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 0,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "Estacionamento.csproj",
+              "DocumentMoniker": "C:\\Users\\higor\\OneDrive\\\u00C1rea de Trabalho\\NST Prog21 IEFP\\C# 10792 Pro.. ASP.NET Core MVC\\Exercicios\\Exercicios\\Estacionamento.csproj",
+              "RelativeDocumentMoniker": "Exercicios\\Estacionamento.csproj",
+              "ToolTip": "C:\\Users\\higor\\OneDrive\\\u00C1rea de Trabalho\\NST Prog21 IEFP\\C# 10792 Pro.. ASP.NET Core MVC\\Exercicios\\Exercicios\\Estacionamento.csproj",
+              "RelativeToolTip": "Exercicios\\Estacionamento.csproj",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAoAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000758|",
+              "WhenOpened": "2025-08-04T09:11:29.343Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "A0202_ParqueV5_func.cs",
+              "DocumentMoniker": "C:\\Users\\higor\\OneDrive\\\u00C1rea de Trabalho\\NST Prog21 IEFP\\C# 10792 Pro.. ASP.NET Core MVC\\Exercicios\\Exercicios\\A0202_ParqueV5_func.cs",
+              "RelativeDocumentMoniker": "Exercicios\\A0202_ParqueV5_func.cs",
+              "ToolTip": "C:\\Users\\higor\\OneDrive\\\u00C1rea de Trabalho\\NST Prog21 IEFP\\C# 10792 Pro.. ASP.NET Core MVC\\Exercicios\\Exercicios\\A0202_ParqueV5_func.cs",
+              "RelativeToolTip": "Exercicios\\A0202_ParqueV5_func.cs",
+              "ViewState": "AgIAAH0BAAAAAAAAAIAwwIsBAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-04T09:16:01.98Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "A0201_ParqueV4_structs.cs",
+              "DocumentMoniker": "C:\\Users\\higor\\OneDrive\\\u00C1rea de Trabalho\\NST Prog21 IEFP\\C# 10792 Pro.. ASP.NET Core MVC\\Exercicios\\Exercicios\\A0201_ParqueV4_structs.cs",
+              "RelativeDocumentMoniker": "Exercicios\\A0201_ParqueV4_structs.cs",
+              "ToolTip": "C:\\Users\\higor\\OneDrive\\\u00C1rea de Trabalho\\NST Prog21 IEFP\\C# 10792 Pro.. ASP.NET Core MVC\\Exercicios\\Exercicios\\A0201_ParqueV4_structs.cs",
+              "RelativeToolTip": "Exercicios\\A0201_ParqueV4_structs.cs",
+              "ViewState": "AgIAABoBAAAAAAAAAAAYwCIAAAAkAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-04T08:20:57.519Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
